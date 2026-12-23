@@ -4,11 +4,11 @@ Regge calculus builds spacetime from flat blocks. On the usual grid the two pola
 background, kappa = 1/3, where some of the grid's triangles lie along light rays and have zero area.
 
 1. **Null hinges and the vanishing of leading-order graviton birefringence in Regge calculus** (v0.1): the difference vanishes at leading order in every direction. It leaves the reason open.
-2. **Exact gravitational waves in Regge calculus on a lattice with null hyperplanes** (new in v0.2): exact waves of the full equations at this tilt, and from them a reason for the first result.
+2. **Exact gravitational waves in Regge calculus on a lattice with null hyperplanes** (new in v0.2): exact waves of the full equations at this tilt, and from them a reason for the first result. DOI [10.5281/zenodo.25554145](https://doi.org/10.5281/zenodo.25554145).
 
 Clifford James Heenan, ORCID [0009-0002-6449-3302](https://orcid.org/0009-0002-6449-3302).
 
-**Release v0.2.** Not peer reviewed, and not yet read by a person who works in the field. Corrections are welcome: please open an issue.
+**Release v0.2.1**, the papers as in v0.2. Not peer reviewed, and not yet read by a person who works in the field. Corrections are welcome: please open an issue.
 
 - `papers/sheet-waves/paper.pdf` and `papers/null-hinges/paper.pdf` -- the papers; each folder holds the source, the scripts and the output of their runs, with a README on running them
 - `claims.md` -- the twelve claims, each with its status and evidence
