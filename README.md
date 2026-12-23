@@ -9,7 +9,7 @@ background, kappa = 1/3, where some of the grid's triangles lie along light rays
 
 Clifford James Heenan, ORCID [0009-0002-6449-3302](https://orcid.org/0009-0002-6449-3302).
 
-**Release v0.3**, with version 2 of the second paper. Not peer reviewed, and not yet read by a person who works in the field. Corrections are welcome: please open an issue.
+**Release v0.3.1**, with version 2 of the second paper, now also set as a book of the 1870s. Not peer reviewed, and not yet read by a person who works in the field. Corrections are welcome: please open an issue.
 
 - `papers/null-hinges/paper.pdf` and `papers/sheet-waves/version-2/paper.pdf` -- the papers (`papers/sheet-waves/paper.pdf` is version 1); each folder holds the source, the scripts and the output of their runs, with a README on running them
 - `claims.md` -- the eighteen claims, each with its status and evidence

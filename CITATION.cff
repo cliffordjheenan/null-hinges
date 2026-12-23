@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 title: "Null hinges and exact waves in Regge calculus: two papers with their scripts"
 type: software
-version: "0.3"
+version: "0.3.1"
 date-released: "2026-12-23"
 repository-code: "https://github.com/cliffordjheenan/null-hinges"
 authors:
