@@ -66,3 +66,47 @@ acceptance of its statement. An entry is never deleted, only refuted or retracte
 - Notes: floating point, sampled directions
 - Gate: n/a (a statement about the quadratic Regge action, not about nature)
 
+## C8 -- At 1/3, adding 2 phi to every edge that leaves a sheet solves the full Regge equations if and only if phi is at each vertex the mean of its six neighbours in the sheet
+
+- Status: derived
+- Rests on: none
+- Evidence: papers/sheet-waves/paper.tex, Theorem 1; papers/sheet-waves/runs/sheets-and-size.txt; review/sheet-waves-attack.md
+- Statement accepted: 2026-12-23 by the author, from a plain-words list of the five claims
+- Notes: while neighbouring phi differ by less than 1; nearest work van de Meent 2011, credited in the paper
+- Gate: n/a (a statement about Regge calculus, not about nature)
+
+## C9 -- On a whole sheet such a phi, within the bound of C8, is a constant plus a linear function, so there is no wave
+
+- Status: derived
+- Rests on: C8
+- Evidence: papers/sheet-waves/paper.tex, Proposition 2
+- Statement accepted: 2026-12-23 by the author, from a plain-words list of the five claims
+- Notes: rests on Liouville's theorem for the random walk
+- Gate: n/a (a statement about Regge calculus, not about nature)
+
+## C10 -- Homogeneous sheets solve the full Regge equations if and only if their sizes obey a three-term recurrence, and unless flat they cannot be continued for ever in both directions
+
+- Status: derived
+- Rests on: none
+- Evidence: papers/sheet-waves/paper.tex, Theorem 3 and Corollary 4; papers/sheet-waves/runs/sheets-and-size.txt; review/sheet-waves-attack.md
+- Statement accepted: 2026-12-23 by the author, from a plain-words list of the five claims
+- Notes: sheets near the background
+- Gate: n/a (a statement about Regge calculus, not about nature)
+
+## C11 -- At 1/3 the linear wave (12) travels at the speed of light along the null direction at every wavelength, in both circular polarizations
+
+- Status: derived
+- Rests on: C10
+- Evidence: papers/sheet-waves/paper.tex, Corollary 5; papers/sheet-waves/runs/check_printed.txt
+- Statement accepted: 2026-12-23 by the author, from a plain-words list of the five claims
+- Notes: the direction of C11 only; other directions have dispersion (C6)
+- Gate: n/a (a statement about Regge calculus, not about nature)
+
+## C12 -- The splitting vanishes at 1/3 at relative order (k lambda)^2 because the wave of C11 changes the area of no hinge in its sheet and the deficit angles round each edge obey Regge's identity
+
+- Status: derived
+- Rests on: C5's degree argument (null-hinges, section 4), C11
+- Evidence: papers/sheet-waves/paper.tex, Lemma 6 and Theorem 7; papers/sheet-waves/runs/check_closure.txt; review/sheet-waves-attack.md
+- Statement accepted: 2026-12-23 by the author, from a plain-words list of the five claims
+- Notes: a second proof of C5, with a reason; it does not explain the zeros at 0 and 1/5
+- Gate: n/a (a statement about Regge calculus, not about nature)

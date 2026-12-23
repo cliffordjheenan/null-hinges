@@ -1,0 +1,2 @@
+with the turn free numbers 4 | p_ab=p_ac 6e-16 | M=-A-2p 5e-16 N=A+p 5e-16 B=-A-p 5e-16 | reverse equal 4e-16 | largest p 0.13
+NULL, no turn free numbers 14 | p_ab=p_ac 1e-15 | M=-A-2p 2e-01 N=A+p 2e-01 B=-A-p 9e-16 | reverse equal 1e-01 | largest p 0.21

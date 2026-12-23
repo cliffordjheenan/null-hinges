@@ -1,0 +1,7 @@
+{
+  "title": "Exact gravitational waves in Regge calculus on a lattice with null hyperplanes",
+  "authors": [
+    "Clifford James Heenan"
+  ],
+  "abstract": "On the Kuhn triangulation of Z⁴ with flat background I − κJ (I the identity, J the matrix of ones), the coordinate hyperplanes are null at κ = 1/3. We give exact solutions of the nonlinear Regge equations on this background. Let φ be a function on the vertices of the hyperplanes x₄ = n that is constant along their null direction, and add 2φ(x) to the squared length of every edge that leaves x for the next hyperplane. While the simplices keep their orientation, all the Regge equations hold if and only if φ is at each vertex the mean of its values at the six neighbours in the hyperplane. These are lattice forms of the plane-fronted waves of general relativity. A second family, with every hyperplane homogeneous, obeys a three-term recurrence and cannot be continued beyond finitely many steps in both directions unless it is flat. In the linear limit the waves travel along the null direction without dispersion at any wavelength. We use them to answer a question left open in an earlier paper: why the two polarizations of the Regge graviton, whose speeds differ at relative order (kλ)² for general κ, have equal speeds at κ = 1/3. The reason is that such a wave changes the area of no hinge in its hyperplane, and that the deficit angles round each edge satisfy Regge's form of the Bianchi identity."
+}

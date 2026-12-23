@@ -1,0 +1,28 @@
+rule kappa 0.333: largest step of phi 0.02: other 14 equations 7e-15; light edge +1.623477e-15; sum of neighbours - 6 phi +1.680513e-18; ratio nan; bends: axis error 2e-16
+rule kappa 0.333: largest step of phi 0.02: other 14 equations 4e-15; light edge -2.350505e-15; sum of neighbours - 6 phi +2.168404e-19; ratio nan; bends: axis error 3e-16
+rule kappa 0.333: largest step of phi 0.1: other 14 equations 3e-15; light edge +1.019329e-15; sum of neighbours - 6 phi +8.890458e-18; ratio nan; bends: axis error 2e-16
+rule kappa 0.333: largest step of phi 0.1: other 14 equations 5e-15; light edge +1.236428e-15; sum of neighbours - 6 phi +0.000000e+00; ratio nan; bends: axis error 2e-16
+rule kappa 0.333: largest step of phi 0.3: other 14 equations 5e-15; light edge +3.843459e-15; sum of neighbours - 6 phi +2.428613e-17; ratio nan; bends: axis error 2e-16
+rule kappa 0.333: largest step of phi 0.3: other 14 equations 9e-15; light edge +5.718249e-15; sum of neighbours - 6 phi +0.000000e+00; ratio nan; bends: axis error 2e-16
+rule kappa 0.333: largest step of phi 0.6: other 14 equations 6e-15; light edge -7.767451e-16; sum of neighbours - 6 phi +4.857226e-17; ratio nan; bends: axis error 2e-16
+rule kappa 0.333: largest step of phi 0.6: other 14 equations 3e-15; light edge +1.446179e-15; sum of neighbours - 6 phi +0.000000e+00; ratio nan; bends: axis error 3e-16
+any kappa 0.333: largest step of phi 0.02: other 14 equations 4e-15; light edge -6.593108e-02; sum of neighbours - 6 phi -7.137249e-03; ratio 9.237604; bends: axis error 4e-16
+any kappa 0.333: largest step of phi 0.02: other 14 equations 4e-15; light edge +1.250073e-01; sum of neighbours - 6 phi +1.353244e-02; ratio 9.237604; bends: axis error 3e-16
+any kappa 0.333: largest step of phi 0.1: other 14 equations 7e-15; light edge -3.296554e-01; sum of neighbours - 6 phi -3.568624e-02; ratio 9.237604; bends: axis error 2e-16
+any kappa 0.333: largest step of phi 0.1: other 14 equations 9e-15; light edge +6.250365e-01; sum of neighbours - 6 phi +6.766218e-02; ratio 9.237604; bends: axis error 2e-16
+any kappa 0.333: largest step of phi 0.3: other 14 equations 5e-15; light edge -9.889662e-01; sum of neighbours - 6 phi -1.070587e-01; ratio 9.237604; bends: axis error 2e-16
+any kappa 0.333: largest step of phi 0.3: other 14 equations 8e-15; light edge +1.875109e+00; sum of neighbours - 6 phi +2.029865e-01; ratio 9.237604; bends: axis error 2e-16
+any kappa 0.333: largest step of phi 0.6: other 14 equations 7e-15; light edge -1.977932e+00; sum of neighbours - 6 phi -2.141175e-01; ratio 9.237604; bends: axis error 3e-16
+any kappa 0.333: largest step of phi 0.6: other 14 equations 6e-15; light edge +3.750219e+00; sum of neighbours - 6 phi +4.059731e-01; ratio 9.237604; bends: axis error 2e-16
+rule kappa 0.400: largest step of phi 0.02: other 14 equations 1e-02; light edge +5.033964e-06; sum of neighbours - 6 phi +1.680513e-18; ratio nan; bends: axis error 4e-16
+rule kappa 0.400: largest step of phi 0.02: other 14 equations 1e-02; light edge +1.620308e-06; sum of neighbours - 6 phi +2.168404e-19; ratio nan; bends: axis error 6e-16
+rule kappa 0.400: largest step of phi 0.1: other 14 equations 6e-02; light edge +1.260364e-04; sum of neighbours - 6 phi +8.890458e-18; ratio nan; bends: axis error 4e-16
+rule kappa 0.400: largest step of phi 0.1: other 14 equations 5e-02; light edge +4.020473e-05; sum of neighbours - 6 phi +0.000000e+00; ratio nan; bends: axis error 3e-16
+rule kappa 0.400: largest step of phi 0.3: other 14 equations 2e-01; light edge +1.138609e-03; sum of neighbours - 6 phi +2.428613e-17; ratio nan; bends: axis error 3e-16
+rule kappa 0.400: largest step of phi 0.3: other 14 equations 2e-01; light edge +3.550823e-04; sum of neighbours - 6 phi +0.000000e+00; ratio nan; bends: axis error 6e-16
+rule kappa 0.400: largest step of phi 0.6: other 14 equations 4e-01; light edge +4.580849e-03; sum of neighbours - 6 phi +4.857226e-17; ratio nan; bends: axis error 3e-16
+rule kappa 0.400: largest step of phi 0.6: other 14 equations 3e-01; light edge +1.380345e-03; sum of neighbours - 6 phi +0.000000e+00; ratio nan; bends: axis error 4e-16
+shapes change by e^0.1: sizes [1.    1.    0.999 0.997 0.995 0.992 0.988 0.982]  largest left side, all 15, inner sheets: 8e-15
+shapes change by e^0.3: sizes [1.    1.    0.95  0.885 0.812 0.727 0.634 0.535]  largest left side, all 15, inner sheets: 5e-15
+shapes change by e^0.6: sizes [ 1.     1.     0.848  0.501 -0.117 -0.804 -1.451 -2.056]  largest left side, all 15, inner sheets: 3e+00
+shapes change by e^0.35: sizes [1.    1.    0.967 0.913 0.855 0.769 0.632 0.469]  largest left side, all 15, inner sheets: 1e-14
