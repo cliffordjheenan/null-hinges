@@ -1,0 +1,237 @@
+% paper.tex -- set after Macmillan's mathematical books of the 1870s (clifford.sty). Build: tectonic -X compile paper.tex
+\documentclass[10pt]{article}
+\usepackage{amsmath}
+\usepackage{clifford}
+\usepackage{tikz}
+\setrunninghead{Null hinges in Regge calculus}
+\medmuskip=4mu plus 2mu minus 2mu
+\usepackage[hidelinks]{hyperref}
+\usepackage{xurl}
+\newcommand{\bone}{\mathbf{1}}
+\newcommand{\tfr}[2]{{\textstyle\frac{#1}{#2}}}
+\begin{document}
+\title{Null hinges and the vanishing of leading-order graviton birefringence in Regge calculus}
+\author{Clifford James Heenan\\[0.2\baselineskip]{\normalfont\small Independent}}
+\date{Draft, 22 December 2026}
+\maketitle
+
+\begin{abstract}
+Regge calculus on the Kuhn triangulation of the hypercubic lattice, with flat background $g_\kappa=I-\kappa\,\bone\bone^{\top}$, gives the two linear polarizations of a gravitational wave different speeds at relative order $(k\lambda)^2$, where $\lambda$ is
+the lattice spacing. Washburn and Allahyarov derived the splitting for $\kappa>\frac12$ and noted that its continuation vanishes at $\kappa=\frac13$, outside the range of the derivation. We show that the linearized deficit angle of a hinge, divided by the area of the hinge, depends on the background only through a factor common to all hinges, so that the quadratic action has a finite limit at $\kappa=\frac13$, the same from both sides,
+and that in this limit the splitting vanishes in every direction. At this value the coordinate hyperplanes are null, and so are 24 of the 50 hinges in a unit cell. A null hinge then enters only the Regge equation of its own null edge, and the equations that remain force the
+leading deficit angles on the hinges of type $(1,3,4)$ to be zero. The vanishing of the splitting reduces to one plane wave, which we work out in full. Why that last sum is zero we leave open.
+\end{abstract}
+
+\section{The background with null hyperplanes}
+Regge calculus replaces a curved spacetime by flat simplices; the curvature is carried by the triangles, called hinges, as deficit angles, and the action is the sum over hinges of area times deficit angle \cite{Regge1961}. In the Kuhn triangulation \cite{Kuhn1960} of $\mathbf{Z}^4$ each unit cell is cut into 24 simplices, one for each order of the four coordinate steps
+$e_1,\dots,e_4$. An edge joins $x$ to $x+e_S$, with $e_S=\sum_{a\in S}e_a$ for a non-empty $S\subseteq\{1,2,3,4\}$, so there are fifteen edges at each vertex. A hinge $(P|Q)$, with $P$ and $Q$ disjoint and non-empty, has the vertices $x$, $x+e_P$, $x+e_P+e_Q$; there are fifty at each vertex. Ro\v{c}ek and Williams \cite{RocekWilliams1981,RocekWilliams1984} used this lattice for small fluctuations about flat space, in Euclidean signature, and showed that the continuum theory is recovered at long wavelength.
+
+On the flat background $g_\kappa=I-\kappa\,\bone\bone^{\top}$ of \cite{WashburnAllahyarov2026}, with $\bone=(1,1,1,1)$, an edge of $n$ steps has squared length $n-\kappa n^2$. The metric is Lorentzian for $\kappa>\frac14$, with $\bone$ timelike. We follow the classes of \cite{WashburnAllahyarov2026}: hinges of
+type $(1,1,2)$ are class $A$, types $(1,2,3)$ and $(2,1,3)$ class $B$, types $(1,3,4)$ and $(3,1,4)$ class $C$, type $(2,2,4)$ class $D$. In a unit cell they number 12, 24, 8 and 6.
+
+We consider $\kappa=\frac13$. An edge of three steps is then null, and
+\begin{equation}
+g_{1/3}^{-1}=I-\bone\bone^{\top},
+\end{equation}
+so each coordinate covector is null and the four coordinate hyperplanes are null hyperplanes. A covector $k$ is null when $\sum_{a<b}k_ak_b=0$. Class $B$ hinges lie in these hyperplanes, contain the null edge, and have zero area. Class $A$ hinges are spacelike; classes $C$ and $D$ are timelike.
+
+\begin{cliffordfigure}
+\begin{tikzpicture}[line width=0.5pt,scale=1.55]
+\foreach \a in {90,210,330}{\draw (0,0)--(\a:1);}
+\foreach \a in {30,150,270}{\draw[dashed] (0,0)--(\a:1);}
+\draw (30:1)--(90:1)--(150:1)--(210:1)--(270:1)--(330:1)--cycle;
+\node[above] at (90:1){$e_1$}; \node[below left] at (210:1){$e_2$}; \node[below right] at (330:1){$e_3$};
+\node[below] at (270:1){$e_2+e_3$}; \node[above right] at (30:1){$e_1+e_3$}; \node[above left] at (150:1){$e_1+e_2$};
+\fill (0,0) circle (0.035);
+\end{tikzpicture}
+\caption{The null hyperplane $x_4=0$ at $\kappa=\frac13$, seen along its null direction $e_1+e_2+e_3$. The metric on the quotient is positive, the unit cube projects to a regular hexagon of side $\sqrt{2/3}$, and the vertices $0$ and $e_1+e_2+e_3$ fall on the centre.
+Each of the six radii is one class $B$ hinge seen edge on: full lines the hinges $(a|bc)$, broken lines the hinges $(ab|c)$.}
+\end{cliffordfigure}
+
+\section{The quadratic action}
+Let $s_S(x)$ be the change of the squared length of the edge $x\to x+e_S$. For a hinge $\tau$ with squared sides $p,q,r$ put $16A_\tau^2=2pq+2qr+2rp-p^2-q^2-r^2$, which is positive for a spacelike hinge and negative for a timelike one, and let $|A_\tau|$ be the area.
+The dihedral angle at a spacelike hinge is a boost, at a timelike hinge a rotation. For $\frac14<\kappa<\frac12$ some hinges are spacelike: class $A$, and below $\frac13$ class $B$ also. We take the sum of area times deficit angle with a minus sign at the spacelike hinges, the sign for which the Schl\"afli identity holds in each simplex. To second order the action is then, up to a constant factor,
+\begin{equation}
+\sum_{\tau}\delta(16A_\tau^2)\,\beta_\tau ,\qquad \beta_\tau=\frac{\delta\varepsilon_\tau}{16|A_\tau|},\label{eq:action}
+\end{equation}
+where $\delta\varepsilon_\tau$ is the first-order deficit angle. A tetrahedron in a null hyperplane has infinite dihedral angles, and Neiman \cite{Neiman2013} calls the Regge action of a triangulation with such tetrahedra ill-defined; Sorkin \cite{Sorkin2019} shows that finite and additive angles can still be assigned to wedges with null edges. We use neither, but a limit. Here the contribution of a single simplex to the Hessian diverges as $\kappa\to\frac13$, but the sum over the simplices that share a hinge does not, for the following reason.
+
+\begin{cliffordstatement}{Lemma}\label{lem}Let the background be a flat metric $g$ on a fixed affine triangulation, and let no hinge and no tetrahedron be null. Then $\beta_\tau=\rho_\tau/(8\sqrt{|\det g|})$, where $\rho_\tau$ is a linear function of the changes $s$ that does not depend on $g$.
+\end{cliffordstatement}
+
+\begin{cliffordproof}In each simplex $\sigma$ the changes $s$ define a symmetric tensor $h_\sigma$ with lower indices, by $h_\sigma(e,e)=s_e$ on its edges. Let $\sigma,\sigma'$ share a tetrahedron, and let $n$ be a covector that vanishes on it. Then $h_{\sigma'}-h_\sigma$ vanishes on the tetrahedron, so it is $w\otimes n+n\otimes w$ for one covector $w$. The linear map that fixes the tetrahedron and carries $g+h_\sigma$ to $g+h_{\sigma'}$ is, to first order,
+$1-g^{-1}w\otimes n$. Go once round the hinge $\tau$. The differences of the $h_\sigma$ add to zero, so $\Omega=\sum w\otimes n$ is antisymmetric; every $n$ vanishes on $\tau$, so $\Omega=\rho_\tau\,\nu$, where $\nu_{ab}=\epsilon_{abcd}P^cQ^d$ for the edge vectors $P,Q$ of $\tau$ and the constant symbol $\epsilon$. No step so far has used $g$.
+The holonomy is $1-g^{-1}\Omega$. It is also the rotation or boost by $\delta\varepsilon_\tau$ in the normal plane, whose area form is $\sqrt{|\det g|}\,\nu/2|A_\tau|$. Hence, with the sign of $\nu$ chosen, $\rho_\tau=\sqrt{|\det g|}\,\delta\varepsilon_\tau/2|A_\tau|$, and $\beta_\tau=\delta\varepsilon_\tau/16|A_\tau|$.
+\end{cliffordproof}
+
+Here $|\det g_\kappa|=4\kappa-1$, and $\delta(16A_\tau^2)$ is linear in $g$. The Hessian is therefore $(4\kappa-1)^{-1/2}$ times an affine function of $\kappa$, and has a finite limit at $\kappa=\frac13$ from both sides, in which $\beta_\tau$ is finite on class $B$ also. We define the quadratic action at $\kappa=\frac13$ by this limit, and leave out the factor $(4\kappa-1)^{-1/2}$ from here on.
+
+As a check of the signs, the second variation for one simplex was computed from the angles themselves,
+by numerical differentiation, at five values of $\kappa$ between $\frac14$ and $\frac12$ and two above; it agrees with the form used here to a relative error below $10^{-9}$. The independence of $g$ was checked in exact arithmetic on all fifty hinges at six values of $\kappa$.
+
+For a plane wave we write $s_S(x)=s_S\,e^{ik\cdot(x+e_S/2)}$, with $k_S=\sum_{a\in S}k_a$, and take $\beta_\tau$ at the midpoint of the long edge of $\tau$. At $\kappa=\frac13$, with $\{i,j,a,b\}=\{1,2,3,4\}$ and $K=k_1+k_2+k_3+k_4$,
+\begin{align}
+\tfr43\beta_{(i|j)}={}&s_{ij}+s_a\cos\tfr{K+k_b}2+s_b\cos\tfr{K+k_a}2-s_{ab}\cos\tfr K2\notag\\
+&-s_{ija}\cos\tfr{k_a}2-s_{ijb}\cos\tfr{k_b}2+s_{1234}\cos\tfr{k_a-k_b}2,\label{eq:A}\\
+\tfr43\beta_{(i|T)}={}&e^{ik_i/2}\Bigl[s_T-\sum_{l\in T}s_{T\setminus l}\cos\tfr{k_l}2\notag\\&\qquad\quad+\sum_{l\in T}s_l\cos\tfr{k_{l'}-k_{l''}}2\Bigr],\label{eq:C}\\
+\tfr83\beta_{(P|Q)}={}&\sum_{S}(-1)^{|S|}s_S\,e^{i(k_{P\setminus S}-k_{Q\setminus S})/2}.\label{eq:D}
+\end{align}
+Here $X\setminus Y$ is the set of the elements of $X$ that are not in $Y$. In (\ref{eq:C}) $T$ is the complement of $i$, and $l',l''$ are the other two elements of $T$; in (\ref{eq:D}) $|P|=|Q|=2$. The hinge $(Q|P)$ has the response of $(P|Q)$ with $k\to-k$. We do not need the class $B$ response.
+
+\section{A null hinge enters one Regge equation}
+For a triangle with squared sides $p,q$ and long side $r$,
+\begin{align}
+\tfr12\delta(16A^2)={}&(q+r-p)\,\delta p+(p+r-q)\,\delta q\notag\\
+&+(p+q-r)\,\delta r.\label{eq:area}
+\end{align}
+At $\kappa=\frac13$ the edges of one, two, three and four steps have squared lengths $\frac23,\frac23,0,-\frac43$. The coefficients are those of Table 1.
+
+\begin{cliffordtable}
+\begin{tabular}{lcccc}
+class & no. & side 1 & side 2 & long side\\[2pt]
+$A$, $(1,1,2)$ & 12 & $\frac23$ & $\frac23$ & $\frac23$\\[2pt]
+$B$, $(1,2,3)$ & 24 & $0$ & $0$ & $\frac43$\\[2pt]
+$C$, $(1,3,4)$ & 8 & $-2$ & $-\frac23$ & $2$\\[2pt]
+$D$, $(2,2,4)$ & 6 & $-\frac43$ & $-\frac43$ & $\frac83$
+\end{tabular}
+\caption{Derivative of the squared area of a hinge with respect to its squared sides at $\kappa=\frac13$, as in equation (\ref{eq:area}). For $(3,1,4)$ the first two entries of class $C$ are exchanged.}
+\end{cliffordtable}
+
+The Regge equation of an edge is the sum, over the hinges that contain it, of this coefficient times $\beta_\tau$. The zeros in Table 1 say that \textit{a null hinge appears in the equation of its null edge and in no other}.
+
+It does appear in that one. Regge (\cite{Regge1961}, section 6) gave a null hinge zero area and zero deficit angle, and it is said to contribute nothing to the action (\cite{Sorkin2019}, section on the Regge action; \cite{Borissova2024}, below equation (3)). That holds for the value of the action. In Regge's field equations, his (5), the deficit angle is multiplied by the cotangent of the angle opposite the edge, and for the null edge of a null hinge that cotangent is infinite: the term has the form $0\cdot\infty$. In the second variation the area enters through $\delta(16A_\tau^2)$, which is not zero on class $B$, and the deficit angle through its ratio to the area, which by Lemma~\ref{lem} has a finite limit although both tend to zero. The null-strut calculus of Kheyfets, LaFave and Miller \cite{Kheyfets1990} is built on null edges, but its triangles have three spacelike edges, or two null and one spacelike, and none of them is null.
+
+\begin{cliffordstatement}{Proposition}\label{prop}Let $\kappa=\frac13$ and let $s$ be a long-wave solution: a transverse-traceless metric wave with $k$ null, together with the changes of edge length at order $k^2$ that the Regge equations require. Then at order $k^2$, for all $i\neq j$,
+\begin{gather}
+\beta_{(i|T)}=0,\qquad \beta_{(i|j)}=2\,\beta_{(ij|ab)},\\
+\beta_{(12|34)}+\beta_{(13|24)}+\beta_{(14|23)}=0 .
+\end{gather}
+\end{cliffordstatement}
+
+\begin{cliffordproof}A constant or linearly varying change of the metric leaves the lattice flat, so $\beta$ begins at order $k^2$, and at that order $\beta_{(P|Q)}=\beta_{(Q|P)}$. By Table 1 the equations of the edges of two, one and four steps are
+\begin{align}
+\tfr43\beta_{(i|j)}-\tfr83\beta_{(ij|ab)}&=0,\\
+\tfr43\sum_{j\neq i}\beta_{(i|j)}-4\beta_{(i|T)}&=0,\\
+4\sum_i\beta_{(i|T)}+\tfr{16}3\,\Sigma&=0,\qquad \Sigma=\sum_{\text{pairings}}\beta_{(ij|ab)} .
+\end{align}
+The first gives $\beta_{(i|j)}=2\beta_{(ij|ab)}$; the second then gives $\beta_{(i|T)}=\frac23\Sigma$ for each $i$; the third becomes $16\,\Sigma=0$.
+\end{cliffordproof}
+
+The class $C$ deficit angles therefore vanish at leading order, for every direction and polarization, and the zeros of class $B$ in Table 1 are what closes the system: with them the three equations contain no class $B$ response. The equations of the three-step edges, which do contain it, are not used.
+
+The first part of this has a precedent at $\kappa=0$. There class $B$ hinges are right triangles, and it is the coefficient of their long side that is zero, so the equation of a three-step edge contains class $C$ alone. Ro\v{c}ek and Williams \cite{RocekWilliams1981}, equations (6) and (7), found that four variables, the deficits of triangles interior to the hypercube, are then constrained to vanish. These are the class $C$ deficit angles, and at $\kappa=0$ they vanish at every wavelength. At $\kappa=\frac13$ the zeros are at the two short sides instead, and we have the result at leading order only.
+
+\section{The splitting is one number}
+Let $h_{ab}$ be transverse and traceless with $k$ null, $s^{(0)}_S=h(e_S,e_S)$, and let $x_S$ be the changes at order $k^2$. Let $E_S(h)$ be the left side of the Regge equation of the edge $S$ at order $k^4$, evaluated on $s^{(0)}+x$. First-order perturbation theory gives the speed coefficients $c_\pm$, defined by $\omega/|q|=1+c_\pm|q|^2\lambda^2+\cdots$, as the
+eigenvalues, up to a common factor, of the symmetric form
+\begin{equation}
+E(h',h)=\sum_S h'(e_S,e_S)\,E_S(h).
+\end{equation}
+Since a displacement of the vertices leaves the action unchanged, $\sum_{S\ni a}k_S E_S=0$ for each $a$, and $E$ does not change when $k\xi^{\top}+\xi k^{\top}$ is added to $h$.
+
+Let $m$ be a complex covector, null and orthogonal to $k$, not a multiple of it. The circular polarizations are $mm^{\top}$, for the two families of such $m$, and $c_+=c_-$ exactly when $E(mm^{\top},mm^{\top})=0$ for both families. Write $k=\chi\tilde\chi$ and $m=\chi\tilde\psi$ in two-component spinors. The $x_S$ may be taken as polynomials, of degree two in $k$ and two in $m$ (section 5), so $E$ is a polynomial. Then $E(mm^{\top},mm^{\top})$ is of degree 8 in $\chi$, 4 in
+$\tilde\chi$ and 4 in $\tilde\psi$, and is unchanged when a multiple of $\tilde\chi$ is added to $\tilde\psi$. Hence
+\begin{equation}
+E(mm^{\top},mm^{\top})=[\tilde\chi\tilde\psi]^4\,F(\chi).
+\end{equation}
+The even permutations of the four axes act on $\chi$ as the rotation group of the tetrahedron, and $F$ is invariant under them. The invariant forms of degree 8 are multiples of a single one: the number of independent invariants is $\frac1{12}(9+3\cdot1+8\cdot0)=1$. That form vanishes only on the threefold axes. The odd permutations exchange the two families. The tetrahedral form of the
+splitting is in \cite{WashburnAllahyarov2026}, equation (24), obtained there by another argument.
+
+So $F$ is zero for every wave if it is zero for one $\chi$ that is not on a threefold axis. As $k$ may be complex, we may choose the wave.
+
+\section{One wave}
+We take
+\begin{equation}
+k=(1,i,-1,-i),\ \ m=(1,\eta,1,\eta),\ \ \eta^2=-4\eta-1.
+\end{equation}
+Both are null and they are orthogonal. The permutation $(13)(24)$ is a half-turn about a face axis; it takes $k$ to $-k$ and leaves $m$ unchanged, so $\chi$ lies on that axis.
+
+A constant change of the metric may be added to $x$ without altering $E$, and we use this to put $x_S=0$ for edges of one and two steps. Proposition~\ref{prop} then fixes the others: $\beta_{(i|T)}=0$ gives
+\begin{equation}
+x_T=-\tfr14\sum_{l\in T}\bigl(m_l^2k_{l'}k_{l''}+m_{l'}m_{l''}k_l^2\bigr),
+\end{equation}
+that is $x_{123}=x_{134}=-\frac32\eta$ and $x_{124}=x_{234}=\frac32\eta$, and $\Sigma=0$ gives $x_{1234}=-\frac13(1+2\eta)$. The equations of the three-step edges at order $k^2$ then hold also, by the four identities $\sum_{S\ni a}k_SE_S=0$ at that order, since no $k_T$ is zero.
+
+Equations (\ref{eq:A})--(\ref{eq:D}), expanded to order $k^4$, now give the responses, and Table 1 the equations. For one, two and four steps, with superscripts for the order in $k$,
+\begin{align}
+E_i&=\tfr43\sum_{j\neq i}\bigl(\beta^{(4)}_{(i|j)}-\tfr18k_j^2\beta^{(2)}_{(i|j)}\bigr)-4\hat\beta^{(4)}_{(i|T)},\\
+E_{ij}&=\tfr43\beta^{(4)}_{(i|j)}-\tfr83\bar\beta^{(4)}_{(ij|ab)}+\tfr13k_{ab}^2\beta^{(2)}_{(ij|ab)},\\
+E_{1234}&=4\sum_i\hat\beta^{(4)}_{(i|T)}+\tfr{16}3\sum_{\text{pairings}}\bar\beta^{(4)}_{(ij|ab)} .
+\end{align}
+A bar denotes the mean over the hinge and its reverse, and $\hat\beta$ the bracket of (\ref{eq:C}) times $\frac34$. Terms in the third-order responses are absent because these vanish on classes $A$ and $D$ and $\hat\beta$ is even in $k$. For three steps $E_T$ follows from the four equations $\sum_{S\ni a}k_SE_S=0$, in which $k_T=-k_i\neq0$ because $K=0$, so the class $B$ response is not required. The values are in Table 2.
+
+\begin{cliffordtable}
+\begin{tabular}{lcc}
+edges $S$ & $m_S^2$ & $E_S$\\[2pt]
+$1,\ 3$ & $1$ & $-\frac{7}{96}-\frac{19}{32}\eta$\\[3pt]
+$2,\ 4$ & $-1-4\eta$ & $\frac{7}{96}-\frac{29}{96}\eta$\\[3pt]
+$12,\ 34$ & $-2\eta$ & $\frac{7}{48}\eta-i\,(\frac16+\frac13\eta)$\\[3pt]
+$14,\ 23$ & $-2\eta$ & $\frac{7}{48}\eta+i\,(\frac16+\frac13\eta)$\\[3pt]
+$13$ & $4$ & $-\frac{3}{16}-\frac{59}{48}\eta$\\[3pt]
+$24$ & $-4-16\eta$ & $\frac{3}{16}-\frac{23}{48}\eta$\\[3pt]
+$123,\ 134$ & $3$ & $\frac{25}{96}+\frac{65}{96}\eta$\\[3pt]
+$124,\ 234$ & $-3-12\eta$ & $-\frac{25}{96}-\frac{35}{96}\eta$\\[3pt]
+$1234$ & $-8\eta$ & $\frac{49}{24}\eta$
+\end{tabular}
+\caption{The wave of this section: $m_S^2$, with $m_S=\sum_{a\in S}m_a$, and the Regge equation $E_S$ at order $k^4$. Products are reduced by $\eta^2=-4\eta-1$.}
+\end{cliffordtable}
+
+The sum of the products of the two columns over the fifteen edges is zero. With section 4 this gives
+
+\begin{cliffordstatement}{Theorem}\label{thm}On the background $g_{1/3}$, with the quadratic action defined as the limit $\kappa\to\frac13$, the two polarizations of the Regge graviton have equal speeds at relative order $(k\lambda)^2$, for every direction of propagation.
+\end{cliffordstatement}
+
+Their common coefficient, in the notation of \cite{WashburnAllahyarov2026} with $\hat n$ the direction in which the wave travels and $\hat n_1,\hat n_2,\hat n_3$ its components along $\frac12(1,1,-1,-1)$, $\frac12(1,-1,1,-1)$ and $\frac12(1,-1,-1,1)$, is
+\begin{equation}
+c(\hat n)=-\frac{1+\hat n_1^4+\hat n_2^4+\hat n_3^4}{144}-\frac{\hat n_1\hat n_2\hat n_3}{12\sqrt3}.\label{eq:c}
+\end{equation}
+This is the continuation of their equations (22) and (23) to $\kappa=\frac13$. We checked it at $\kappa=\frac13$ in exact arithmetic in twelve rational directions, on which the six invariants of degree at most eight are independent; by the degree argument of their section 3.4 it then holds in all.
+The anisotropy and the difference between opposite directions remain: along the threefold axes $c$ is $0$ in one sense and $-\frac1{54}$ in the other.
+
+\section{What is known, and what is open}
+Dolu \cite{Dolu2026} studied the Regge action on this triangulation with four null generators, which is $\kappa=1$, and in a family of backgrounds that is $\kappa=(1+3\Lambda)/4$ in our notation, with $\Lambda$ the square of the time scale there. For $\kappa=1$ the two speeds are tabulated in five directions; they differ except along the threefold axes. The family is taken for $\kappa>\frac12$, and the value $\frac13$ is not discussed. 
+
+Lemma~\ref{lem} has forerunners. Christiansen \cite{Christiansen2011}, Proposition 3.1, obtains the linearized deficit angle in three dimensions, about the Euclidean metric, from the holonomy round an edge, as we do here. Gopalakrishnan, Neunteufel, Sch\"oberl and Wardetzky \cite{Gopalakrishnan2023}, Theorems 3.20 and 4.1, linearize the curvature of piecewise smooth Riemannian metrics in any dimension, with a term on the hinges. Dolu \cite{Dolu2026b} finds the independence of the background on this lattice by numerical and exact spot checks. We have not found it stated with a proof for Lorentzian backgrounds, and give the proof because the limit rests on it.
+
+Washburn and Allahyarov \cite{WashburnAllahyarov2026} give the splitting $c_+-c_-$ as the factor
+\begin{equation}
+s=\frac{\kappa(3\kappa-1)(5\kappa-1)}{6(2\kappa-1)}
+\end{equation}
+times a function of direction, for $\kappa>\frac12$, where every hinge is timelike. In the supplement to an earlier version \cite{WashburnAllahyarovZenodo} they note that the continued $s$ vanishes at $\frac15$, where the triangulation has a larger symmetry, and at $\frac13$, for which no reason is given, and that neither value lies in the range of the derivation. Their second paper \cite{WashburnAllahyarovSecond} excludes $\frac14<\kappa\le\frac12$ because hinges there are not all timelike. The zero as a property of the formula is
+theirs. At $\kappa=0$ the splitting vanishes at every wavelength \cite{BeltracchiWashburn2026}, Theorem 4.2. What is added here is that the quadratic action has a finite limit at $\kappa=\frac13$ and the splitting vanishes there; that $\kappa=\frac13$ is the background with null coordinate hyperplanes; and Proposition~\ref{prop}. To our knowledge these have not been given before; the search made so far is not complete.
+
+Proposition~\ref{prop} does not by itself give Theorem~\ref{thm}. The form $E$ at order $k^4$ also contains the responses at order $k^4$, which the proposition does not constrain, and we have no argument from the null hinges for their part of the sum. We state this as a question: \textit{is there a reason, other than the calculation, for the sum over Table 2 to vanish?}
+
+One fact bears on it. For the area Regge action, whose variables are the areas of the hinges, the splitting has the factor \cite{WashburnAllahyarov2026}, equation (31),
+\begin{equation}
+s^{A}=\frac{\kappa(3\kappa-1)(4\kappa-1)(5\kappa-1)}{6(4\kappa+1)(28\kappa^2-6\kappa-1)},
+\end{equation}
+which has the same zeros at $\frac15$ and $\frac13$. It too is derived for $\kappa>\frac12$, and the block eliminated in that derivation is singular at $\kappa=\frac13$, so this is a property of the formula only. It suggests that the reason, if there is one, does not depend on the choice of the edge lengths as variables.
+
+The results are limited to the quadratic action and to the first correction at long wavelength. The full frequency spectrum at $\kappa=\frac13$ contains solutions that grow with time at shorter wavelengths, found numerically at $|q|\lambda=0.25$ in some of the directions sampled and at $0.3$ in most, and not seen up to $0.2$, so this background is not proposed as a model of spacetime. Nothing in the Regge equations selects $\kappa=\frac13$.
+
+\section*{Tool and computational resource disclosure}
+The computations, the derivations, the literature search and the drafting of this paper were carried out with Claude (Anthropic), an AI model, under the author's direction. The author's questions about null hyperplanes and their flattened cells led to this background. The computations are in Python, in exact rational arithmetic except for the dihedral angles and the full frequency spectrum. The script \texttt{check.py} compares equations (\ref{eq:A})--(\ref{eq:D}) with the lattice Hessian,
+checks Proposition~\ref{prop} on this wave, recomputes Table 2 from the printed equations, and checks (\ref{eq:c}); \texttt{thirdorder.py} checks the statements of section 5 on the order $k^3$ responses and the order $k^2$ equations; \texttt{real-angles.py} compares the action with the dihedral angles, and \texttt{growth.py} finds the growing solutions, both in floating point. The scripts and the output of their runs are at \url{https://github.com/cliffordjheenan/null-hinges}, release v0.1. A second program, written afterwards without the code of the first, finds the two speeds from the roots of the full determinant: at $\kappa=\frac13$ their difference divided by $|q|^2$ tends to zero in four random directions and the mean to (\ref{eq:c}), and at $\kappa=0.30$, $0.36$ and $0.6$ the difference does not vanish. The same assistant wrote both. No proof assistant was used. The argument has not yet been read by a person who works in the field.
+
+Responsibility for the correctness of the arguments and results, and for the completeness and accuracy of the citations, rests with the author. No automated system is credited as an author.
+
+\begin{thebibliography}{99}
+\bibitem{BeltracchiWashburn2026} P. Beltracchi and J. Washburn, Graviton modes on the Kuhn lattice: Euclidean continuation and Lorentzian propagation, Research Square, version 1 (24 November 2026). \url{https://doi.org/10.21203/rs.3.rs-11826151/v1}.
+\bibitem{Borissova2024} J. Borissova, B. Dittrich, D. Qu and M. Schiffer, Spikes and spines in 4D Lorentzian simplicial quantum gravity, arXiv:2407.13601v2 (2024).
+\bibitem{Christiansen2011} S. H. Christiansen, On the linearization of Regge calculus, Numerische Mathematik \textbf{119}, 613--640 (2011). \url{https://doi.org/10.1007/s00211-011-0394-z}.
+\bibitem{Dolu2026} G. Dolu, Lorentzian Regge gravity on a four-null lattice: Einstein limit, nonlinear graviton interactions, Newtonian gravity, and microscopic instability -- Four-null part 1, Zenodo (9 October 2026). \url{https://doi.org/10.5281/zenodo.23250815}. The manuscript there, of 8 October, has another title.
+\bibitem{Dolu2026b} G. Dolu, Quantum fields on a four-null causal lattice: spin-dependent ultraviolet structure, infrared universality, and causality--stability separation -- Four-null part 2, section 3.1, Zenodo (14 October 2026). \url{https://doi.org/10.5281/zenodo.23354359}. The manuscript there, of 13 October, has another title.
+\bibitem{Gopalakrishnan2023} J. Gopalakrishnan, M. Neunteufel, J. Sch\"oberl and M. Wardetzky, Generalizing Riemann curvature to Regge metrics, arXiv:2311.01603v4 (2023).
+\bibitem{Kheyfets1990} A. Kheyfets, N. J. LaFave and W. A. Miller, Null-strut calculus. II. Dynamics, Physical Review D \textbf{41}, 3637--3651 (1990). \url{https://doi.org/10.1103/PhysRevD.41.3637}.
+\bibitem{Kuhn1960} H. W. Kuhn, Some combinatorial lemmas in topology, IBM Journal of Research and Development \textbf{4}, 518--524 (1960). \url{https://doi.org/10.1147/rd.45.0518}.
+\bibitem{Neiman2013} Y. Neiman, A look at area Regge calculus, arXiv:1308.1012 (2013).
+\bibitem{Regge1961} T. Regge, General relativity without coordinates, Il Nuovo Cimento \textbf{19}, 558--571 (1961). \url{https://doi.org/10.1007/BF02733251}.
+\bibitem{RocekWilliams1981} M. Ro\v{c}ek and R. M. Williams, Quantum Regge calculus, Physics Letters B \textbf{104}, 31--37 (1981). \url{https://doi.org/10.1016/0370-2693(81)90848-0}.
+\bibitem{RocekWilliams1984} M. Ro\v{c}ek and R. M. Williams, The quantization of Regge calculus, Zeitschrift f\"ur Physik C \textbf{21}, 371--381 (1984). \url{https://doi.org/10.1007/BF01581603}.
+\bibitem{Sorkin2019} R. D. Sorkin, Lorentzian angles and trigonometry including lightlike vectors, arXiv:1908.10022v2 (2019).
+\bibitem{WashburnAllahyarov2026} J. Washburn and E. Allahyarov, Birefringent gravitons in Lorentzian Regge calculus on the Kuhn lattice, arXiv:2612.04408v1 (2026).
+\bibitem{WashburnAllahyarovZenodo} J. Washburn and E. Allahyarov, Birefringent gravitons in Lorentzian Regge calculus, supplementary information, section S4.1, Zenodo (25 November 2026). \url{https://doi.org/10.5281/zenodo.24543882}.
+\bibitem{WashburnAllahyarovSecond} J. Washburn and E. Allahyarov, Second-order flatness selects the Regge weight on the Kuhn lattice, arXiv:2612.04409v1 (2026).
+\end{thebibliography}
+\end{document}

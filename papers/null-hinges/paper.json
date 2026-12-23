@@ -1,0 +1,7 @@
+{
+  "title": "Null hinges and the vanishing of leading-order graviton birefringence in Regge calculus",
+  "authors": [
+    "Clifford James Heenan"
+  ],
+  "abstract": "Regge calculus on the Kuhn triangulation of the hypercubic lattice, with flat background I − κJ (I the identity, J the matrix of ones), gives the two linear polarizations of a gravitational wave different speeds at relative order (kλ)², where λ is the lattice spacing. Washburn and Allahyarov derived the splitting for κ > 1/2 and noted that its continuation vanishes at κ = 1/3, outside the range of the derivation. We show that the linearized deficit angle of a hinge, divided by the area of the hinge, depends on the background only through a factor common to all hinges, so that the quadratic action has a finite limit at κ = 1/3, the same from both sides, and that in this limit the splitting vanishes in every direction. At this value the coordinate hyperplanes are null, and so are 24 of the 50 hinges in a unit cell. A null hinge then enters only the Regge equation of its own null edge, and the equations that remain force the leading deficit angles on the hinges of type (1,3,4) to be zero. The vanishing of the splitting reduces to one plane wave, which we work out in full. Why that last sum is zero we leave open."
+}

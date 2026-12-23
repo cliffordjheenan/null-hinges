@@ -1,0 +1,23 @@
+A. printed responses equal the lattice Hessian's, orders 0-4, 25 random (k, h, x): True
+B. order 2: class C zero True ; D sum zero True ; A = 2D True
+   D2 [1/4 1/2c -3/4ic, -1/2 -1c, 1/4 1/2c 3/4ic] 
+   A4 {(0, 1): -1/16i -13/64c -1/8ic, (0, 2): -9/64 -15/64c, (0, 3): 1/16i -13/64c 1/8ic, (1, 2): 1/16i -13/64c 1/8ic, (1, 3): 9/64 21/64c, (2, 3): -1/16i -13/64c -1/8ic} 
+   C4 [7/128 13/128c, -7/128 -15/128c, 7/128 13/128c, -7/128 -15/128c] 
+   D4 [3/32i 1/32c 3/16ic, 11/32c, -3/32i 1/32c -3/16ic]
+   E 1    -7/96 -19/32c    m_S^2 1
+   E 2    7/96 -29/96c    m_S^2 -1 -4c
+   E 3    -7/96 -19/32c    m_S^2 1
+   E 4    7/96 -29/96c    m_S^2 -1 -4c
+   E 12   -1/6i 7/48c -1/3ic    m_S^2 -2c
+   E 13   -3/16 -59/48c    m_S^2 4
+   E 14   1/6i 7/48c 1/3ic    m_S^2 -2c
+   E 23   1/6i 7/48c 1/3ic    m_S^2 -2c
+   E 24   3/16 -23/48c    m_S^2 -4 -16c
+   E 34   -1/6i 7/48c -1/3ic    m_S^2 -2c
+   E 123  25/96 65/96c    m_S^2 3
+   E 124  -25/96 -35/96c    m_S^2 -3 -12c
+   E 134  25/96 65/96c    m_S^2 3
+   E 234  -25/96 -35/96c    m_S^2 -3 -12c
+   E 1234 49/24c    m_S^2 -8c
+   sum over the 15 edges: 0
+C. c+ = c- = -(1 + I4)/144 - I3/(12 sqrt 3) in 12 directions: True ; rank of the six invariants there 6

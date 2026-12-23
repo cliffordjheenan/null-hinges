@@ -1,0 +1,2 @@
+b3 zero on A, C, D: True
+all fifteen order-2 equations hold: True

@@ -1,0 +1,36 @@
+kappa 1/3: not Hermitian by 2.2e-51; with class B left out 0.49; with class C left out 1.5
+  direction 0 |q| 0.08: c+ (-0.014579193 + 5.9640044e-38j) c- (-0.014575208 + 1.3034206e-47j) | difference 3.9858e-6 | mean (-0.014577201 + 2.9820022e-38j) equation (19) -0.007006645 or, axis reversed, -0.014581778
+  direction 0 |q| 0.04: c+ (-0.014581132 - 2.4867061e-46j) c- (-0.014580137 - 1.508683e-46j) | difference 9.9545e-7 | mean (-0.014580635 - 1.9976946e-46j) equation (19) -0.007006645 or, axis reversed, -0.014581778
+  direction 1 |q| 0.08: c+ (-0.013595825 + 5.6641926e-43j) c- (-0.013602198 + 1.4410189e-48j) | difference 6.3732e-6 | mean (-0.013599011 + 2.8321035e-43j) equation (19) -0.013935897 or, axis reversed, -0.013602102
+  direction 1 |q| 0.04: c+ (-0.013600535 + 8.6279736e-46j) c- (-0.013602126 - 4.2864242e-48j) | difference 1.5916e-6 | mean (-0.01360133 + 4.2925547e-46j) equation (19) -0.013935897 or, axis reversed, -0.013602102
+  direction 2 |q| 0.08: c+ (-0.011515094 + 8.8932981e-40j) c- (-0.011519961 - 8.6953761e-48j) | difference 4.8669e-6 | mean (-0.011517528 + 4.446649e-40j) equation (19) -0.014331337 or, axis reversed, -0.011520035
+  direction 2 |q| 0.04: c+ (-0.011518801 - 4.0426629e-46j) c- (-0.011520016 - 4.8150582e-47j) | difference 1.2155e-6 | mean (-0.011519409 - 2.2620844e-46j) equation (19) -0.014331337 or, axis reversed, -0.011520035
+  direction 3 |q| 0.08: c+ (-0.0015399362 - 1.0430016e-40j) c- (-0.0015397227 + 5.6600344e-45j) | difference 2.1355e-7 | mean (-0.0015398294 - 5.2147251e-41j) equation (19) -0.017768319 or, axis reversed, -0.0015400677
+  direction 3 |q| 0.04: c+ (-0.0015400349 - 2.7045881e-44j) c- (-0.0015399815 - 1.6403957e-44j) | difference 5.333e-8 | mean (-0.0015400082 - 2.1724919e-44j) equation (19) -0.017768319 or, axis reversed, -0.0015400677
+kappa 3/10: not Hermitian by 3.0e-51; with class B left out 0.49; with class C left out 1.5
+  direction 0 |q| 0.08: c+ (-0.016329583 - 2.1458447e-48j) c- (-0.025427372 + 3.6460424e-47j) | difference 0.0090978 over s 1.455646
+  direction 0 |q| 0.04: c+ (-0.01633056 - 1.1712597e-46j) c- (-0.025427829 + 5.094962e-46j) | difference 0.0090973 over s 1.455563
+  direction 1 |q| 0.08: c+ (-0.013291793 - 2.5539659e-48j) c- (-0.025683186 + 2.0925404e-47j) | difference 0.012391 over s 1.982623
+  direction 1 |q| 0.04: c+ (-0.013292089 + 3.0804238e-47j) c- (-0.02568333 + 1.5995007e-46j) | difference 0.012391 over s 1.982598
+  direction 2 |q| 0.08: c+ (-0.013003358 + 9.0109037e-48j) c- (-0.024568377 - 1.1258178e-47j) | difference 0.011565 over s 1.850403
+  direction 2 |q| 0.04: c+ (-0.013003467 - 1.3861695e-47j) c- (-0.024567815 - 4.1363056e-46j) | difference 0.011564 over s 1.850296
+  direction 3 |q| 0.08: c+ (-0.012825026 + 1.1104101e-46j) c- (-0.017534528 - 3.9414946e-46j) | difference 0.0047095 over s 0.7535202
+  direction 3 |q| 0.04: c+ (-0.012823528 - 1.4849202e-46j) c- (-0.017531897 - 1.3622596e-45j) | difference 0.0047084 over s 0.7533389
+kappa 3/5: not Hermitian by 3.0e-51; with class B left out 0.65; with class C left out 1.5
+  direction 0 |q| 0.08: c+ (-0.37653106 - 5.944621e-48j) c- (-1.4855379 - 4.3342766e-48j) | difference 1.109 over s 1.386259
+  direction 0 |q| 0.04: c+ (-0.38944461 + 3.2773085e-47j) c- (-1.5393345 - 5.5039798e-47j) | difference 1.1499 over s 1.437362
+  direction 1 |q| 0.08: c+ (0.010002034 + 2.2391939e-49j) c- (-1.5067894 - 1.7493661e-45j) | difference 1.5168 over s 1.895989
+  direction 1 |q| 0.04: c+ (0.0098045979 - 4.1465479e-47j) c- (-1.5581621 + 4.8911417e-45j) | difference 1.568 over s 1.959958
+  direction 2 |q| 0.08: c+ (-0.075551121 - 3.7341149e-47j) c- (-1.4900666 - 5.8901776e-46j) | difference 1.4145 over s 1.768144
+  direction 2 |q| 0.04: c+ (-0.077052091 + 2.8712654e-46j) c- (-1.5400919 - 5.3462614e-46j) | difference 1.463 over s 1.8288
+  direction 3 |q| 0.08: c+ (-0.61598187 + 4.8285223e-47j) c- (-1.1902281 - 4.5196955e-48j) | difference 0.57425 over s 0.7178078
+  direction 3 |q| 0.04: c+ (-0.62886408 - 1.7944221e-46j) c- (-1.224077 - 1.3901953e-46j) | difference 0.59521 over s 0.7440162
+kappa 9/25: not Hermitian by 3.8e-51; with class B left out 0.49; with class C left out 1.5
+  direction 0 |q| 0.08: c+ (0.011639459 + 2.8297067e-47j) c- (-0.0083842889 + 1.3384313e-47j) | difference 0.020024 over s 1.460065
+  direction 0 |q| 0.04: c+ (0.011578637 - 3.8867159e-48j) c- (-0.0083984865 + 8.9844611e-47j) | difference 0.019977 over s 1.456665
+  direction 1 |q| 0.08: c+ (0.014389985 + 3.5184619e-47j) c- (-0.012884569 + 3.1831559e-48j) | difference 0.027275 over s 1.98877
+  direction 1 |q| 0.04: c+ (0.014326651 + 2.3305957e-46j) c- (-0.012884297 + 8.9396555e-48j) | difference 0.027211 over s 1.984132
+  direction 2 |q| 0.08: c+ (0.017304977 - 1.7006805e-46j) c- (-0.0081489102 + 4.989309e-49j) | difference 0.025454 over s 1.856013
+  direction 2 |q| 0.04: c+ (0.017243247 - 4.2360622e-46j) c- (-0.0081514245 - 9.2495342e-47j) | difference 0.025395 over s 1.851695
+  direction 3 |q| 0.08: c+ (0.027484715 + 2.5403825e-46j) c- (0.017122234 + 6.1780099e-46j) | difference 0.010362 over s 0.7555975
+  direction 3 |q| 0.04: c+ (0.027438507 - 4.291106e-46j) c- (0.017099898 + 9.0800216e-45j) | difference 0.010339 over s 0.7538569

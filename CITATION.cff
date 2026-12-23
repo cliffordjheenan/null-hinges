@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Null hinges and the vanishing of leading-order graviton birefringence in Regge calculus"
+type: software
+version: "0.1"
+repository-code: "https://github.com/cliffordjheenan/null-hinges"
+authors:
+  - family-names: Heenan
+    given-names: Clifford James
+    orcid: "https://orcid.org/0009-0002-6449-3302"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - Regge calculus
+  - Lorentzian lattice gravity
+  - gravitational birefringence
+  - null hinges

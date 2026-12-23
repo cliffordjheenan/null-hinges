@@ -1,0 +1,10 @@
+table a straight line in the ruler (checked at a third and at the ordinary grid): True 
+  ordinary grid on the same line: True
+|q| 0.05: largest growth per step minus 1, over 10 directions: 1.50e-06; directions with more than 1e-4: 0
+|q| 0.10: largest growth per step minus 1, over 10 directions: 4.26e-07; directions with more than 1e-4: 0
+|q| 0.15: largest growth per step minus 1, over 10 directions: 5.65e-07; directions with more than 1e-4: 0
+|q| 0.20: largest growth per step minus 1, over 10 directions: 6.19e-07; directions with more than 1e-4: 0
+|q| 0.25: largest growth per step minus 1, over 10 directions: 3.87e-03; directions with more than 1e-4: 5
+|q| 0.30: largest growth per step minus 1, over 10 directions: 8.38e-03; directions with more than 1e-4: 9
+|q| 0.50: largest growth per step minus 1, over 10 directions: 1.56e-02; directions with more than 1e-4: 9
+|q| 1.00: largest growth per step minus 1, over 10 directions: 2.87e-02; directions with more than 1e-4: 9

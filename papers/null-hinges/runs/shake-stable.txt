@@ -1,0 +1,22 @@
+table a straight line in the ruler (checked at a third and at the ordinary grid): True 
+  ordinary grid on the same line: True
+ours, c = 4/3
+  size 0.30: waves 24 (noise 3e-15); growing or fading 2; most growth in one step 1.008375; steady shakes, angle per step: [0.0865, 0.0866, 0.6322, 0.6454, 0.6728, 0.6867, 1.1213, 2.0951, 2.4471, 2.4677, 2.4953, 2.5085]
+  size 0.30: waves 24 (noise 3e-15); growing or fading 2; most growth in one step 1.002847; steady shakes, angle per step: [0.0865, 0.6353, 0.6364, 0.6574, 0.6598, 0.6825, 0.6837, 1.1213, 2.0941, 2.0962, 2.4499, 2.4564, 2.4792, 2.4818, 2.5047, 2.5058]
+  size 1.00: waves 24 (noise 5e-15); growing or fading 2; most growth in one step 1.020735; steady shakes, angle per step: [0.2844, 0.2847, 0.2864, 0.2865, 0.5821, 0.5929, 0.6403, 0.666, 0.7338, 0.7451, 1.1184, 1.1186, 2.091, 2.114, 2.1141, 2.4042, 2.4106, 2.4451, 2.4723, 2.5463, 2.5575]
+  size 2.50: waves 24 (noise 8e-14); growing or fading 8; most growth in one step 1.071155; steady shakes, angle per step: [0.4944, 0.7209, 0.7994, 0.8485, 1.094, 1.0965, 2.1121, 2.1156, 2.1651, 2.2812, 2.3406, 2.3914, 2.4357, 2.5308, 2.5858, 2.6491]
+  size 4.00: waves 24 (noise 3e-14); growing or fading 10; most growth in one step 1.089785; steady shakes, angle per step: [0.5026, 0.5315, 0.8351, 0.9042, 1.0677, 1.0686, 2.0447, 2.0454, 2.2938, 2.3197, 2.3962, 2.4579, 2.6091, 2.6388]
+light slower than our walls, c = 5/4
+  size 0.30: waves 24 (noise 3e-15); growing or fading 0; most growth in one step 1.000000; steady shakes, angle per step: [0.0748, 0.0749, 0.7415, 0.7538, 0.7778, 0.7893, 1.0197, 2.215, 2.3531, 2.3632, 2.3873, 2.4011, 2.4809, 2.4812]
+  size 0.30: waves 24 (noise 2e-15); growing or fading 0; most growth in one step 1.000000; steady shakes, angle per step: [0.0748, 0.0749, 0.7444, 0.7455, 0.7646, 0.7667, 0.7859, 0.7869, 1.0197, 2.214, 2.216, 2.3549, 2.3557, 2.3743, 2.3765, 2.3962, 2.3975, 2.4811]
+  size 1.00: waves 24 (noise 1e-14); growing or fading 2; most growth in one step 1.001125; steady shakes, angle per step: [0.244, 0.2451, 0.246, 0.2471, 0.696, 0.7076, 0.7562, 0.7795, 0.832, 0.839, 1.0152, 2.211, 2.2333, 2.2337, 2.3058, 2.3072, 2.3557, 2.381, 2.4337, 2.4781]
+  size 2.50: waves 24 (noise 8e-13); growing or fading 6; most growth in one step 1.018244; steady shakes, angle per step: [0.541, 0.5541, 0.5551, 0.5753, 0.6062, 0.6642, 0.7028, 0.9128, 0.9203, 0.946, 0.978, 0.9841, 2.1885, 2.2585, 2.2816, 2.4233, 2.4675, 2.4691]
+light faster than our walls, c = 3/2
+  size 0.30: waves 24 (noise 5e-15); growing or fading 0; most growth in one step 1.000000; steady shakes, angle per step: [0.1062, 0.1065, 0.46, 0.473, 0.5056, 0.5252, 1.2312, 1.9113, 2.4612, 2.4613, 2.6168, 2.6331, 2.666, 2.6822]
+  size 0.30: waves 24 (noise 4e-15); growing or fading 0; most growth in one step 1.000000; steady shakes, angle per step: [0.106, 0.1061, 0.1065, 0.4629, 0.464, 0.4864, 0.4893, 0.519, 0.5208, 1.2312, 1.9103, 1.9122, 2.4612, 2.6206, 2.6221, 2.6479, 2.6508, 2.6772, 2.6786]
+  size 1.00: waves 24 (noise 6e-15); growing or fading 4; most growth in one step 1.051439; steady shakes, angle per step: [0.3587, 0.363, 0.3978, 0.4056, 0.5733, 0.6007, 1.2332, 1.2337, 1.9076, 1.9289, 2.4545, 2.4561, 2.539, 2.5538, 2.6194, 2.6527, 2.7251, 2.7376]
+  size 2.50: waves 24 (noise 4e-13); growing or fading 8; most growth in one step 1.190226; steady shakes, angle per step: [0.3447, 0.3762, 0.4516, 0.672, 0.7437, 0.7761, 1.2326, 1.2426, 1.928, 1.9293, 1.9804, 1.9891, 2.3566, 2.7144, 2.7698, 2.8093]
+c = 2
+  size 0.30: waves 24 (noise 3e-15); growing or fading 6; most growth in one step 1.002030; steady shakes, angle per step: [0.0002, 0.0316, 0.1182, 0.1297, 1.2319, 1.232, 1.5708, 3.055, 3.0962, 3.1002, 3.1416]
+  size 0.30: waves 24 (noise 3e-15); growing or fading 3; most growth in one step 1.000660; steady shakes, angle per step: [0.0088, 0.0894, 0.095, 0.1039, 0.1077, 0.1383, 0.1413, 1.232, 1.5708, 3.0648, 3.0686, 3.1376, 3.1379, 3.1414]
+  size 1.00: waves 24 (noise 3e-15); growing or fading 0; most growth in one step 1.000000; steady shakes, angle per step: [0.0, 0.0389, 0.0924, 0.2623, 0.3214, 0.3245, 0.3622, 0.4519, 0.4794, 1.2436, 1.2438, 1.5708, 2.8765, 2.8773, 2.9144, 2.915, 3.0981, 3.1022, 3.1416]

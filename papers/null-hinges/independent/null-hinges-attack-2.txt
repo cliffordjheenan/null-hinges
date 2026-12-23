@@ -1,0 +1,10 @@
+kappa 3/5 direction 0 |q| 0.01: difference over s 1.735222
+kappa 3/5 direction 1 |q| 0.01: difference over s 1.454382
+kappa 3/5 direction 2 |q| 0.01: difference over s 1.981155
+kappa 3/5 direction 3 |q| 0.01: difference over s 1.848899
+kappa 1/3 direction 0: C over A 0.0001675 then 4.181e-5 with |q| halved, factor 4.006; B over A 2.004, 2.004; equation left over 1.0e-28
+kappa 1/3 direction 1: C over A 0.0003051 then 7.619e-5 with |q| halved, factor 4.005; B over A 1.361, 1.361; equation left over 1.0e-28
+kappa 1/3 direction 2: C over A 0.0001432 then 7.735e-5 with |q| halved, factor 1.851; B over A 1.537, 1.308; equation left over 1.0e-28
+kappa 9/25 direction 0: C over A 0.4238 then 0.4233 with |q| halved, factor 1.001; B over A 1.476, 1.477; equation left over 1.0e-28
+kappa 9/25 direction 1: C over A 0.4346 then 0.4339 with |q| halved, factor 1.002; B over A 1.173, 1.174; equation left over 1.0e-28
+kappa 9/25 direction 2: C over A 0.3851 then 0.3846 with |q| halved, factor 1.001; B over A 1.105, 1.106; equation left over 1.0e-28
