@@ -1,0 +1,7 @@
+net obtuse, seed 1: 11 corners, 15 triangles, 1440 simplices
+random phi, size 1: other equations checked 69, not exactly zero 0; light-like edges 6, all exactly zero False, ratio to cotangent sum ['1/2']; smallest cotangent pair -0.07; largest step 1.75
+random phi, size 100: other equations checked 69, not exactly zero 0; light-like edges 6, all exactly zero False, ratio to cotangent sum ['1/2']; smallest cotangent pair -0.07; largest step 123.40
+cotangent-harmonic phi, size 30: other equations checked 69, not exactly zero 0; light-like edges 6, all exactly zero True, ratio to cotangent sum ['0']; smallest cotangent pair -0.07; largest step 19.23
+CONTROL plain mean of the neighbours: other equations checked 69, not exactly zero 0; light-like edges 6, all exactly zero False, ratio to cotangent sum ['1/2']; smallest cotangent pair -0.07; largest step 1.49
+CONTROL phi changes along the light-like line: other equations checked 24, not exactly zero 10 (largest 7.5e-01); light-like edges 2, all exactly zero False, ratio to cotangent sum ['nonzero over 0']; smallest cotangent pair 0.38; largest step 1.92
+CONTROL one corner of one sheet moved: other equations checked 24, not exactly zero 0; light-like edges 2, all exactly zero False, ratio to cotangent sum ['nonzero over 0']; smallest cotangent pair 0.38; largest step 1.92

@@ -1,0 +1,17 @@
+dimension 4, seed 1: 7 corners, 6 cells at the centre
+random phi, size 50: folded simplices 0 of 120
+  z 1e-20, direction 1: 150 hinges, near null with D<0 3, D>0 15; largest of 28 other equations 1.3e-17; null edges ['128.975804996', '84.4261911931'], exact ['128.975804996', '84.4261911931'], largest difference 5.0e-17
+  z 1e-20, direction 2: 150 hinges, near null with D<0 9, D>0 9; largest of 28 other equations 5.9e-18; null edges ['128.975804996', '84.4261911931'], exact ['128.975804996', '84.4261911931'], largest difference 5.1e-17
+  z 1e-30, direction 3: 150 hinges, near null with D<0 2, D>0 16; largest of 28 other equations 8.6e-28; null edges ['128.975804996', '84.4261911931'], exact ['128.975804996', '84.4261911931'], largest difference 7.3e-28
+  error at 1e-20 over error at 1e-30: other equations 1.5e+10, null edges 6.8e+10
+phi solves the finite-element equation: folded simplices 0 of 120
+  z 1e-20, direction 1: 150 hinges, near null with D<0 3, D>0 15; largest of 28 other equations 4.9e-18; null edges ['5.53307725468e-19', '2.08390484665e-18'], exact ['0.0', '0.0'], largest difference 2.1e-18
+  z 1e-20, direction 2: 150 hinges, near null with D<0 9, D>0 9; largest of 28 other equations 6.2e-18; null edges ['-1.01557440756e-17', '-7.05021759843e-19'], exact ['0.0', '0.0'], largest difference 1.0e-17
+  z 1e-30, direction 3: 150 hinges, near null with D<0 2, D>0 16; largest of 28 other equations 1.0e-27; null edges ['4.18134597785e-28', '2.06892503066e-29'], exact ['0.0', '0.0'], largest difference 4.2e-28
+  error at 1e-20 over error at 1e-30: other equations 4.7e+9, null edges 5.0e+9
+CONTROL phi changed at one vertex of a null line: folded simplices 0 of 120
+  z 1e-20, direction 1: 150 hinges, near null with D<0 3, D>0 15; largest of 28 other equations 0.26; null edges ['0.468765612981', '0.0675743354247'], exact ['0.0', '0.0'], largest difference 0.47
+  z 1e-20, direction 2: 150 hinges, near null with D<0 9, D>0 9; largest of 28 other equations 0.26; null edges ['0.468765612981', '0.0675743354247'], exact ['0.0', '0.0'], largest difference 0.47
+  z 1e-30, direction 3: 150 hinges, near null with D<0 2, D>0 16; largest of 28 other equations 0.26; null edges ['0.468765612981', '0.0675743354247'], exact ['0.0', '0.0'], largest difference 0.47
+  error at 1e-20 over error at 1e-30: other equations 1.0, null edges 1.0
+exit 0

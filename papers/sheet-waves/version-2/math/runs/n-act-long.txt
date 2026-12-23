@@ -1,0 +1,4 @@
+edge long: 110 triangles, 0 missing; dS/ds 5.0660086313677e-11, half the left side -1.4644246309513e-41, difference 5.07e-11; c3 without light-like triangles 5.066e-11
+  h 0.01: second difference 6.079819993, third 17.70971512
+  h 0.001: second difference 6.079216453, third 17.7001171
+  h 0.0001: second difference 6.079210418, third 17.70002116

@@ -1,0 +1,4 @@
+largest angle 177.69 degrees; total area unchanged by the move (net not folded): True
+random phi, size 50: other equations checked 47, not exactly zero 0; light-like edges 4, all exactly zero False, ratio to cotangent sum ['1/2']; smallest cotangent pair -23.75; largest step 84.85
+cotangent-harmonic: other equations checked 47, not exactly zero 0; light-like edges 4, all exactly zero True, ratio to cotangent sum ['0']; smallest cotangent pair -23.75; largest step 7.79
+CONTROL plain mean: other equations checked 47, not exactly zero 0; light-like edges 4, all exactly zero False, ratio to cotangent sum ['1/2']; smallest cotangent pair -23.75; largest step 7.21

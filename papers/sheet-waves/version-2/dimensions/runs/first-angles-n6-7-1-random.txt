@@ -1,0 +1,7 @@
+dimension 6, seed 1: 8 corners, 13 cells at the centre
+random phi, size 50: folded simplices 0 of 546
+  z 1e-20, direction 1: 1895 hinges, near null with D<0 62, D>0 68; largest of 32 other equations 4.4e-14; null edges ['864.690758178', '783.625999599'], exact ['864.690758178', '783.625999599'], largest difference 1.1e-12
+  z 1e-20, direction 2: 1895 hinges, near null with D<0 94, D>0 36; largest of 32 other equations 3.9e-14; null edges ['864.690758178', '783.625999599'], exact ['864.690758178', '783.625999599'], largest difference 1.2e-12
+  z 1e-30, direction 3: 1895 hinges, near null with D<0 33, D>0 97; largest of 32 other equations 8.4e-24; null edges ['864.690758178', '783.625999599'], exact ['864.690758178', '783.625999599'], largest difference 6.0e-23
+  error at 1e-20 over error at 1e-30: other equations 5.2e+9, null edges 1.8e+10
+exit 0

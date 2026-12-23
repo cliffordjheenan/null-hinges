@@ -1,0 +1,7 @@
+P0 : rank Phi_0 5 ; block on the five long edges, determinant 2048/81
+   Phi_0 on the ten constant metrics all zero: True symmetric: True
+P1: Phi_1 = 0: True  Phi_3 = 0: True  Phi_2, Phi_4 symmetric: True
+P2: Q2 = 2/3 x linearized Einstein form, remainder 0
+CONTROL null triangles dropped : rank Phi_0 5 ; block on the five long edges, determinant -2048/81
+   Phi_0 on the ten constant metrics all zero: True symmetric: False
+exit 0

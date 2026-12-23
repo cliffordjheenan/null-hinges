@@ -1,0 +1,3 @@
+six seed 1 (D) random phi: other 28, not zero 0; light-like ['324900340362', '324900340362']; ratio to half the cotangent sum of its own sheet ['1', '1']
+six seed 1 (D) phi harmonic in its own sheet: other 28, not zero 0; light-like ['0', '0']; ratio to half the cotangent sum of its own sheet ['0/0', '0/0']
+six seed 1 CONTROL harmonic in the next sheet: other 28, not zero 0; light-like ['384470540836', '384470540836']; ratio to half the cotangent sum of its own sheet ['1', '1']

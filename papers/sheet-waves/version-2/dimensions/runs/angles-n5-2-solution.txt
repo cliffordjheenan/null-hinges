@@ -1,0 +1,7 @@
+dimension 5, seed 2: 10 corners, 14 cells at the centre
+phi solves the finite-element equation: folded simplices 0 of 420
+  z 1e-20, direction 1: 920 hinges, near null with D<0 8, D>0 76; largest of 40 other equations 2.6e-15; null edges ['-5.1581316871e-15', '-1.39079859537e-15'], exact ['0.0', '0.0'], largest difference 5.2e-15
+  z 1e-20, direction 2: 920 hinges, near null with D<0 69, D>0 15; largest of 40 other equations 1.5e-15; null edges ['4.68894482791e-15', '1.01534765121e-15'], exact ['0.0', '0.0'], largest difference 4.7e-15
+  z 1e-30, direction 3: 920 hinges, near null with D<0 45, D>0 39; largest of 40 other equations 1.1e-25; null edges ['-1.90500504899e-25', '7.47710028892e-25'], exact ['0.0', '0.0'], largest difference 7.5e-25
+  error at 1e-20 over error at 1e-30: other equations 2.4e+10, null edges 6.9e+9
+exit 0

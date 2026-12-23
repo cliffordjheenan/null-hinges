@@ -1,0 +1,22 @@
+kappa 0.2625 seed 1 nudge 0.0: true roots [192], false ones matched within 8e-06; waves growing >1e-3: 0 of 12; most 0.0000; middle 2.6e-10
+kappa 0.2625 seed 1 nudge 0.01: true roots [192], false ones matched within 2e-05; waves growing >1e-3: 0 of 12; most 0.0000; middle 5.2e-10
+kappa 0.2625 seed 1 nudge 0.03: true roots [192], false ones matched within 2e-05; waves growing >1e-3: 0 of 12; most 0.0000; middle 3.3e-10
+kappa 0.2625 seed 1 nudge 0.1: true roots [192], false ones matched within 4e-07; waves growing >1e-3: 0 of 12; most 0.0000; middle 4.2e-10
+kappa 0.2750 seed 1 nudge 0.0: true roots [192], false ones matched within 5e-05; waves growing >1e-3: 0 of 12; most 0.0000; middle 3.9e-10
+kappa 0.2750 seed 1 nudge 0.01: true roots [192], false ones matched within 3e-05; waves growing >1e-3: 0 of 12; most 0.0000; middle 3.5e-10
+kappa 0.2750 seed 1 nudge 0.03: true roots [192], false ones matched within 2e-05; waves growing >1e-3: 0 of 12; most 0.0000; middle 1.2e-09
+kappa 0.2750 seed 1 nudge 0.1: true roots [192], false ones matched within 6e-07; waves growing >1e-3: 0 of 12; most 0.0000; middle 3.3e-10
+kappa 0.3333 seed 1 nudge 0.001: true roots [192], false ones matched within 2e-03; waves growing >1e-3: 12 of 12; most 0.0918; middle 8.3e-02
+kappa 0.3333 seed 1 nudge 0.01: true roots [192], false ones matched within 8e-04; waves growing >1e-3: 12 of 12; most 0.0917; middle 8.3e-02
+kappa 0.3333 seed 1 nudge 0.03: true roots [192], false ones matched within 8e-04; waves growing >1e-3: 12 of 12; most 0.0910; middle 8.3e-02
+kappa 0.3333 seed 1 nudge 0.1: true roots [192], false ones matched within 2e-06; waves growing >1e-3: 12 of 12; most 0.0897; middle 7.8e-02
+kappa 0.2625 seed 2 nudge 0.0: true roots [192], false ones matched within 8e-06; waves growing >1e-3: 0 of 12; most 0.0000; middle 2.6e-10
+kappa 0.2625 seed 2 nudge 0.01: true roots [192], false ones matched within 1e-05; waves growing >1e-3: 0 of 12; most 0.0000; middle 1.9e-10
+kappa 0.2625 seed 2 nudge 0.03: true roots [192], false ones matched within 5e-06; waves growing >1e-3: 0 of 12; most 0.0000; middle 9.5e-10
+kappa 0.2625 seed 2 nudge 0.1: true roots [192], false ones matched within 2e-06; waves growing >1e-3: 0 of 12; most 0.0000; middle 1.0e-09
+nudge changing with time, seed 1 size 0.01 | |q| 0.1: gravity 7e-03 (off 1e-02), any 0.099, count 384 ; |q| 0.4: gravity 5e-08 (off 2e-04), any 0.099, count 384
+nudge changing with time, seed 1 size 0.05 | |q| 0.1: gravity 6e-08 (off 4e-05), any 0.103, count 384 ; |q| 0.4: gravity 1e-08 (off 3e-04), any 0.104, count 384
+nudge changing with time, seed 1 size 0.1 | |q| 0.1: gravity 6e-09 (off 4e-05), any 0.216, count 384 ; |q| 0.4: gravity 2e-09 (off 5e-04), any 0.217, count 384
+nudge changing with time, seed 2 size 0.01 | |q| 0.1: gravity 3e-03 (off 4e-03), any 0.099, count 384 ; |q| 0.4: gravity 3e-09 (off 2e-04), any 0.099, count 384
+nudge changing with time, seed 2 size 0.05 | |q| 0.1: gravity 1e-07 (off 1e-04), any 0.100, count 384 ; |q| 0.4: gravity 1e-08 (off 3e-04), any 0.100, count 384
+nudge changing with time, seed 2 size 0.1 | |q| 0.1: gravity 1e-07 (off 6e-06), any 0.159, count 384 ; |q| 0.4: gravity 8e-08 (off 4e-04), any 0.159, count 384

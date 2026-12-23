@@ -1,0 +1,8 @@
+opposite densities (that front)
+spacings 1, 1; A +0.25, B -0.25; largest neighbour step 0.88: other 14 equations 4.7e-14; null edge +2.368e-15
+spacings 1, 0.7; A +0.30, B -0.30; largest neighbour step 0.51: other 14 equations 1.6e-14; null edge -4.801e-15
+spacings 0.5, 0.5; A +0.80, B -0.80; largest neighbour step 0.70: other 14 equations 4.2e-14; null edge +8.700e-15
+controls, densities not opposite
+spacings 1, 1; A +0.30, B -0.20; largest neighbour step 0.70: other 14 equations 9.2e-15; null edge +1.600e+00
+spacings 1, 1; A +0.25, B -0.24; largest neighbour step 0.84: other 14 equations 8.2e-15; null edge +1.600e-01
+spacings 1, 1; A +0.15, B +0.15; largest neighbour step 0.75: other 14 equations 1.3e-14; null edge +4.800e+00

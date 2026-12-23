@@ -1,0 +1,4 @@
+k, m null and orthogonal: True True True
+all fifteen order-2 equations hold: True
+P3: action at order 4 at kappa = 1/3 is identically zero: True ; terms in it before cancelling, one part alone: 0
+exit 0

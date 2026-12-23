@@ -1,0 +1,13 @@
+scalar at q=0, all growth factors: [np.float64(1.0), np.float64(1.0), np.float64(1.0), np.float64(1.0), np.float64(1.8948), np.float64(1.8948), np.float64(1.8948), np.float64(1.8948)]
+|q|   | scalar: worst mode | scalar: light-like pair (the two roots nearest z=1) worst, dirs>1e-4 | gravity worst, dirs>1e-4
+0.02 | 8.95e-01 | 1.35e-14 0 | 2.24e-07 0
+0.05 | 8.95e-01 | 1.02e-14 0 | 1.50e-06 0
+0.10 | 8.94e-01 | 3.55e-15 0 | 3.44e-07 0
+0.15 | 8.94e-01 | 2.89e-15 0 | 5.65e-07 0
+0.20 | 8.93e-01 | 2.44e-15 0 | 6.19e-07 0
+0.22 | 8.93e-01 | 2.22e-15 0 | 1.45e-06 0
+0.25 | 8.93e-01 | 2.00e-15 0 | 3.87e-03 5
+0.30 | 8.92e-01 | 1.55e-15 0 | 8.38e-03 9
+0.50 | 8.87e-01 | 1.78e-15 0 | 1.56e-02 9
+1.00 | 8.66e-01 | 1.55e-15 0 | 2.87e-02 9
+scalar at q=0, worst growth by kappa: {0.255: np.float64(0.0), 0.265: np.float64(0.0), 0.27: np.float64(0.0), 0.275: np.float64(0.26908), 0.3: np.float64(0.65248), 0.3333333333333333: np.float64(0.89482), 0.5: np.float64(1.34896), 1.0: np.float64(1.65258)}

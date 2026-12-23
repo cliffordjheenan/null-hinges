@@ -1,0 +1,4 @@
+k, m null and orthogonal: True True True
+all fifteen order-2 equations hold: True
+P3 at kappa = 1/3: action at order 4 identically zero: True; its two halves have 177 and 177 terms
+exit 0

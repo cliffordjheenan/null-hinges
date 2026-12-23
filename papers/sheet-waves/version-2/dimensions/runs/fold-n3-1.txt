@@ -1,0 +1,3 @@
+n = 3, seed 1: 3 corners, 2 cells at the centre, 48 simplices
+corners moved from sheet to sheet, random phi: folded blocks at the centre 0 of 24
+exit 0

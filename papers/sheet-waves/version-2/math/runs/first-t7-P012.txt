@@ -1,0 +1,17 @@
+(A first run, stopped by an error. The folders in the paths are replaced by ...; nothing else is changed.)
+Traceback (most recent call last):
+  File ".../test-theorem7.py", line 81, in <module>
+    R,k,Ph=series(T,drop); M0=sp.Matrix(15,15,lambda i,j:sp.Rational(str(Ph[0][i][j].coeff(1)))); print('CONTROL null triangles dropped' if drop else 'P0',': rank Phi_0',M0.rank(),'; block on the five long edges, determinant',M0.extract(B,B).det())
+           ~~~~~~^^^^^^^^
+  File ".../test-theorem7.py", line 65, in series
+    for a in range(4): th+=sp.QQ(*(lambda f:(f.numerator,f.denominator))(Fr(xb[a]-xa[a])+Fr(int(a in Sb)-int(a in Sa),2)))*k[a]
+                           ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".../domain.py", line 381, in __call__
+    return self.new(*args)
+           ~~~~~~~~^^^^^^^
+  File ".../domain.py", line 372, in new
+    return self.dtype(*args)
+           ~~~~~~~~~~^^^^^^^
+  File ".../pythonmpq.py", line 91, in __new__
+    raise TypeError("PythonMPQ() requires numeric or string argument")
+TypeError: PythonMPQ() requires numeric or string argument

@@ -1,0 +1,7 @@
+dimension 5, seed 2: 10 corners, 14 cells at the centre
+CONTROL phi changed at one vertex of a null line: folded simplices 0 of 420
+  z 1e-20, direction 1: 920 hinges, near null with D<0 8, D>0 76; largest of 40 other equations 0.94; null edges ['1.75826691024', '-0.0210057962074'], exact ['0.0', '0.0'], largest difference 1.8
+  z 1e-20, direction 2: 920 hinges, near null with D<0 69, D>0 15; largest of 40 other equations 0.94; null edges ['1.75826691024', '-0.0210057962074'], exact ['0.0', '0.0'], largest difference 1.8
+  z 1e-30, direction 3: 920 hinges, near null with D<0 45, D>0 39; largest of 40 other equations 0.94; null edges ['1.75826691024', '-0.0210057962074'], exact ['0.0', '0.0'], largest difference 1.8
+  error at 1e-20 over error at 1e-30: other equations 1.0, null edges 1.0
+exit 0

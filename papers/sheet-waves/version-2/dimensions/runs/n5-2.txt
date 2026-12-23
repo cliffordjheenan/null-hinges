@@ -1,0 +1,9 @@
+n = 5, seed 2: 10 corners, 14 cells at the centre, 1120 simplices
+random phi, size 50: 920 hinges; other equations 40, not exactly zero 0; light-like edges ['-751', '-746'], against (d!/l) x Laplacian: ['-1', '-1']
+phi solves the finite-element equation: 920 hinges; other equations 40, not exactly zero 0; light-like edges ['0', '0'], against (d!/l) x Laplacian: ['equation 0, Laplacian 0', 'equation 0, Laplacian 0']
+corners moved from sheet to sheet, random phi: 920 hinges; other equations 40, not exactly zero 0; light-like edges ['-1.37e+03', '-976'], against (d!/l) x Laplacian: ['-1', '-1']
+CONTROL plain mean: 920 hinges; other equations 40, not exactly zero 0; light-like edges ['-374', '-405'], against (d!/l) x Laplacian: ['-1', '-1']
+CONTROL phi changed at one vertex of the line: 920 hinges; other equations 40, not exactly zero 18 (largest 9.3e-01); light-like edges ['-1.21', '-0.669'], against (d!/l) x Laplacian: ['equation -1.2108333050187094, Laplacian 0', 'equation -0.668729879570291, Laplacian 0']
+CONTROL sheet simplex with no light-like edge: 1036 hinges; other equations 44, not exactly zero 4 (largest 1.1e-02); light-like edges ['-1.14', '-1.17'], against (d!/l) x Laplacian: ['-1', '-1']
+   the same, phi affine on that simplex: 1036 hinges; other equations 44, not exactly zero 0; light-like edges ['-0.98', '-1.01'], against (d!/l) x Laplacian: ['-1', '-1']
+exit 0

@@ -1,0 +1,4 @@
+n = 6, seed 1: 8 corners, 13 cells at the centre, 1560 simplices
+random phi, size 50: 1895 hinges; other equations 32, not exactly zero 0; light-like edges ['376', '291'], against (d!/l) x Laplacian: ['-1', '-1']
+phi solves the finite-element equation: 1895 hinges; other equations 32, not exactly zero 0; light-like edges ['0', '0'], against (d!/l) x Laplacian: ['equation 0, Laplacian 0', 'equation 0, Laplacian 0']
+exit 0

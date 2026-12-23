@@ -1,0 +1,2 @@
+(K) Kuhn cut, phi in [0,9/10]: other 28, not zero 0, largest 0.0e+00; light-like [-1.0613, -1.0613]
+(K) Kuhn cut, phi in [0,3]: other 28, not zero 17, largest 3.1e+00; light-like [-1.2267, -1.2267]

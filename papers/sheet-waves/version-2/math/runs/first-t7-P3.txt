@@ -1,0 +1,17 @@
+(A first run, stopped by an error. The folders in the paths are replaced by ...; nothing else is changed.)
+Traceback (most recent call last):
+  File ".../test-theorem7.py", line 89, in <module>
+    R,k,Ph=series(T); Z,*g=sp.ring('c1 c2 x1 x2 y1 y2 w',sp.QQ); c1,c2,x1,x2,y1,y2,w=g; W=w**2+w+1; red=lambda p:p.rem(W); w2=-1-w
+           ~~~~~~^^^
+  File ".../test-theorem7.py", line 65, in series
+    for a in range(4): th+=sp.QQ(*(lambda f:(f.numerator,f.denominator))(Fr(xb[a]-xa[a])+Fr(int(a in Sb)-int(a in Sa),2)))*k[a]
+                           ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".../domain.py", line 381, in __call__
+    return self.new(*args)
+           ~~~~~~~~^^^^^^^
+  File ".../domain.py", line 372, in new
+    return self.dtype(*args)
+           ~~~~~~~~~~^^^^^^^
+  File ".../pythonmpq.py", line 91, in __new__
+    raise TypeError("PythonMPQ() requires numeric or string argument")
+TypeError: PythonMPQ() requires numeric or string argument

@@ -1,0 +1,4 @@
+edge cross: 56 triangles, 0 missing; dS/ds -2.9288372657077e-11, half the left side -4.9093635160258e-42, difference -2.93e-11; c3 without light-like triangles -2.929e-11
+  h 0.01: second difference -3.514709942, third -0.8530296533
+  h 0.001: second difference -3.514605771, third -0.8525648945
+  h 0.0001: second difference -3.514604729, third -0.8525602478

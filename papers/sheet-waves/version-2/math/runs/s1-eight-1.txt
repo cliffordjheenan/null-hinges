@@ -1,0 +1,7 @@
+net eight, seed 1: 17 corners, 24 triangles, 2304 simplices
+random phi, size 1: other equations checked 81, not exactly zero 0; light-like edges 6, all exactly zero False, ratio to cotangent sum ['1/2']; smallest cotangent pair -0.56; largest step 1.54
+random phi, size 100: other equations checked 81, not exactly zero 0; light-like edges 6, all exactly zero False, ratio to cotangent sum ['1/2']; smallest cotangent pair -0.56; largest step 177.80
+cotangent-harmonic phi, size 30: other equations checked 81, not exactly zero 0; light-like edges 6, all exactly zero True, ratio to cotangent sum ['0']; smallest cotangent pair -0.56; largest step 37.62
+CONTROL plain mean of the neighbours: other equations checked 81, not exactly zero 0; light-like edges 6, all exactly zero False, ratio to cotangent sum ['1/2']; smallest cotangent pair -0.56; largest step 1.44
+CONTROL phi changes along the light-like line: other equations checked 36, not exactly zero 16 (largest 1.9e-01); light-like edges 2, all exactly zero False, ratio to cotangent sum ['nonzero over 0']; smallest cotangent pair -0.56; largest step 1.86
+CONTROL one corner of one sheet moved: other equations checked 36, not exactly zero 0; light-like edges 2, all exactly zero False, ratio to cotangent sum ['nonzero over 0']; smallest cotangent pair -0.56; largest step 1.86

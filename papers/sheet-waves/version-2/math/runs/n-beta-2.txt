@@ -1,0 +1,6 @@
+150 triangles at a corner, light-like at 1/3: 18
+light-like triangles at t=0: largest |16 area^2| 0.0, sizes of beta 0.005 to 0.0769
+t = 1e-2: beta by holonomy against angle/(16 area), largest difference 5.38e-26, relative sign {-1}; change of beta from t=0 0.006088, on the light-like ones 0.006088; c2 one block at a light-like triangle, |angle|/(16 area) 0.8498; largest single angle at a space-like triangle in a sheet 4.712
+     Regge's left sides from angles and areas against beta(0): largest difference over 15 edges 0.02928; c1 light-like triangles left out, light-like edge 0.1034
+t = -1e-2: beta by holonomy against angle/(16 area), largest difference 9.27e-26, relative sign {-1}; change of beta from t=0 0.007987, on the light-like ones 0.007987; c2 one block at a light-like triangle, |angle|/(16 area) 0.8041; largest single angle at a space-like triangle in a sheet 2.928
+     Regge's left sides from angles and areas against beta(0): largest difference over 15 edges 0.03607; c1 light-like triangles left out, light-like edge 0.1127

@@ -1,0 +1,8 @@
+P4 kappa 0.333 q 0.70: wave equations 3e-15; derivative along the two null shifts 2e-16 7e-16; CONTROL shifts not null-orthogonal 0.00 0.00
+P4 kappa 0.333 q 1.57: wave equations 2e-15; derivative along the two null shifts 1e-15 9e-16; CONTROL shifts not null-orthogonal 0.00 0.00
+P4 kappa 0.333 q 4.85: wave equations 3e-15; derivative along the two null shifts 1e-15 2e-15; CONTROL shifts not null-orthogonal 0.00 0.00
+P4 kappa 0.333 q 3.58: wave equations 1e-15; derivative along the two null shifts 3e-16 5e-16; CONTROL shifts not null-orthogonal 0.00 0.00
+P4 kappa 0.400 q 0.75: wave equations 4e-01; derivative along the two null shifts 1e-15 2e-15; CONTROL shifts not null-orthogonal 0.00 0.00
+P4 kappa 0.400 q 2.71: wave equations 3e+00; derivative along the two null shifts 9e-16 5e-16; CONTROL shifts not null-orthogonal 0.00 0.00
+P4 kappa 0.400 q 2.98: wave equations 3e+00; derivative along the two null shifts 5e-16 2e-16; CONTROL shifts not null-orthogonal 0.00 0.00
+P4 kappa 0.400 q 1.13: wave equations 9e-01; derivative along the two null shifts 4e-16 2e-15; CONTROL shifts not null-orthogonal 0.00 0.00

@@ -1,0 +1,10 @@
+(H) arbitrary heights, no such block: other equations 51, largest 0.0e+00, above 1e-14: 0; light-like edges 8, ratio to the cotangent sum of the net on their own side 0.161637931034 to 0.177514792899
+(Q) generic quadrilateral, generic phi: other equations 54, largest 5.3e-04, above 1e-14: 6; light-like edges 8, ratio to the cotangent sum of the net on their own side 0.160256410256 to 0.184049079755
+    r = 1.008574; edge AC -4.640920e-04, edge AB 4.011204e-04; ratios to log r times the cotangents ['0.500000000000', '0.500000000000']
+(Q) generic quadrilateral, phi affine on it: other equations 54, largest 0.0e+00, above 1e-14: 0; light-like edges 8, ratio to the cotangent sum of the net on their own side 0.159404888417 to 0.178784266985
+    r = 1.000000; edge AC 0.000000e+00, edge AB 0.000000e+00; ratios to log r times the cotangents ['both zero', 'both zero']
+(Q) corners on a circle, generic phi: other equations 54, largest 1.7e-18, above 1e-14: 0; light-like edges 8, ratio to the cotangent sum of the net on their own side 0.156087408949 to 0.183823529412
+    r = 1.040518; edge AC 8.673617e-19, edge AB 0.000000e+00; ratios to log r times the cotangents ['both zero', 'both zero']
+CONTROL one corner off the circle: other equations 54, largest 1.4e-03, above 1e-14: 6; light-like edges 8, ratio to the cotangent sum of the net on their own side 0.157563025210 to 0.181159420290
+    r = 0.988025; edge AC 8.685849e-04, edge AB -1.392815e-03; ratios to log r times the cotangents ['0.500000000000', '0.500000000000']
+exit 0
