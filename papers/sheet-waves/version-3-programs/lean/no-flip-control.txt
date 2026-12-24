@@ -1,0 +1,3 @@
+NoFlipWrong.lean:377:86: error: Application type mismatch: The argument
+NoFlipWrong.lean:392:43: error: Type mismatch
+'ZeroArea.beta_analytic' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

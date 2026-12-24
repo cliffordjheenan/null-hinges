@@ -1,0 +1,7 @@
+ZeroWrong.lean:35:95: error: unsolved goals
+ZeroWrong.lean:39:77: error: unsolved goals
+ZeroWrong.lean:43:73: error: unsolved goals
+'ZeroArea.gen_lorentz' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ZeroArea.gen_cube' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ZeroArea.hinge_analytic' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ZeroArea.gen_fixes' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

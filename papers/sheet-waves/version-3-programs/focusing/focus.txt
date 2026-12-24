@@ -1,0 +1,5 @@
+11071 corners, 3 to 8 neighbours
+F1 linear term 4.3123530275565605e-16 quadratic term 8.071721702496304e-17
+F2 cell positive: 10203 corners; F > 0 in 0 ; F = 0 without phi affine in 0
+F3 cell negative: 868 corners; no solution with F > 0 in 0 ; four neighbours: 7 ; F not positive in 0
+F4 control, no equation: F > 0 in 771 of 3000

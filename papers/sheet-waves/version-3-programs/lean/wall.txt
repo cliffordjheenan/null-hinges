@@ -1,0 +1,15 @@
+Wall.lean:50:70: warning: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Wall.lean:56:0: warning: automatically included section variable(s) unused in theorem `Wall.sym_zero`:
+  [Fintype m]
+  [DecidableEq m]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype m] [DecidableEq m] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Wall.one_wall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall.null_wall_none' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall.null_wall_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall.transport_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall.example_null' depends on axioms: [propext, Classical.choice, Quot.sound]

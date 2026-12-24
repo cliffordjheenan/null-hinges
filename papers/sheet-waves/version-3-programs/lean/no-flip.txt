@@ -1,0 +1,19 @@
+NoFlip.lean:191:57: warning: This simp argument is unused:
+  Matrix.mul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [G, J, Fin.sum_univ_four, vecHead, vecTail, Function.swap]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+NoFlip.lean:191:75: warning: This simp argument is unused:
+  Fin.sum_univ_four
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [G, J, Matrix.mul_apply, vecHead, vecTail, Function.swap]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ZeroArea.Eta_eta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroArea.killed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroArea.null_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroArea.no_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroArea.beta_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]

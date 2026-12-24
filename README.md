@@ -12,6 +12,7 @@ Clifford James Heenan, ORCID [0009-0002-6449-3302](https://orcid.org/0009-0002-6
 **Release v0.3.1**, with version 2 of the second paper, now also set as a book of the 1870s. Not peer reviewed, and not yet read by a person who works in the field. Corrections are welcome: please open an issue.
 
 - `papers/null-hinges/paper.pdf` and `papers/sheet-waves/version-2/paper.pdf` -- the papers (`papers/sheet-waves/paper.pdf` is version 1); each folder holds the source, the scripts and the output of their runs, with a README on running them
+- `papers/sheet-waves/version-3-programs/` -- programs and Lean files for version 3 of the second paper (how the waves focus light), which goes to Zenodo under the same DOI; its results are not among the claims below yet
 - `claims.md` -- the eighteen claims, each with its status and evidence
 - `review/attack.md`, `review/sheet-waves-attack.md` -- attempts to break the results of the first paper and of version 1 of the second, and `papers/sheet-waves/version-2/math/attack.md`, of version 2, by the same AI model that wrote them; not independent reviews
 - `AI-DISCLOSURE.md` -- how the work was made

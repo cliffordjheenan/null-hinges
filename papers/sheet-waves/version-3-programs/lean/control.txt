@@ -1,0 +1,25 @@
+WallWrong.lean:212:12: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  a h q / (1 + b h n q + mu h n q)
+in the target expression
+  T y n = T (h⁻¹ *ᵥ q - (a h q / (1 + b h n q - mu h n q)) • h⁻¹ *ᵥ n) n
+--
+WallWrong.lean:220:41: error: Application type mismatch: The argument
+  hiso
+has type
+  h *ᵥ (h⁻¹ *ᵥ q - c • h⁻¹ *ᵥ n) + ((h⁻¹ *ᵥ q - c • h⁻¹ *ᵥ n) ⬝ᵥ h *ᵥ (h⁻¹ *ᵥ q - c • h⁻¹ *ᵥ n) / 2) • n = q
+--
+WallWrong.lean:221:59: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  a h q / (1 + b h n q + mu h n q)
+in the target expression
+  (T (h⁻¹ *ᵥ q - (a h q / (1 + b h n q - mu h n q)) • h⁻¹ *ᵥ n) n).det = mu h n q
+--
+WallWrong.lean:317:114: error: unsolved goals
+m : Type u_1
+inst✝³ : Fintype m
+inst✝² : DecidableEq m
+--
+'Wall.one_wall' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Wall.null_wall_none' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall.null_wall_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall.transport_analytic' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Wall.example_null' depends on axioms: [propext, Classical.choice, Quot.sound]
