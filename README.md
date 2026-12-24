@@ -9,7 +9,7 @@ background, kappa = 1/3, where some of the grid's triangles lie along light rays
 
 Clifford James Heenan, ORCID [0009-0002-6449-3302](https://orcid.org/0009-0002-6449-3302).
 
-**Release v0.4**, with version 3 of the second paper. Not peer reviewed, and not yet read by a person who works in the field. Corrections are welcome: please open an issue.
+**Release v0.4.1**, with version 3 of the second paper and its DOI. Not peer reviewed, and not yet read by a person who works in the field. Corrections are welcome: please open an issue.
 
 - `papers/null-hinges/paper.pdf` and `papers/sheet-waves/version-3/paper.pdf` -- the papers (`papers/sheet-waves/paper.pdf` is version 1, `papers/sheet-waves/version-2/paper.pdf` version 2); each folder holds the source, the scripts and the output of their runs, with a README on running them
 - `papers/sheet-waves/version-3-programs/` -- programs and Lean files for what is new in version 3 (how the waves focus light); the programs for the rest of it are in `papers/sheet-waves/version-2/`
