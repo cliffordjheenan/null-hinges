@@ -2,6 +2,8 @@
 
 Clifford James Heenan. DOI [10.5281/zenodo.25584375](https://doi.org/10.5281/zenodo.25584375); for all versions, [10.5281/zenodo.25554145](https://doi.org/10.5281/zenodo.25554145). `paper.pdf` is the paper, `paper.tex` its source (`tectonic -X compile paper.tex`). `paper-macmillan.pdf` is the same text set as a book of the 1870s: `python3 macmillan.py`, then `tectonic -X compile paper-macmillan.tex -Z search-path=..`. Version 1 is in the folder above. Version 2 corrects it on van de Meent's front, which does solve the Regge equations at finite spacing (section 4.3). Not peer reviewed, and not yet read by a person who works in the field.
 
+**This is version 2, kept as it was. Version 3, `../version-3/paper.pdf`, replaces it.** The programs here are those of version 3 too, apart from its sections 3.5 and 3.6.
+
 Made with Claude, Anthropic's AI model, under the author's direction; the paper's Acknowledgements say for what. The same model wrote the proofs and the programs.
 
 ## Running the programs

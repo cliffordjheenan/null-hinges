@@ -1,0 +1,570 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,tikz,microtype}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xurl}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\bone}{\mathbf{1}}
+\newcommand{\tfr}[2]{{\textstyle\frac{#1}{#2}}}
+\newcommand{\br}[1]{[#1]}
+\DeclareMathOperator{\tr}{tr}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+\title{Exact gravitational waves in Regge calculus from the finite-element Laplace equation}
+\author{Clifford James Heenan\\ \small Independent}
+\date{Version 3, 24 December 2026}
+\maketitle
+
+\begin{abstract}
+\noindent Cut Minkowski space along parallel null hyperplanes and join the pieces again with a shift along the null direction. We show that, if every tetrahedron of the triangulated hyperplanes has a null edge, the Regge equations of the resulting simplicial spacetime reduce to one linear equation on each hyperplane: the shift, as a function on the triangulated plane of null lines, satisfies the finite-element (cotangent) Laplace equation. The waves need not be weak, the triangulation may change from one hyperplane to the next, and the same holds in other dimensions.
+The proof rests on a lemma that extends the Regge equations analytically through triangles of zero area. The one equation that remains has a direct meaning for light: it holds at a vertex if and only if the signed area of a patch of parallel light round that vertex does not change at first order. On a Delaunay triangulation the second-order change is never positive, and a succession of such waves, however uneven in detail, focuses parallel light, taken as a whole, to a strip of bounded width within a distance that we bound, if each is a plane wave on average and one of these averages is not zero.
+As an application we explain a zero noted by Washburn and Allahyarov. On the Kuhn lattice with flat background $I-\kappa\,\bone\bone^{\top}$ the two polarizations of the Regge graviton have different speeds at relative order $(k\lambda)^2$ for general $\kappa$, but equal speeds at $\kappa=\frac13$. There the coordinate hyperplanes are null and the lattice carries exact waves of the kind described; together with the symmetry of the lattice they force the difference to vanish in every direction. We give a second proof by exact algebra, and state the limits of the results, among them lattice modes that grow on this background.
+\end{abstract}
+
+\section{Introduction}
+In Regge calculus \cite{Regge1961} spacetime is made of flat simplices, the unknowns are the lengths of the edges, and there is one field equation for each edge. This paper gives a family of exact solutions with gravitational waves. Take Minkowski space, cut it along parallel null hyperplanes, and join the pieces again after moving the points of each hyperplane along its null lines by a function $\varphi$ that is constant on each line. The null lines form a Euclidean plane, and $\varphi$ is a function on that plane.
+Let the hyperplane be triangulated so that each of its tetrahedra has a null edge. The plane is then triangulated too, with $\varphi$ linear on each triangle, and the result (Theorem~\ref{thm:sheet}) is that all the Regge equations hold if and only if $\varphi$ satisfies the equation
+\begin{equation}
+\sum_j(\cot a_{ij}+\cot b_{ij})\,(\varphi_j-\varphi_i)=0\label{eq:cot}
+\end{equation}
+at each corner $i$ of the plane triangulation. The sum is over the neighbours $j$ of $i$, and $a_{ij},b_{ij}$ are the angles opposite the edge $ij$ in its two triangles. This is Laplace's equation in linear finite elements. It is linear although the waves may be strong, and it does not connect one hyperplane with another.
+
+The equation also says what such a wave does to light. In the vacuum of general relativity a gravitational wave does not focus a beam of light at first order, and focuses it at second order through its shear. On the lattice the first statement is the Regge equation itself: (\ref{eq:cot}) holds at a corner if and only if the area of the patch of light round it does not change at first order. The second holds where the triangulation is Delaunay; at a corner whose circumcentre cell has negative area it fails for some solutions of the equation at that corner (Proposition~\ref{prop:focus}).
+For any number of waves in succession, each a plane wave on average but uneven in detail, parallel light as a whole is focused to a strip of bounded width within a distance given by the first wave with a non-zero average (Theorem~\ref{thm:many}). On average the light then moves as in a plane sandwich wave of the continuum, whose focusing Penrose \cite{Penrose1965} found. The result holds for exact solutions of the discrete equations, without a limit of small lattice spacing.
+
+The exact waves also explain a fact about weak ones. Washburn and Allahyarov \cite{WashburnAllahyarov2026} studied the Kuhn triangulation of $\mathbf{Z}^4$ with the flat background $I-\kappa\,\bone\bone^{\top}$, $\bone=(1,1,1,1)$, and found that the two polarizations of the Regge graviton have different speeds at relative order $(k\lambda)^2$, with $\lambda$ the lattice unit. The difference has the factor $\kappa(3\kappa-1)(5\kappa-1)$. At $\kappa=\frac15$ the triangulation has a larger symmetry, which explains the zero.
+For the zero at $\kappa=\frac13$ they give no reason \cite{WashburnAllahyarovZenodo}. The reason given here is geometrical. At $\kappa=\frac13$ the coordinate hyperplanes are null, the lattice carries the exact waves of Theorem~\ref{thm:sheet}, and these leave no room for a difference of speeds in any direction (Theorem~\ref{thm:split}).
+
+The construction by cutting, shifting and joining is Penrose's, of 1972 \cite{Penrose1972}, known to us through later accounts \cite{Podolsky2019}. In the continuum the vacuum equation for the shift is Laplace's equation, which is well known \cite{PodolskyGriffiths1999}. Van de Meent \cite{VanDeMeent2011} joined flat regions along a null hyperplane that carries a grid of light-like defects, and that front is a case of Theorem~\ref{thm:sheet}. What is new here, to our knowledge, is the exact statement for the Regge equations with its proof,
+the lemma on null triangles that it needs, the two results on focusing, and the explanation at $\kappa=\frac13$.
+
+This is the third version of \cite{Heenan2026b}. The first treated the Kuhn lattice only. New in this one are sections \ref{sec:focus} and \ref{sec:many} and, in the proof of Lemma~\ref{lem:null}, the exclusion of the second sign near a null hinge. It also contains, with proofs, what is used from \cite{Heenan2026}, so that it can be checked by itself.
+
+\section{The Regge equations through null triangles}\label{sec:null}
+For a triangle $\tau$ (a \textit{hinge}) with squared sides $p,q,r$ let $A_\tau$ be its area and
+\begin{equation}
+D_\tau=16A_\tau^2=2pq+2qr+2rp-p^2-q^2-r^2 ,\label{eq:D}
+\end{equation}
+positive for a spacelike hinge, negative for a timelike one and zero for a null one; $|A_\tau|$ is the absolute area. Let $\varepsilon_\tau$ be the deficit angle and $\beta_\tau=\varepsilon_\tau/16|A_\tau|$. The Regge action is the sum of area times deficit angle, with a relative minus sign at the spacelike hinges, the sign for which Schl\"afli's identity holds in each simplex. Up to a factor the action and the equation of the edge $e$, with squared length $s_e$, are then
+\begin{equation}
+S=\sum_\tau\beta_\tau D_\tau,\qquad \sum_{\tau\ni e}\beta_\tau\,\frac{\partial D_\tau}{\partial s_e}=0 .\label{eq:regge}
+\end{equation}
+
+A null hinge has zero area, and the plane normal to it contains its own null direction, so there is no angle of rotation in that plane. Brewin \cite{Brewin2000} calls the deficit angle undefined there. Sorkin \cite{Sorkin2019} argues that, so far as it can be defined, it must vanish, and notes that a null hinge does not contribute to the action. Both remarks are right, and neither settles what the hinge does in the equations: in (\ref{eq:regge}) the ratio $\beta_\tau$ appears, and $\partial D_\tau/\partial s_e$ need not vanish with $D_\tau$.
+
+Let $U,V$ be edge vectors of $\tau$, and let ${*(U\wedge V)}$ act on vectors as a generator of the Lorentz group. The holonomy round $\tau$ is the product of the transports from each simplex to the next, each being the isometry that fixes the common tetrahedron (the \textit{wall}) and keeps orientation.
+
+\begin{lemma}\label{lem:null}Let $N$ simplices close up round a hinge, with squared lengths near values at which every simplex is non-degenerate and Lorentzian, $U$ and $V$ are independent, and the transport exists at every wall that is null. The hinge and its walls may be null. Then
+\begin{enumerate}
+\item[(a)] the holonomy is an analytic function of the squared lengths;
+\item[(b)] it is $\exp(8\beta_\tau\,{*(U\wedge V)})$ with $\beta_\tau$ analytic in the squared lengths. Where the hinge is not null, $\beta_\tau=\varepsilon_\tau/16|A_\tau|$; where it is null, the holonomy is a null rotation and determines $\beta_\tau$ uniquely;
+\item[(c)] the action and the left sides in (\ref{eq:regge}) are analytic, and $\partial S/\partial s_e=\frac12\sum\beta_\tau\,\partial D_\tau/\partial s_e$, on null hinges also;
+\item[(d)] a null hinge with squared sides $p,p,0$ enters the equation of its null edge, with the term $4p\beta_\tau$, and no other.
+\end{enumerate}
+\end{lemma}
+
+The transport exists near any flat background, and whenever the simplices come from regions of Minkowski space joined along the wall.
+
+\begin{proof}\textit{One wall.} In linear coordinates let the wall be $n=0$, with $n$ a covector, and let $g,h$ be the metrics of the two simplices in one linear chart. They agree on the wall, so $g-h=n\otimes q+q\otimes n$ for one covector $q$. We look for $T=1+y\otimes n$, that is $Tx=x+n(x)\,y$, with $h(Tx,Tx)=g(x,x)$. Expanding, $h(y,\cdot)+\frac12h(y,y)\,n=q$, so $y=h^{-1}q-c\,h^{-1}n$ with $c=\frac12h(y,y)$. Put $a=h^{-1}(q,q)$, $b=h^{-1}(n,q)$, $\nu=h^{-1}(n,n)$. Then
+\begin{equation}
+\nu c^2-2(1+b)c+a=0,\qquad \det T=1+n(y)=1+b-\nu c .
+\end{equation}
+Since $(\det T)^2=\det g/\det h$ and orientation is kept, $\det T=\mu=+(\det g/\det h)^{1/2}$, and
+\begin{equation}
+c=\frac{a}{1+b+\mu}.\label{eq:c}
+\end{equation}
+There is no division by $\nu$, so $T$ is analytic through null walls while $1+b+\mu\ne0$. On a null wall $\mu=|1+b|$. If $1+b>0$, (\ref{eq:c}) is regular. If $1+b<0$, the only solution has $\det T<0$ and no transport exists, which the hypothesis excludes. On a flat background $b=0$. The holonomy is a product of such maps and of changes of chart that do not contain the lengths. This is (a).
+
+\textit{A null hinge.} The holonomy $H$ has determinant 1 and fixes $U$ and $V$. Let their plane be null, spanned by a null vector $l$ and a spacelike $u$. An isometry of determinant 1 that fixes $l$ and $u$ is a null rotation about $l$ whose vector is orthogonal to $u$. These form the one-parameter group $\exp(tB)$, $B={*(U\wedge V)}$, and $B$ is nilpotent and not zero, so $t$ is determined by $H$.
+
+\textit{Across zero area.} The eigenvalues of $B$ are $0,0,\pm2A$, real for a spacelike hinge and imaginary for a timelike one, so $B^3=\frac14DB$, and this holds also for $D=0$. Near a null hinge $H$ is of the form $\exp(tB)$: at a spacelike hinge it could also be a boost by $\varepsilon$ combined with $-1$ on the normal plane, but the trace of that is $2-2\cosh\varepsilon\le0$, while the trace of a null rotation is 4 and the trace of $H$ is continuous. Hence for $H=\exp(tB)$
+\begin{equation}
+\tfr12(H-H^{-1})=\sinh(tB)=mB,\qquad m=t\,f(\tfr14t^2D),\quad f(z^2)=\frac{\sinh z}{z},
+\end{equation}
+with $f$ entire. The left side is analytic and so is $B$, which is never zero, so $m$ is analytic. The derivative of $t\,f(\frac14t^2D)$ with respect to $t$ is $\cosh(\frac12tD^{1/2})$, which is 1 at $D=0$ whatever $t$ is. By the implicit function theorem $t$ is an analytic function of $m$ and $D$ near $D=0$. Where $D\neq0$, $H$ is a boost or rotation by $\varepsilon=2|A|t$, so $t=8\beta$. For a timelike hinge this is the branch of the angle that tends to zero with $D$. This is (b).
+
+\textit{The equations.} $D$ is a polynomial in the squared lengths, so $S$ and the left sides are analytic. Where nothing is null, $\varepsilon\,d|A|=\pm\frac12\beta\,dD$ and, by Schl\"afli's identity, the terms with $d\varepsilon$ cancel, which gives the formula in (c). Such points are dense and both sides are analytic, so it holds everywhere. For (d), half the derivatives of $D$ with respect to $p,q,r$ are $q+r-p$, $p+r-q$, $p+q-r$. For sides $p,p,0$ these are $0,0,2p$.
+\end{proof}
+
+Single terms do diverge: the dihedral angle of one simplex, divided by the area, has no limit as the hinge becomes null. Only the sum round the hinge is regular. If the null hinges are left out, the equations obtained are not the limit of the Regge equations from either side.
+
+\section{Null hyperplanes joined with a shift}\label{sec:sheets}
+\subsection{The theorem}
+Let Minkowski space have the metric $dy^2-2\,du\,dv$, with $y$ in the Euclidean plane. The \textit{slab} $n$ is the region $n\le u\le n+1$. Its boundary hyperplanes are null, with null direction $v$. A \textit{sheet} is the hyperplane along which two neighbouring slabs are joined. We assume:
+\begin{enumerate}
+\item[(S1)] each slab is triangulated by non-degenerate simplices;
+\item[(S2)] every tetrahedron in a sheet has a null edge, that is, two of its vertices lie on one null line;
+\item[(S3)] the top of slab $n-1$ is joined to the bottom of slab $n$ by $y\to y$, $v\to v+\varphi_n$, matching the two triangulations, where $\varphi_n$ is constant on each null line and affine on each tetrahedron.
+\end{enumerate}
+Nothing else is asked of the triangulation inside a slab, which may have vertices of its own.
+
+A tetrahedron with a null edge projects along $v$ onto a triangle. Two of its faces contain the null edge and are vertical. The other two project one to one onto the same triangle, and so does the next tetrahedron across either of them. So the tetrahedra of a sheet stand in columns, the columns project onto a triangulation $T_n$ of the plane, and $\varphi_n$ is a function on the plane, linear on each triangle of $T_n$.
+
+\begin{figure}
+\centering
+\begin{tikzpicture}[line width=0.5pt,scale=1.25]
+\coordinate (O) at (0,0);\coordinate (A) at (1.9,0.2);\coordinate (B) at (0.7,1.5);\coordinate (C) at (-1.2,1.2);\coordinate (D) at (-1.7,-0.5);\coordinate (E) at (0.3,-1.4);
+\draw (A)--(B)--(C)--(D)--(E)--cycle;
+\foreach \p in {A,C,D,E}{\draw (O)--(\p);}
+\draw[line width=1.1pt] (O)--(B);
+\foreach \p in {O,A,B,C,D,E}{\fill (\p) circle (0.04);}
+\node[below left] at (O){$i$};\node[above] at (B){$j$};
+\begin{scope}\clip (O)--(A)--(B)--cycle;\draw (A) circle (0.42);\end{scope}
+\begin{scope}\clip (O)--(B)--(C)--cycle;\draw (C) circle (0.42);\end{scope}
+\node at (1.28,0.43){$a_{ij}$};\node at (-0.5,0.93){$b_{ij}$};
+\end{tikzpicture}
+\caption{Part of a sheet seen along its null direction. Each corner is a null line with vertices on it, and each edge is a strip of null hinges seen edge on. The Regge equation of a null edge over $i$ is (\ref{eq:cot}).}
+\label{fig:plane}
+\end{figure}
+
+\begin{theorem}\label{thm:sheet}Assume (S1) to (S3).
+\begin{enumerate}
+\item[(a)] The Regge equations of all edges hold for every choice of the $\varphi_n$, except those of the null edges in the sheets.
+\item[(b)] For a null edge over the corner $i$ of $T_n$, along which $v$ changes by $l$, the left side of (\ref{eq:regge}) is, up to one overall sign,
+\begin{equation}
+\frac1{2l}\sum_j(\cot a_{ij}+\cot b_{ij})\,\bigl(\varphi_n(j)-\varphi_n(i)\bigr).\label{eq:left}
+\end{equation}
+\end{enumerate}
+So all the Regge equations hold if and only if every $\varphi_n$ satisfies (\ref{eq:cot}) at every corner of its own $T_n$.
+\end{theorem}
+
+\begin{proof}\textit{Hinges that do not bend.} A hinge that is not contained in a sheet has its interior in one slab, which is flat, so $\beta=0$. A hinge in a sheet that is not vertical projects one to one onto a triangle of $T_n$, and the two tetrahedra of the sheet that meet there stand in the same column. Near it the slabs are joined by $v\to v+\alpha\cdot y+$ const, with one vector $\alpha$. This is the restriction to the sheet of the isometry
+\begin{equation}
+N(\alpha):\quad y\to y+\alpha u',\qquad v\to v+\alpha\cdot y+\tfr12|\alpha|^2u'+\text{const},\qquad u'=u-n ,\label{eq:N}
+\end{equation}
+so spacetime is flat near the hinge and $\beta=0$.
+
+\textit{Vertical hinges.} The others contain a null edge and stand over an edge $c$ of $T_n$. Their squared sides are $|c|^2,|c|^2,0$. By Lemma~\ref{lem:null}(d) each enters the equation of its null edge, with the term $4|c|^2\beta$, and no other. This proves (a).
+
+Let $\alpha$ and $\alpha'$ be the gradients of $\varphi_n$ on the two sides of $c$. They agree along $c$, so $\alpha'-\alpha=J_c\,\nu_c$ with $\nu_c$ the unit normal of $c$ in the plane, and the holonomy is $N(J_c\nu_c)$. For $U=l\,\partial_v$ and $V$ over $c$, ${*(U\wedge V)}$ is the generator of $N(l|c|\,\nu_c)$ up to sign. By Lemma~\ref{lem:null}(b), $8\beta\,l|c|=\pm J_c$, with the same sign for all hinges.
+
+\textit{The sum.} The strip over an edge $ij$ of $T_n$ is cut into triangles, each with one null edge, over $i$ or over $j$. A null edge over $i$ therefore lies in exactly one vertical hinge over each edge of $T_n$ at $i$, and its equation has the left side
+\begin{equation}
+\sum_j4|c_{ij}|^2\beta=\pm\frac1{2l}\sum_j|c_{ij}|\,J_{ij}.\label{eq:jumps}
+\end{equation}
+Consider a triangle $ijk$ of $T_n$ with gradient $\alpha$ and outward unit normals. Its share of the last sum is $\alpha\cdot(|c_{ij}|\nu_{ij}+|c_{ik}|\nu_{ik})=-|c_{jk}|\,\alpha\cdot\nu_{jk}$, because the sides times their normals add to zero. With $\lambda_i$ the linear function that is 1 at $i$ and 0 at $j$ and $k$, this is twice the integral of $\nabla\varphi\cdot\nabla\lambda_i$ over the triangle, which is
+\begin{equation}
+\cot k\,(\varphi_i-\varphi_j)+\cot j\,(\varphi_i-\varphi_k),\label{eq:tri}
+\end{equation}
+where $\cot j$ and $\cot k$ belong to the angles at $j$ and $k$. The sum over the triangles at $i$ is (\ref{eq:left}).
+\end{proof}
+
+Equation (\ref{eq:cot}) is the condition that $\int|\nabla\varphi|^2$ is stationary among functions linear on the triangles; the cotangent form is standard (\cite{PinkallPolthier1993}, section 3, Lemma 5 of the preprint). Angles may be obtuse, and weights negative. Solutions on one sheet may be added. In the continuum a plane-fronted wave with metric $dy^2-2\,du\,dv+f(u,y)\,du^2$ is a vacuum solution when $f$ is harmonic in $y$ (\cite{Roche2022}, section 2.2), and (\ref{eq:cot}) takes the place of that condition.
+
+\subsection{Lengths given beforehand}
+The theorem starts from slabs that are already triangulated. If instead an abstract triangulation is fixed and $\varphi$ is put into its squared lengths, one must also know that the simplices stay non-degenerate and keep their orientation. If every simplex has a null edge, its determinant does not contain the coordinate $v$ at all, and $\varphi$ is not bounded. The product of a triangle and two intervals can be cut in this way. A simplex without a null edge puts a bound on $\varphi$, as on the Kuhn lattice below.
+
+\subsection{Where the theorem fails}
+Condition (S2) cannot be dropped. Let one tetrahedron of a sheet have no null edge, and let it stand over a convex quadrilateral $ABCD$ of the plane, with the diagonal $AC$ below and $BD$ above. Take numbers $c_i$, not all zero, with $\sum c_i=0$ and $\sum c_iy_i=0$ over its four vertices. The join multiplies the null direction of this tetrahedron by
+\begin{equation}
+r=1+\frac{\sum c_i\varphi_i}{\sum c_iv_i},
+\end{equation}
+which is a boost, and its four spacelike faces acquire the deficit angles $\pm\log r$. Since $\partial A/\partial s_e$ is a quarter of the cotangent of the angle opposite $e$, the left sides for $AC$ and $AB$ are
+\begin{equation}
+\pm\tfr12\log r\,(\cot B+\cot D),\qquad \pm\tfr12\log r\,(\cot ACB-\cot ADB).
+\end{equation}
+For a single such tetrahedron these equations therefore hold only if $r=1$, that is, $\varphi$ is affine on $ABCD$, or if $A,B,C,D$ lie on a circle. We have not studied several such tetrahedra with common edges.
+
+It is also necessary in general that $\varphi$ be constant along the null lines. In the examples computed, changing the shift at a single vertex of a null line broke between 10 and 16 of the other equations.
+
+\subsection{Other dimensions}\label{sec:dim}
+The theorem does not depend on the dimension four. In $d+2$ dimensions, $d\ge1$, a hinge is a $d$-simplex. Let $U_1,\dots,U_d$ be its edge vectors at one vertex, $G$ their Gram matrix and $\Gamma_\tau=\det G$. Its holonomy is $\exp(t_\tau\,{*(U_1\wedge\dots\wedge U_d)})$, with $t_\tau=\varepsilon_\tau/|\Gamma_\tau|^{1/2}$ if the hinge is not null, and the Regge equation of $e$ is $\sum_{\tau\ni e}t_\tau\,\partial\Gamma_\tau/\partial s_e=0$. For $d=2$, $\Gamma=\frac14D$ and $t=8\beta$.
+
+\begin{theorem}\label{thm:dim}Let $y$ range over Euclidean $d$-space in (S1) to (S3), with \textit{tetrahedron} replaced by $(d+1)$-simplex. The sheets then project onto triangulations $T_n$ of $d$-space. All the Regge equations hold if and only if every $\varphi_n$ solves Laplace's equation in linear finite elements on its $T_n$. The equations other than those of the null edges in the sheets hold for every $\varphi_n$.
+\end{theorem}
+
+\begin{proof}The proof is that of Theorem~\ref{thm:sheet}, with these changes. In Lemma~\ref{lem:null} the step for one wall does not contain the dimension. An isometry of determinant 1 that fixes a null hinge fixes its null vector $l$ and $d-1$ dimensions of the $d$-dimensional space $l^\perp/l$, so it is a null rotation of a one-parameter group. The generator $B$ satisfies $B^3=\Gamma B$, and $t$ is analytic through $\Gamma=0$ as before.
+
+Let a null hinge have the null edge $U_1$ and project along it onto $F$. As $U_1$ is orthogonal to the hinge, the first row and column of $G$ vanish, and
+\begin{equation}
+d\Gamma=\bigl((d-1)!\,|F|\bigr)^2\,ds_{U_1},
+\end{equation}
+so the hinge enters the equation of its null edge and no other. A $(d+1)$-simplex of a sheet has two facets without the null edge, and these project one to one onto a simplex of $T_n$; so the sheet stands in columns, and only hinges over the $(d-1)$-faces $F$ of $T_n$ can bend. If the normal slope of $\varphi_n$ jumps by $J_F$ across $F$ and the null edge has the step $l$, then $t\,l\,(d-1)!\,|F|=\pm J_F$. A null edge over the vertex $i$ lies in one hinge over each $F$ that contains $i$, and its equation has the left side
+\begin{equation}
+\pm\frac{(d-1)!}l\sum_{F\ni i}|F|\,J_F=\pm\frac{d!}l\int\nabla\varphi_n\cdot\nabla\lambda_i ,
+\end{equation}
+with $\lambda_i$ the piecewise linear function that is 1 at $i$ and 0 at the other vertices. The equality follows in each simplex as before, because its faces times their outward normals add to zero.
+\end{proof}
+
+For $d=1$ the equation says that the slope of $\varphi_n$ does not jump, so $\varphi_n$ is affine and spacetime is flat, as it must be in three dimensions, where gravity has no waves.
+
+\subsection{Focusing at one sheet}\label{sec:focus}
+Let parallel light rays cross one sheet, none of them along it. A Lorentz transformation that maps the sheet to itself, with $y$ unchanged on it, makes them the lines $y=$ const, $v=$ const of the slab below. By (\ref{eq:N}) the rays that pass through a triangle of $T_n$ with gradient $\alpha$ are shifted together, by $u'\alpha$ in the plane, so the light through one triangle is neither focused nor spread. To a ray that meets an edge or a corner of $T_n$ we give the gradient of any one triangle there, here and in section~\ref{sec:many}. Triangles with different gradients separate or overlap.
+
+Let $i$ be a corner of $T_n$ in the interior, $1,\dots,m$ its neighbours in anticlockwise order, $c_j=y_j-y_i$, and $\alpha_j$ the gradient of $\varphi_n$ in the triangle $i,j,j+1$. Let $P(u')$ be the closed polygon through $y_j+u'\alpha_{j-1}$ and $y_j+u'\alpha_j$ for $j=1,\dots,m$ in order: the rim of the patch round $i$ after the sheet, with the pieces rejoined. Its signed area $|P(u')|$ counts a gap as positive and an overlap as negative. Let $F_i$ be the signed area of the polygon $\alpha_1\dots\alpha_m$, called the discrete Hessian determinant for convex functions (\cite{GuLuoSunYau2013}, Definition 1.3). Let $C_i$ be the signed area of the polygon of the circumcentres of the triangles at $i$, in the same order.
+
+\begin{proposition}\label{prop:focus}
+\begin{enumerate}
+\item[(a)] $|P(u')|=|P(0)|+u'\sum_j(\cot a_{ij}+\cot b_{ij})(\varphi_n(j)-\varphi_n(i))+u'^2F_i$. So the Regge equation of the null edges over $i$ holds if and only if the area of the patch does not change at first order.
+\item[(b)] If it holds and $C_i>0$, then $F_i\le0$, with equality only if $\varphi_n$ is a single affine function on all the triangles at $i$. The condition $C_i>0$ is met if $T_n$ is a Delaunay triangulation.
+\item[(c)] If $C_i<0$, the equation at $i$ has solutions with $F_i>0$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}(a) $P(u')$ is composed of the shifted triangles, of a parallelogram for each $j$ with sides $c_j$ and $u'(\alpha_j-\alpha_{j-1})=u'J_j\nu_j$, where $\nu_j$ is the unit normal of $c_j$ on the side of the triangle $i,j,j+1$, and of the polygon $u'\alpha_1\dots u'\alpha_m$. The parallelograms have the areas $u'|c_j|J_j$, and by the last step in the proof of Theorem~\ref{thm:sheet} their sum is the linear term.
+
+(b) The side $j$ of the polygon $\alpha_1\dots\alpha_m$ has the signed length $J_j$ and the outward normal $c_j/|c_j|$, on which $\alpha_j$ has the component $(\varphi(j)-\varphi(i))/|c_j|$. So $F_i$ is the quadratic form of
+\begin{equation}
+F_i(\varphi,\psi)=\tfr12\sum_jJ_j(\varphi)\,\frac{\psi(j)-\psi(i)}{|c_j|} ,
+\end{equation}
+which is symmetric, being the polar form of the area. On the $m-2$ dimensions of functions on the star modulo affine ones it has one positive and $m-3$ negative directions. This is known: see \cite{Fillastre2011}, Theorem 1.1, after Bavard and Ghys. It also follows by induction. For $m=3$ the form is a positive multiple of a square. For $m=4$ with two pairs of opposite $c_j$ it is a multiple of the product of two lengths. For the other cases consider, for each side, the angle from the normal of the side before it, through its own, to the normal of the side after it. These $m$ angles add to $4\pi$, so one of them is less than $\pi$. Remove that side and extend its two neighbours until they meet: the area is that of a polygon with $m-1$ sides less a positive multiple of the square of the length of the side removed. This is an identity in the support numbers, so it holds for signed lengths also.
+
+Let $\psi(y)=|y-y_i|^2$ at the corners. In a triangle its gradient is twice the vector from $y_i$ to the circumcentre, so $F_i(\psi,\psi)=4C_i$. Further, $2F_i(\varphi,\psi)=\sum_jJ_j|c_j|$, which is zero by the equation. If $C_i>0$, $\varphi$ is therefore orthogonal to a positive vector of a form with one positive direction, and $F_i(\varphi,\varphi)<0$ unless $\varphi$ is affine on the whole star. By the formula in (a), $8C_i=\sum_j(\cot a_{ij}+\cot b_{ij})|c_j|^2$. In a Delaunay triangulation the weights are not negative, and they are not all zero: the triangles at $i$ would then have one common circumcircle, while $i$ lies strictly inside the convex hull of its neighbours.
+
+(c) If $C_i<0$, the functions orthogonal to $\psi$, which are the solutions, still contain the positive direction.
+\end{proof}
+
+In the continuum a sheet with the shift $f$ takes $y$ to $y+u'\nabla f$, and the area element is multiplied by $1+u'\Delta f+u'^2\det\nabla^2f$. If $f$ is harmonic the linear term vanishes and the determinant is not positive: a gravitational wave does not focus light at first order, and does at second order, through its shear. Part (a) is the lattice form of the first statement, at each corner and for any wave. Part (b) is that of the second; its condition $C_i>0$ has no counterpart in the continuum. If $C_i=0$, still $F_i\le0$ for the solutions, but $F_i=0$ also for one that is not affine, $\varphi=|y-y_i|^2$ at the corners. The proposition is about signed area, and about the whole star of triangles at a corner. For a smaller loop round $i$ that crosses the edges $c_j$ at the distances $r_j$ from $i$, the first-order term is $\sum_jr_jJ_j$, which the equation does not make zero. A Raychaudhuri equation in Regge calculus has been derived for timelike geodesics in weak fields (\cite{Khavari2009}, chapter 6).
+
+\subsection{Focusing by many sheets}\label{sec:many}
+After one sheet the light through a star is no longer parallel, and the next sheet scatters it over several triangles, so that Proposition~\ref{prop:focus} cannot be applied again. On average the sheets still act in a simple way.
+
+Let the sheets be $n=1,2,\dots$, and let parallel light arrive from below the first with the positions $x$ in the plane. We assume that the triangles of each $T_n$ have bounded sides, that a bounded number of them meets any unit disc, and that
+\begin{equation}
+\nabla\varphi_n(y)=Q_ny+\text{a bounded function},\label{eq:mean}
+\end{equation}
+with $Q_n$ a symmetric matrix. The bounds may depend on $n$. Seen from far away such a wave is a plane wave; near by it may be uneven.
+
+\begin{theorem}\label{thm:many}Let the Regge equations hold.
+\begin{enumerate}
+\item[(a)] $\tr Q_n=0$ for every $n$.
+\item[(b)] At each $u$ the light is at $y=M(u)x$ plus a function that is bounded in $x$. Here $M=1$ below the first sheet, $M$ is linear in $u$ within each slab, and $dM/du$ increases by $Q_nM$ at the sheet $n$.
+\item[(c)] $\sigma=(\det M)^{1/2}$ is concave in $u$ from below the first sheet to the first zero of $\det M$.
+\item[(d)] Let $m$ be the first sheet with $Q_m\ne0$, and $q^2=-\det Q_m$. Then $\det M=0$ at some $u\le m+\max(1/q,1/q^2)$. There all the light lies within a bounded distance of one line.
+\item[(e)] If $\varphi_n$ is equal at the corners to the sum of a quadratic function and a periodic one, on a periodic $T_n$, then $Q_n=0$ only if $\varphi_n$ is affine.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}(a) Let $R$ be the union of the triangles of $T_n$ inside a disc of radius $r$. Add the equations $\sum_j|c_{ij}|J_{ij}=0$ over the corners in the interior of $R$. An edge with both ends there counts twice and an edge with one end there once. By the assumptions on the triangles only $O(r)$ edges in $R$ have an end that is not in the interior, and the jumps are bounded by (\ref{eq:mean}), so the sum of $|c|J_c$ over the edges inside $R$ is $O(r)$. It is also the flux of $\nabla\varphi_n$ out of $R$, which is $|R|\tr Q_n+O(r)$. Divide by $r^2$.
+
+(b) In a slab $y$ changes by $u'p$ with $p$ constant along each ray. At the sheet $n$, by (\ref{eq:N}), $p$ increases by $\nabla\varphi_n(y)$, which is $Q_nMx$ plus a bounded function.
+
+(c) Let $\Sigma=(dM/du)M^{-1}$. It is symmetric: a sheet adds $Q_n$ to it, and within a slab it becomes $\Sigma(1+u'\Sigma)^{-1}$. There $\det M$ is multiplied by $1+u'\tr\Sigma+u'^2\det\Sigma$, and $4\det\Sigma\le(\tr\Sigma)^2$, so $\sigma$ is concave. At a sheet the derivative of $\det M$ is $\det M\,\tr\Sigma$, which by (a) does not jump.
+
+(d) Above the sheet $m$, $\sigma=(1-q^2u'^2)^{1/2}$ for $u'\le1$. If $q\ge1$ it is zero at $u'=1/q$. If $q<1$, its tangent at $u'=1$ is zero at $u'=1+(1-q^2)/q^2=1/q^2$, and by (c) $\sigma$ is at most its tangent up to the first zero of $\det M$, which therefore comes no later. Where $\det M=0$ the image of $M$ is contained in a line.
+
+(e) Such a $\varphi_n$ satisfies (\ref{eq:mean}), with $Q_n$ the matrix of the quadratic function, because the triangles are bounded. If $Q_n=0$, $\varphi_n$ is affine plus periodic, and the periodic part $\chi$ satisfies the same equations. Multiply them by the values of $\chi$ and add over one period: $\int|\nabla\chi|^2=0$.
+\end{proof}
+
+So however many waves of this kind follow each other, and however uneven they are, parallel light that meets one of them with $Q\ne0$ is focused to a strip of bounded width along a line, within a distance given by that wave alone. This is a statement on the light as a whole: no piece of it is squeezed, since at each sheet the light through a triangle is only shifted, but the pieces come to overlap. The distance in (d) cannot be improved: for $q\ge1$ the zero is at $u=m+1/q$, and for $q<1$ the bound is reached if $Q_{m+1}=-Q_m/(1-q^2)$ and no wave follows, for then $dM/du=-\frac{q^2}{1-q^2}M$ above the sheet $m+1$, and $M=0$ at $u=m+1/q^2$. Both matrices occur, for functions equal to $\frac12\,y\cdot Qy$ at the corners of a triangulated plane lattice. Corollary~\ref{cor:foc} is an inequality of the same form for the sizes of homogeneous sheets. The matrix $M$ is that of the plane wave of the continuum with the profile $\sum_n(y\cdot Q_ny)\,\delta(u-n)$, and for it (c) is the known focusing inequality (\cite{Penrose1965}, equation (3.14)), of which (d) is a consequence. What the lattice adds is (a), that the Regge equations make the average $Q_n$ trace-free, and (b), that the unevenness displaces the light by a bounded amount only.
+This amount is not estimated here in general, and it may grow with the number of sheets, so the theorem concerns beams that are wide compared with it.
+It says nothing if every $Q_n$ is zero, as for waves that vanish outside a bounded part of the plane, and it does not cover waves that do not satisfy (\ref{eq:mean}), such as those that grow as the third power of the distance or faster. In a single impulsive wave of this last kind only separate particles of a ring meet at its centre, and in smooth ones of some duration the paths are chaotic (\cite{PodolskyVesely1999}, section 6).
+
+For one sheet on the lattice of equilateral triangles the width of the strip can be found exactly (Figure~\ref{fig:light}). Let $a$ be the side of the triangles, and let $\varphi=\frac12\,y\cdot Qy$ at the corners, with $\tr Q=0$ and $\det Q=-q^2\ne0$. The light is stretched along the eigenvector of $Q$ for $+q$. Let $\chi\le30^\circ$ be the angle between it and the nearest direction of an edge. If a beam of parallel light holds a whole triangle of each of the two orientations, as every closed disc of radius $2a/\sqrt3$ does, its width across this eigenvector at $u'=1/q$ is
+\[
+W=\frac{2a}{\sqrt3}\Bigl(\cos(60^\circ-\chi)+\tfrac12\cos3\chi\Bigr),\qquad a\le W\le\tfrac{5\sqrt5}9\,a ,
+\]
+and no beam is wider there. So the strip is about as wide as one triangle, whatever the strength of the wave and the size of the beam.
+
+\begin{proof}Let a triangle have the centroid $c$ and the corners $c+w_k$. Then $\sum_kw_k=0$ and $\sum_kw_k\cdot Qw_k=\frac12a^2\tr Q=0$, so there is a vector $d$ with $d\cdot w_k=\frac12w_k\cdot Qw_k$ for each $k$, and the gradient of $\varphi$ on the triangle is $Qc+d$. The triangles of the other orientation have the corners $c-w_k$ and the gradient $Qc-d$, with the same $d$. At $u'=1/q$ the vector $c+Qc/q$ has no component across the strip. The light of each triangle is therefore the triangle itself, moved so that its centroid lies at the distance $|d_\perp|/q$ from one fixed line, on one side for one orientation and on the other side for the other; here $d_\perp$ is the component of $d$ across the strip. From the formula for $d\cdot w_k$ one finds $|d_\perp|/q=\frac a{2\sqrt3}\cos3\chi$. On the same side the farthest corner is at the distance $\frac a{\sqrt3}\cos(60^\circ-\chi)$ from the centroid, and the other corners are not farther from the line than this one. This gives $W$. With $t=\cos(60^\circ-\chi)$ it is $a(5t-4t^3)/\sqrt3$ for $\frac12\le t\le\frac{\sqrt3}2$, which is least at $\chi=30^\circ$ and greatest at $t^2=\frac5{12}$, where $\chi$ is about $10.2^\circ$.
+\end{proof}
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[x=0.035\linewidth,y=0.035\linewidth,line width=0.4pt,light/.style={draw,line width=0.25pt,line join=round}]
+\input{light-figure}
+\end{tikzpicture}
+\caption{A round beam of parallel light behind one sheet, in the plane of $y$, at four values of $u'$. The sheet projects onto the lattice of equilateral triangles of side $a$, with $\varphi=\frac12\,y\cdot Qy$ at the corners, $\tr Q=0$ and $\det Q=-q^2$. The light is stretched along an edge, which is upright here ($\chi=0$). The beam has the radius $5a$ and its axis passes through a corner. Each triangle, or part of one at the rim, is moved by $u'$ times the gradient of $\varphi$ on it, and none changes its shape. At $u'=1/q$ all the light is in a strip of width $2a/\sqrt3$. All four are drawn to the same scale.}
+\label{fig:light}
+\end{figure}
+
+\section{Three cases}\label{sec:cases}
+\subsection{The Kuhn lattice at $\kappa=\frac13$}\label{sec:kuhn}
+In the Kuhn triangulation \cite{Kuhn1960} of $\mathbf{Z}^4$ an edge joins $x$ to $x+e_S$, with $e_S=\sum_{a\in S}e_a$ for a non-empty $S\subseteq\{1,2,3,4\}$. A hinge $(P|Q)$, with $P$ and $Q$ disjoint and non-empty, has the vertices $x$, $x+e_P$, $x+e_P+e_Q$. There are fifteen edges and fifty hinges at each vertex. A simplex has the vertices met in taking the four steps $e_a$ in some order. Ro\v{c}ek and Williams \cite{RocekWilliams1981} used this lattice for small fluctuations about flat space.
+On the flat background $g_\kappa=I-\kappa\,\bone\bone^{\top}$ of \cite{WashburnAllahyarov2026}, Lorentzian for $\kappa>\frac14$, an edge of $n$ steps has squared length $n-\kappa n^2$. At $\kappa=\frac13$ these are $\frac23,\frac23,0,-\frac43$ for one to four steps. The edge $e_{123}$ is null and orthogonal to $e_1,e_2,e_3$, so the hyperplanes $x_4=n$ are null, and likewise for the other three directions.
+
+Let $c_1,c_2,c_3$ be vectors in the plane with $c_1+c_2+c_3=0$ and $|c_a|^2=\frac23$. The background is
+\begin{equation}
+u=x_4,\qquad y=\sum_{a\le3}x_ac_a,\qquad v=\tfr13(x_1+x_2+x_3-x_4).\label{eq:pos}
+\end{equation}
+Every tetrahedron in a sheet has the null edge $e_{123}$, so (S2) holds, and $T_n$ is the lattice of equilateral triangles. All the weights in (\ref{eq:cot}) are then equal.
+
+\begin{corollary}\label{cor:harm}Let $\varphi$ be a function on $\mathbf{Z}^4$ with $\varphi(x+e_{123})=\varphi(x)$. Put $s_S(x)=g(e_S,e_S)+2\varphi(x)$ if $4\in S$, and $s_S(x)=g(e_S,e_S)$ if not. Where $1+\varphi(x')-\varphi(x)>0$ for all neighbours $x,x'$ in a sheet, these are the squared lengths of a Lorentzian simplicial spacetime. Fourteen of the fifteen Regge equations at each vertex hold for every $\varphi$. The remaining one, of the edge $e_{123}$ at $x$, holds if and only if $\varphi(x)$ is the mean of the values of $\varphi$ at the six neighbours of $x$ in its sheet.
+\end{corollary}
+
+\begin{proof}In the slab above the sheet $x_4=n$ move the lower vertices from (\ref{eq:pos}) by $v\to v+\varphi(x)$ and leave the upper ones. Edges within a sheet keep their lengths, and an edge that crosses the slab has $\Delta u=1$, so its squared length grows by $2\varphi(x)$. The determinant of a simplex is multiplied by 1 if $e_4$ is the first or last of its steps, and otherwise by $1+\varphi(x')-\varphi(x)$, with $x$ its first vertex and $x'$ its last vertex in the lower sheet. So the slabs are triangulated, and Theorem~\ref{thm:sheet} applies.
+\end{proof}
+
+The bound limits the region that a strong wave of this form can cover. It gives $|\varphi(x')-\varphi(x)|<1$ for neighbours. If it holds on a whole sheet, each difference $\varphi(x+e_a)-\varphi(x)$ is a bounded harmonic function on a lattice $\mathbf{Z}^2$ and so is constant; then $\varphi$ is affine and the sheet is not bent. This is a property of the vertices chosen and not only of the spacetime, as the next family shows.
+
+\subsection{Homogeneous sheets}\label{sec:hom}
+Let the lengths on the same lattice depend on $x_4$ alone. The metric of the sheet $n$ on the plane is a positive form $h_n$. For $K\subseteq\{1,2,3\}$ let $c_K$ be the sum of its $c_a$, and put $s_K=h_n(c_K,c_K)$, so that $s_{123}=0$. Let $M_n$ be the positive symmetric form with $M_nh_n^{-1}M_n=h_{n+1}$. Take $h_n$ near the background, or in any case such that the simplices below keep their orientation.
+
+\begin{corollary}\label{cor:hom}Put $s_{K\cup4}=M_n(c_K,c_K)-\frac23(|K|-1)$ for $x_4=n$. The slabs are then flat, and all the Regge equations hold if and only if, for each $n$,
+\begin{equation}
+\tr(h_n^{-1}M_n)+\tr(h_n^{-1}M_{n-1})=4.\label{eq:tr}
+\end{equation}
+Write $h_n=\sigma_n^2\hat h_n$ with $\sigma_n>0$ and $\det\hat h_n$ equal to its value on the background, and $t_n=\bigl(\tr(\hat h_n^{-1}\hat h_{n+1})+2\bigr)^{1/2}$. Then (\ref{eq:tr}) is
+\begin{equation}
+t_n\sigma_{n+1}+t_{n-1}\sigma_{n-1}=4\sigma_n .\label{eq:rec}
+\end{equation}
+\end{corollary}
+
+\begin{proof}Write $h_n=P_n^{\top}P_n$, with the matrices $P_n$ chosen in turn so that $P_n^{\top}P_{n+1}=M_n$. In the slab $n$ put the vertex over $c$, with $v_0$ its value of $v$ in (\ref{eq:pos}), at
+\begin{equation}
+\begin{aligned}
+y&=P_nc,& v&=v_0+\tfr12(M_n-h_n)(c,c)&&\text{on the lower sheet},\\
+y&=P_{n+1}c,& v&=v_0+\tfr12(h_{n+1}-M_n)(c,c)&&\text{on the upper sheet}.
+\end{aligned}
+\end{equation}
+The edge from $c$ below to $c+c_K$ above then has the squared length stated, for every $c$. The two slabs that meet in the sheet $n$ have the same $y$ there, and their values of $v$ differ by $\varphi_n=\frac12J_n(c,c)$ with $J_n=M_n+M_{n-1}-2h_n$. So Theorem~\ref{thm:sheet} applies, with $T_n$ the image of the triangular lattice under $P_n$. The six neighbours of a corner are at $\pm c_a$, and (\ref{eq:cot}) becomes $\sum_a\cot\theta_a\,J_n(c_a,c_a)=0$, with $\theta_a$ the angle opposite $c_a$. For a linear function on a triangle of area $A$, multiply (\ref{eq:tri}) by $\varphi_i$ and add over the corners; this gives
+$h^{-1}=\frac1{2A}\sum_a\cot\theta_a\,c_a\otimes c_a$. So the condition is $\tr(h_n^{-1}J_n)=0$, which is (\ref{eq:tr}). Last, $X=h_n^{-1}M_n$ has $X^2=h_n^{-1}h_{n+1}$ and positive eigenvalues, and $(\tr X)^2=\tr X^2+2\det X$ gives $\tr X=t_n\sigma_{n+1}/\sigma_n$; likewise for $M_{n-1}$.
+\end{proof}
+
+The shapes $\hat h_n$, two numbers a sheet, may be given at will, and the sizes follow from (\ref{eq:rec}).
+
+\begin{corollary}\label{cor:foc}The sizes satisfy $\sigma_{n+1}+\sigma_{n-1}\le2\sigma_n$. If $\sigma_n>0$ for all integers $n$, every $\hat h_n$ is the same and the spacetime is flat.
+\end{corollary}
+
+\begin{proof}The matrix $\hat h_n^{-1}\hat h_{n+1}$ has positive eigenvalues with product 1, so $t_n\ge2$, with equality only for $\hat h_n=\hat h_{n+1}$. This gives the inequality. A positive concave sequence on all the integers is constant. Then (\ref{eq:rec}) gives $t_n+t_{n-1}=4$, so every $t_n$ is 2.
+\end{proof}
+
+A wave of homogeneous sheets that is not flat therefore cannot be continued for ever in both directions. This is the lattice form of a known property of plane waves. Penrose \cite{Penrose1965} showed in section 3 that a weak gravitational sandwich wave generally focuses the null cone of an event to a line, and the inequality used there is the counterpart of the one above; see also \cite{Roche2022}, section 4.4.1.
+
+\subsection{Van de Meent's front}\label{sec:vdm}
+Van de Meent \cite{VanDeMeent2011} places light-like defects on a null hyperplane, along the lines of a rectangular grid in the plane of null lines. Put vertices on the null lines through the crossings and cut each rectangle by a diagonal. The angles opposite a diagonal are right angles, so its weight in (\ref{eq:cot}) is zero. With spacings $a_1,a_2$ and slope jumps $J_1,J_2$ across the two sets of lines, (\ref{eq:jumps}) gives the condition
+\begin{equation}
+\frac{J_1}{a_1}+\frac{J_2}{a_2}=0 .
+\end{equation}
+This says that the positive and negative curvature densities are equal, which is the condition of that paper for the Einstein tensor to vanish in the limit of a fine grid. The front is thus a solution of the Regge equations at finite spacing. The first version of this paper drew a contrast between the two that was mistaken.
+
+\section{Equal speeds at $\kappa=\frac13$}\label{sec:why}
+We return to the Kuhn lattice. Theorem~\ref{thm:split} concerns weak waves of long wavelength in any direction. Sections \ref{sec:quad} to \ref{sec:form} reduce it to a statement about one form in two variables, following \cite{Heenan2026}; section \ref{sec:lem} applies the exact waves.
+
+\subsection{The quadratic action}\label{sec:quad}
+Let $s_S(x)$ now denote small changes of the squared lengths. In each simplex they are a symmetric tensor $h$ with $h(e,e)=s_e$ on its edges. Across a wall with covector $n$ the difference of the two tensors is $w\otimes n+n\otimes w$, and by the proof of Lemma~\ref{lem:null} the transport is $1-g^{-1}w\otimes n$ to first order. Round a hinge the differences add to zero, so $\Omega_\tau=\sum w\otimes n$ is antisymmetric. Every $n$ vanishes on the hinge, so
+\begin{equation}
+\Omega_\tau=\rho_\tau\,\epsilon_{abcd}P^cQ^d,\qquad \beta_\tau=\frac{\rho_\tau}{8\sqrt{|\det g|}},
+\end{equation}
+with $P,Q$ the edge vectors of the hinge and $\epsilon$ the constant symbol. The metric has not been used in finding $\rho_\tau$, so $\rho_\tau$ is the same linear function of the changes for every $g$, and $\beta_\tau$ is finite on null hinges. The quadratic action is, up to a factor, $\sum_\tau\delta(\frac12D_\tau)\,\beta_\tau$. Table~\ref{tab:w} gives the coefficients of $\delta(\frac12D_\tau)$.
+
+\begin{table}
+\centering
+\begin{tabular}{lccc}
+\hline
+hinge & side 1 & side 2 & long side\\
+\hline
+\rule{0pt}{2.6ex}$(1,1,2)$ & $\frac23$ & $\frac23$ & $\frac23$\\[2pt]
+$(1,2,3)$, null & $0$ & $0$ & $\frac43$\\[2pt]
+$(1,3,4)$ & $-2$ & $-\frac23$ & $2$\\[2pt]
+$(2,2,4)$ & $-\frac43$ & $-\frac43$ & $\frac83$\\[2pt]
+\hline
+\end{tabular}
+\caption{Half the derivative of $D$ with respect to each squared side at $\kappa=\frac13$. The type gives the number of steps in side 1, side 2 and the long side. For $(2,1,3)$ and $(3,1,4)$ the first two entries are exchanged.}
+\label{tab:w}
+\end{table}
+
+\textit{An identity.} A wall that contains an edge $e$ has two hinges that contain $e$, and its term $w\otimes n$ occurs in their two loops with opposite signs. So $\sum_{\tau\ni e}\Omega_\tau=0$, which says
+\begin{equation}
+\sum_{\tau\ni e}\beta_\tau V_\tau\equiv0\quad\text{modulo }e,\label{eq:bianchi}
+\end{equation}
+with $V_\tau$ the vector from $e$ to the third vertex of $\tau$. This is the linear form of an identity of Regge (\cite{Regge1961}, p.~565), the counterpart of the Bianchi identity. It holds for every $\kappa$.
+
+For a plane wave write $s_S(x)=s_S\,e^{ik\cdot(x+e_S/2)}$ and $k_S=\sum_{a\in S}k_a$, and let $\Phi(k)$ be the $15\times15$ matrix of the quadratic action. The map $x\to-x$ preserves the triangulation and takes midpoints to midpoints, so $\Phi(k)=\Phi(-k)$. Since $\Phi(k)^{\top}=\Phi(-k)$, it is symmetric. By degree in $k$, $\Phi=\Phi_0+\Phi_2+\Phi_4+\cdots$.
+
+A constant change $h$ of the metric leaves the lattice flat, so $s_S=h(e_S,e_S)$ is in the kernel of $\Phi_0$. The kernel is no larger. The edges of one and two steps determine $h$; subtract it, so that only the edges of three and four steps change. Then, with $T$ the complement of $i$, $\frac43\beta_{(i|T)}=s_T$ and $\frac83\beta_{(P|Q)}=s_{1234}-\sum_Ts_T$ for $|P|=|Q|=2$. If all the equations hold at $k=0$, those of the edges of two, one and four steps are, by Table~\ref{tab:w},
+\begin{gather}
+\beta_{(i|j)}=2\beta_{(ij|ab)},\qquad \tfr43\sum_{j\ne i}\beta_{(i|j)}=4\beta_{(i|T)},\\
+4\sum_i\beta_{(i|T)}+\tfr{16}3\Sigma=0,
+\end{gather}
+with $\Sigma$ the sum of $\beta_{(ij|ab)}$ over the three pairings. The first two give $\beta_{(i|T)}=\frac23\Sigma$, and the third becomes $16\Sigma=0$. So $s_T=0$ for each $T$, and then $s_{1234}=0$. Hence $\Phi_0$ has rank 5, and its block on the five long edges is invertible.
+
+\subsection{The speeds}\label{sec:speeds}
+Write a change of the lengths as a constant metric change $h$, fixed by the edges of one and two steps, plus $x$ on the five long edges. For small $k$ the long block of $\Phi(k)$ is invertible. Making the action stationary in $x$ leaves a quadratic form in $h$,
+\begin{equation}
+Q(k;h)=Q_2+Q_4+O(k^6),\qquad Q_4=s_h^{\top}\Phi_4s_h-(\Phi_2s_h)^{\top}\Phi_0^{-1}(\Phi_2s_h),
+\end{equation}
+where $\Phi_0^{-1}$ is the inverse on the long block. So $Q_4$ is a polynomial, of degree 4 in $k$ and 2 in $h$. By expansion, with indices raised by $g^{-1}$,
+\begin{equation}
+Q_2=\tfr23\bigl[k^2\,h{:}h-k^2(\tr h)^2-2|hk|^2+2\tr h\;h(k,k)\bigr],\label{eq:Q2}
+\end{equation}
+the linearized Einstein action.
+
+A displacement of the vertices does not change the action. To lowest order it adds $k\otimes\xi+\xi\otimes k$ to $h$, with corrections of relative order $k^2$. Let $k$ be null and let $h$ solve the equations of $Q_2$. The corrections then meet $Q_2$ only through its equations, so \textit{$Q_4(k;h)$ does not change when $k\otimes\xi+\xi\otimes k$ is added to $h$}.
+
+For $k$ null the kernel of $Q_2$ consists of the four displacements and the two polarizations. Move $k$ off the cone by $k^2=\delta$. To leading order the form on the polarizations is $\frac23\delta\,h{:}h+Q_4(k;h)$. So the coefficients $c_\pm$ in the speeds $1+c_\pm(|q|\lambda)^2+\cdots$ are, up to one common factor, the eigenvalues of $Q_4$ relative to $h{:}h$. Use the circular polarizations $m\otimes m$ and $m'\otimes m'$, with $m,m'$ null and orthogonal to $k$. There $h{:}h$ has only the mixed entry. With
+\begin{equation}
+E=Q_4(k;m\otimes m),\qquad E'=Q_4(k;m'\otimes m'),
+\end{equation}
+and $X$ the mixed entry of $Q_4$, the eigenvalues are proportional to $X\pm(EE')^{1/2}$. For real $k$, $m'$ is the conjugate of $m$, and since $Q_4$ has real coefficients $E'$ is the conjugate of $E$. Hence \textit{the two speeds agree at this order exactly when $E=0$}.
+
+\subsection{One form in two variables}\label{sec:form}
+Let $k$ and $m$ be complex, null and orthogonal, with $m$ not a multiple of $k$. For one of the two families of such pairs, $k=\chi\tilde\chi$ and $m=\chi\tilde\psi$ in two-component spinors. Then $E$ is a polynomial of degree 8 in $\chi$, 4 in $\tilde\chi$ and 4 in $\tilde\psi$. Adding a multiple of $\tilde\chi$ to $\tilde\psi$ adds a multiple of $k$ to $m$, which is a displacement and does not change $E$. So
+\begin{equation}
+E=\br{\tilde\chi\tilde\psi}^4\,F(\chi),\label{eq:F}
+\end{equation}
+with $F$ of degree 8.
+
+The permutations of the four axes preserve the triangulation and the background. The even ones keep the orientation and the time direction $\bone$. They act on space as the rotation group of the tetrahedron, and on $\chi$ and $\tilde\chi$ by matrices of determinant 1, so $F$ is invariant under them. Let $\chi_0$ be the spinor of a threefold axis, an eigenvector of a rotation by $120^\circ$ with eigenvalue $e^{\pm i\pi/3}$. Then $F(\chi_0)=e^{\pm8i\pi/3}F(\chi_0)$, so $F(\chi_0)=0$. Four axes with two senses give eight such points, and $F$ has degree 8.
+So $F$ is a constant times the product of the eight linear factors, which in suitable coordinates is
+\begin{equation}
+\chi_1^8+14\,\chi_1^4\chi_2^4+\chi_2^8 ,\label{eq:form}
+\end{equation}
+and each zero is simple. \textit{If the derivative of $F$ vanishes at one of these points, $F$ is zero.} Odd permutations exchange the two families, so one family is enough.
+
+\subsection{The linear wave and the theorem}\label{sec:lem}
+To first order in $h_n$ minus its background value, (\ref{eq:rec}) holds whenever that difference is traceless, and $M_n$ is the mean of $h_n$ and $h_{n+1}$. Let $w$ be a primitive cube root of unity and $w_a=w^{a-1}$ for $a\le3$. The changes $w_a$ of $|c_a|^2$ are those of a traceless form, since their sum is zero. With $\{a,b,c\}=\{1,2,3\}$ and the phase $e^{iqx_4}$ taken at the midpoint of each edge,
+\begin{equation}
+s_a=s_{bc}=w_a,\qquad s_{a4}=s_{bc4}=w_a\cos\tfr q2,\qquad s_4=s_{123}=s_{1234}=0 .\label{eq:wave}
+\end{equation}
+By Corollary~\ref{cor:hom} this solves the linearized Regge equations for every $q$, with $k_0=(0,0,0,q)$. As $k_0$ is null, the wave travels at the speed of light at every wavelength. It bends only the six null hinges within the sheets. It changes the area of no hinge within the sheets, since $w_1+w_2+w_3=0$ and $s_{123}=0$ (Table~\ref{tab:w}).
+
+\begin{lemma}\label{lem:nudge}Let $s$ be the wave (\ref{eq:wave}) and let $d$ be a null covector orthogonal to $k_0$. Then $s^{\top}\Phi'(k_0)[d]\,s=0$ for every $q$.
+\end{lemma}
+
+\begin{proof}The conditions on $d$ give $d_1+d_2+d_3=0$ and $d_1^2+d_2^2+d_3^2=0$. A change of $d_4$ is a change of $q$, for which the derivative is zero because (\ref{eq:wave}) is a solution for every $q$. So $d$ is $(1,w,w^2,0)$ or $(1,w^2,w,0)$.
+
+The action is a sum over hinges of the change of $\frac12D$ times $\beta$, and the derivative falls on one factor or the other. If it falls on the area, the other factor is the $\beta$ of the wave, which is zero except on the null hinges of the sheet, and the areas of those depend on $s_{123}=0$ alone. If it falls on $\beta$, the other factor is the area change of the wave, which is zero within the sheets. So
+\begin{equation}
+s^{\top}\Phi'(k_0)[d]\,s=\sum_\tau\alpha_\tau\beta'_\tau
+\end{equation}
+over the hinges that cross a slab, with $\alpha_\tau$ the area change and $\beta'_\tau$ the derivative.
+
+The turn $e_1\to e_2\to e_3\to e_1$ multiplies $s$ by a cube root of unity. For $d=(1,w^2,w,0)$ the factors of $s$ and $d$ have product 1, so $\beta'$ is unchanged by the turn while $\alpha$ is multiplied by a root other than 1, and the sum over the three turns is zero.
+
+Let $d=(1,w,w^2,0)$. Then $\beta'$ takes the factor $\bar w_a$. Apply (\ref{eq:bianchi}) to the wave with $k=k_0+\epsilon d$, at first order in $\epsilon$. From the edges $e_{a4}$, $e_{bc4}$ and $e_4$, and $\sum\bar w_a=0$, the hinges $(P|Q)$ and $(Q|P)$ that cross a slab have the same $\beta'$. Write the values as
+\begin{gather}
+(a|4):A\bar w_a,\quad(bc|4):B\bar w_a,\quad(a|bc4):M\bar w_a,\notag\\
+(bc|a4):N\bar w_a,\quad(a|b4):p_{ab},\quad(123|4):C_0 .
+\end{gather}
+
+Now take the edges within a sheet. The hinges above it carry the phase $e^{iq/2}$ and those below $e^{-iq/2}$, and $V_\tau$ contains $e_4$ with opposite signs. The $e_4$ component of (\ref{eq:bianchi}) thus says, for $\sin\frac q2\ne0$, that the $\beta'$ of the hinges on one side of an edge add to zero. For the edges $e_{123}$, $e_{bc}$ and $e_a$ this is
+\begin{equation}
+C_0=0,\qquad B+N=0,\qquad A\bar w_a+p_{ab}+p_{ac}+M\bar w_a=0.\label{eq:c1}
+\end{equation}
+The other components contain the hinges of the sheet. The hinges $(a|b)$ and $(b|a)$ have equal $\beta'$, by the edge $e_{ab}$, and cancel in (\ref{eq:bianchi}) for the edge $e_a$. The null hinges add a multiple $L_a$ of $e_{bc}$ to (\ref{eq:bianchi}) for $e_a$, and the multiple $-L_a$ of $e_a$ to that for $e_{bc}$. With $\delta=2i\sin\frac q2$ the $e_b$ and $e_c$ components at $e_a$, and the $e_a$ component at $e_{bc}$, are
+\begin{equation}
+\delta(p_{ab}+M\bar w_a)+L_a=0,\quad\delta(p_{ac}+M\bar w_a)+L_a=0,\quad\delta N\bar w_a-L_a=0 .
+\end{equation}
+So $p_{ab}=p_{ac}=p\,\bar w_a$ and $N=-(p+M)$. With (\ref{eq:c1}),
+\begin{equation}
+M=-A-2p,\quad N=A+p,\quad B=-A-p.\label{eq:rel}
+\end{equation}
+Table~\ref{tab:a} gives $\alpha_\tau$, from (\ref{eq:wave}) and Table~\ref{tab:w}. In the sum the hinge $(a|b4)$ has the factor $w_c\bar w_a$, and $w_b+w_c=-w_a$. Each $a$ contributes the same amount, and
+\begin{equation}
+s^{\top}\Phi'(k_0)[d]\,s=8\cos\tfr q2\,\bigl(A+B-p-2M-2N\bigr),
+\end{equation}
+which is zero by (\ref{eq:rel}), whatever $A$ and $p$ are. For $\sin\frac q2=0$ it is zero by continuity.
+\end{proof}
+
+\begin{table}
+\centering
+\begin{tabular}{lcc}
+\hline
+hinge and its reverse & $\alpha$ & $\beta'$\\
+\hline
+$(a|4)$ & $w_a$ & $A\bar w_a$\\
+$(bc|4)$ & $w_a$ & $B\bar w_a$\\
+$(a|b4)$ & $w_c$ & $p\,\bar w_a$\\
+$(a|bc4)$ & $-2w_a$ & $M\bar w_a$\\
+$(bc|a4)$ & $-2w_a$ & $N\bar w_a$\\
+$(123|4)$ & $0$ & $0$\\
+\hline
+\end{tabular}
+\caption{The hinges that cross a slab; $a,b,c$ are $1,2,3$ in any order. The second column is the area change of the wave (\ref{eq:wave}), summed over the hinge and its reverse, in units of $\frac83\cos\frac q2$.}
+\label{tab:a}
+\end{table}
+
+\begin{theorem}\label{thm:split}At $\kappa=\frac13$ the two polarizations of the Regge graviton have equal speeds at relative order $(k\lambda)^2$ in every direction.
+\end{theorem}
+
+\begin{proof}The covector $k_0$ is fixed by the turn of $e_1,e_2,e_3$, so its spinor $\chi_0$ belongs to a threefold axis. Let $\chi$ move from $\chi_0$ to $\chi_0+\epsilon\chi_1$ with $\tilde\chi$ and $\tilde\psi$ fixed. Then $k$ moves to $k_0+\epsilon d$ with $d=\chi_1\tilde\chi$, which is null and orthogonal to $k_0$, and $m$ moves too. At $\epsilon=0$ take $m=(1,w^2,w,0)$; the part of (\ref{eq:wave}) of order $q^0$ is then the change $m\otimes m$. Let $s_*(\epsilon)$ be $m\otimes m$ together with its corrections of order $k^2$ on the long edges, and use the trial change
+\begin{equation}
+s(\epsilon)=s+s_*(\epsilon)-s_*(0).
+\end{equation}
+Through order $k^2$ it differs from $s_*(\epsilon)$ only by a constant metric change of order $k^2$, which does not affect the action at order $k^4$ because $m\otimes m$ solves the equations of $Q_2$. Errors of order $k^4$ enter first at order $k^6$, because $\Phi_0$ annihilates $m\otimes m$. So
+\begin{equation}
+s(\epsilon)^{\top}\Phi(k_0+\epsilon d)\,s(\epsilon)=E(\epsilon)+O(k^6).
+\end{equation}
+The derivative of the left side at $\epsilon=0$ is $2\dot s^{\top}\Phi(k_0)s+s^{\top}\Phi'(k_0)[d]\,s$. The first term is zero since $s$ is a solution, and the second by Lemma~\ref{lem:nudge}, for every $q$. So the derivative of $E$ is zero. In (\ref{eq:F}) the bracket is constant and not zero, so the derivative of $F$ at $\chi_0$ along $\chi_1$ is zero. By section~\ref{sec:form} $F=0$, and by section~\ref{sec:speeds} the speeds agree.
+\end{proof}
+
+\textit{Where $\frac13$ enters.} It enters through the wave: (\ref{eq:wave}) is a solution because the sheets are null. The proof of Lemma~\ref{lem:nudge} uses the coefficients of Table~\ref{tab:w}, but its conclusion does not single out $\frac13$. Evaluated numerically at $\kappa=0.4$ with the same $s$, the expression in the lemma is zero as well, while $s$ is no longer a solution there and the speeds differ.
+
+\textit{A second proof.} At $\kappa=\frac13$ the null pairs $k,m$ of one family can be written as polynomials in the components of $\chi,\tilde\chi,\tilde\psi$ with coefficients in $\mathbf{Q}(w)$. We expanded $E$ by exact computer algebra. Its two terms cancel identically. This uses neither Lemma~\ref{lem:nudge} nor (\ref{eq:F}). The same program at $\kappa=\frac5{16}$ and $\frac{13}{36}$ gives a constant that is not zero times $\br{\tilde\chi\tilde\psi}^4$ times (\ref{eq:form}).
+
+\textit{A numerical check.} The two speeds were also found from the roots of the full dispersion relation, in three directions at $|q|\lambda=0.3$, $0.6$ and $1.2$. From $0.3$ to $0.6$ their relative difference grows as the power 2.0 of $|q|$ at $\kappa=\frac5{16}$ and 2.2 at $\frac{13}{36}$, and as a power between 3.7 and 4.1 at $\frac13$. At $|q|\lambda=0.3$ it is less than $9\times10^{-6}$ at $\frac13$, and at least $7.3\times10^{-4}$ at the other two values.
+
+\section{Relation to other work}
+\textit{Waves on null hyperplanes.} Penrose's construction and van de Meent's front were discussed above. Van de Meent also shows that successions of fronts give general plane waves in the limit. Wieland \cite{Wieland2017} gives plane-fronted waves as exact solutions of a different discrete theory, in which flat regions meet at null surfaces; there are no simplices there, and the wave is given by a holomorphic function (section 3.4). Barrett \cite{Barrett2000} and Wainwright and Williams \cite{WainwrightWilliams2004} consider waves on a null hypersurface across which the metric is discontinuous and only areas agree,
+the latter as solutions of area Regge calculus, whose field equation is that every deficit angle vanishes. In our solutions the lengths within a sheet are the same from both sides.
+
+\textit{Regge calculus with null simplices.} Brewin \cite{Brewin2000} evaluated the Regge equations on lattices whose lengths are computed from smooth metrics, an exact plane wave among them, and studied the residual error. The lengths used here are not taken from a smooth metric, and there is no residual. Brusa \cite{Brusa2026} finds that a Kuhn-type null sheet made of null tetrahedra ``carries neither gravitons nor a Raychaudhuri equation'', because its cross-section cannot change along the null lines, and treats focusing on nearly null sheets, where separate terms diverge as the sheet becomes null. This does not contradict the present results.
+Our lengths are also constant along the null lines, and the wave is the change from one sheet to the next. Dolu \cite{Dolu2026a} studies a lattice whose four generators are null, and lists null edges beyond linear order as open; a later paper in that series \cite{Dolu2026b} obtains waves without dispersion from a law other than the Regge equations. The works \cite{Brusa2026,Dolu2026a,Dolu2026b} are preprints of which we have read the parts cited and searched the rest.
+
+\textit{The splitting.} Washburn and Allahyarov \cite{WashburnAllahyarov2026} derive the difference of speeds for $\kappa>\frac12$ and note that the range $\frac14<\kappa\le\frac12$, in which $\frac13$ lies, had not been examined. At $\kappa=0$ the splitting is absent at every wavelength (Beltracchi and Washburn \cite{BeltracchiWashburn2026}, Theorem 4.2). We have no single argument for the three zeros $0$, $\frac15$ and $\frac13$. In \cite{Heenan2026} the zero at $\frac13$ was shown by evaluating one wave, without a reason.
+
+To our knowledge Theorems~\ref{thm:sheet}, \ref{thm:dim} and~\ref{thm:many}, Proposition~\ref{prop:focus}, Lemma~\ref{lem:null} as stated, the recurrence (\ref{eq:rec}) and the argument of section~\ref{sec:why} have not been given before. The search on which this rests covered INSPIRE, OpenAlex and the open web, not the mathematics indexes or books, and we have not been able to consult \cite{Penrose1972} itself.
+
+\section{Limits}\label{sec:limits}
+The waves of Theorem~\ref{thm:sheet} all have the same null direction. Nothing is said here about waves that cross. The equal speeds of Theorem~\ref{thm:split} hold at relative order $(k\lambda)^2$ only: at the next order the numerical check shows a difference. The background $\kappa=\frac13$ still has an anisotropic speed at order $(k\lambda)^2$, the same for both polarizations \cite{Heenan2026}.
+
+The linearized equations on this background also have solutions that grow with time. The following is numerical and rests on sampled directions. In ten directions no growth was seen up to $|q|\lambda=0.22$, and growth was seen from $0.25$, by up to 0.4 per cent a step there and 2.9 per cent at $|q|\lambda=1$. The growing solutions are not the gravitational waves. They are lattice modes with a phase of about 2.45 radians a step, so that they change sign at almost every step. In eight directions the two gravitational polarizations showed no growth up to $|q|\lambda=1$. At much shorter wavelength they begin to grow too: between $|q|\lambda=1.8$ and $1.9$ in seven of these directions, and not up to 3 in the eighth.
+
+We also moved the vertices of the flat lattice at random, by up to a tenth of a step, in patterns that repeat after two lattice steps. Moves constant in time added no growth in the cases tried, at $\kappa=0.2625$, $0.275$ and $\frac13$. Moves that changed in time produced growth of up to 4.6 and 3.0 per cent a step at $\kappa=0.2625$ and $0.275$, where the uniform lattice showed none, and at $\frac13$ raised the largest growth from 10 per cent a step to between 16 and 22. Whether the exact waves excite the growing modes is not known. Li \cite{Li2018} (sections 6.2 and 6.3) found that a space-time discretization of the scalar wave equation, stable on a uniform mesh, becomes unstable under small changes of the mesh, and argued from this that space-time Regge calculus is unlikely to work as a numerical scheme. Our growing modes appear on the uniform lattice, so that is not their cause, but the warning applies.
+
+We do not claim that the exact waves are stable, and we do not propose this lattice as a model of spacetime.
+
+\section{Methods}\label{sec:methods}
+The programs were written in Python with NumPy, SymPy and mpmath. Those that test Lemma~\ref{lem:null} and Theorem~\ref{thm:sheet} evaluate the full Regge equations from squared edge lengths alone, by carrying frames round each hinge, and do not use the theorem. For these tests and the second proof the criteria for failure were written before each run. Some were badly posed and were corrected once, and the first runs are kept with the others.
+
+\textit{Lemma~\ref{lem:null}.} On the Kuhn lattice with random strong waves, $\beta$ from the holonomy was compared with deficit angles found separately from dihedral angles, in 40-digit arithmetic, at $\kappa=\frac13\pm10^{-n}$ for $n=2,3,4,6$. The two agree to $10^{-25}$. From both sides the Regge equations tend to those with the $\beta$ of the lemma, in proportion to the distance from $\frac13$. If the null hinges are left out, the equation of the null edge is wrong by 0.108 in the limit.
+
+\textit{Theorem~\ref{thm:sheet}.} In exact rational arithmetic, on seven irregular nets with 5, 6 or 8 triangles at the centre, with angles up to $177.7^\circ$ and shifts between neighbours up to 178, all the other equations tested (47 to 81 in each case) are exactly zero, and (\ref{eq:left}) holds exactly. The same is true when the corners differ from sheet to sheet, and for unequal steps $l$. The equation fails, as it should, for the plain mean of the neighbours on an irregular net, for the weights of a neighbouring sheet, and for a tetrahedron without a null edge, there by the amount computed in section~\ref{sec:sheets}.
+On the Kuhn lattice with steps up to 3, beyond the bound of Corollary~\ref{cor:harm}, other equations fail. Van de Meent's front was tested in floating point on three grids: all fifteen equations hold to $5\times10^{-14}$, and with unequal densities the equation of the null edge fails.
+
+\textit{Theorem~\ref{thm:dim}.} In exact rational arithmetic, on irregular nets round one vertex, in dimensions 3 and 4 (one net each), 5 (three) and 6 (one), with $\varphi$ random and of size 50, the other equations (12 to 44 at a vertex) are exactly zero and the equation of the null edge is the finite-element one with the factor $d!/l$. In dimensions 4 and 5 the equations fail, as they should, for the plain mean, for $\varphi$ changed at one vertex of a null line, and for a simplex of the sheet without a null edge. When the corners differ from sheet to sheet the result is the same in dimensions 3 to 5 as long as no simplex of a slab is folded over. On one net in dimension 4 and one in dimension 5 the moves had folded some, against (S1), and other equations failed. On the net in dimension 5, smaller moves that folded none gave the result again. The theorem was also tested without Lemma~\ref{lem:null}, on the same nets in dimensions 4 to 6: with every squared length moved at random by up to $10^{-20}$ and $10^{-30}$, so that no hinge is null, the equations computed from ordinary dihedral angles tend to the exact ones in proportion to the move.
+
+\textit{Proposition~\ref{prop:focus}.} In floating point, at 11,071 random corners with 3 to 8 neighbours and random solutions of (\ref{eq:cot}): at the 10,203 with $C_i>0$ none had $F_i>0$, and at each of the 868 with $C_i<0$ a solution with $F_i>0$ was found. Without (\ref{eq:cot}) $F_i$ was positive in 771 of 3,000 cases. In exact rational arithmetic the signature of the form, and the identity used in the induction for it, were checked at 1,500 corners with 3 to 9 neighbours, 1,080 of them with a pair of opposite edges.
+
+\textit{Theorem~\ref{thm:many}.} Light was followed through three successions of two or three random triangulated sheets. At $\det M=0$ the width of the light differed by less than 10 per cent between beams of radius 50 and 400, while its length grew about eightfold, and the focus came before the bound in (d). In 2,000 random successions of matrices with $\tr Q_n=0$ every $\sigma$ was concave and every focus came before the bound; with $\tr Q_n=0.3$ none was concave. As a test of the program the equations were also set up with $\tr Q_n=0.3$, where (a) says that they have no solution. In the first run they seemed to have one, because of a fault of the program at the edge of the repeating cell; it was mended, and both outputs are kept.
+
+\textit{The width of the strip.} In exact arithmetic with numbers $x+y\sqrt3$, for 400 random choices of $Q$, of its origin and of a beam made of whole triangles, the width at $u'=1/q$ was $W$ in every case. With $\tr Q\ne0$ it was not $W$ in any of 60 cases. Nor was it on 60 other lattices of triangles with $\tr Q=0$, but there too it was the same for four values of $q$ and four beams.
+
+\textit{Section~\ref{sec:why}.} The rank and kernel of $\Phi_0$, the symmetry of $\Phi$ through order 4, equation (\ref{eq:Q2}) and the second proof of Theorem~\ref{thm:split} were computed in exact arithmetic. Lemma~\ref{lem:nudge}, Table~\ref{tab:a} and (\ref{eq:bianchi}) were checked in exact arithmetic for all $q$ and both $w$. The growth of linear solutions was found from the roots of the linearized equations, in floating point.
+
+The following have also been written in Lean 4 with Mathlib, which accepts them. In the proof of Lemma~\ref{lem:null}: the form of the difference of two metrics that agree on a wall, the step for one wall, the analyticity through zero area in part (b), and the exclusion of the second sign near a null hinge. Equation (\ref{eq:tri}) and Proposition~\ref{prop:focus}(a). The last step in the proof of Proposition~\ref{prop:focus}(b), with the signature of the form as a hypothesis. For the matrix $M$ of Theorem~\ref{thm:many}: the concavity of $\sigma$ within a slab, the bound in part (d), and an example with $q=\frac35$ that reaches it. The width $W$ of the strip on the lattice of equilateral triangles, with its least and greatest values. No result in this paper rests on them. The use of an AI model in this research is described in the Acknowledgements. The model also compared the references with their DOI, DataCite or arXiv records, except \cite{Heenan2026}, \cite{Khavari2009}, \cite{Li2018} and \cite{Penrose1972}, which have none that could be opened.
+
+\section*{Data availability}
+The programs and the output of their runs are at \url{https://github.com/cliffordjheenan/null-hinges}, in the folder \texttt{papers/sheet-waves/version-2}; those for sections \ref{sec:focus} and \ref{sec:many} and the Lean files are in \texttt{papers/sheet-waves/version-3-programs}.
+
+\section*{Acknowledgements}
+\textit{Use of AI.} The author set the questions and their direction, decides what is published, and takes full responsibility for the content. Claude (model Claude Opus 5.6), Anthropic's AI model, working in Claude Code under the author's direction, carried out the derivations and proofs, wrote and ran the programs, searched the literature and drafted the paper. The checks described in section~\ref{sec:methods} were made with the same model. The paper has not been peer reviewed.
+ The paper is licensed under Creative Commons Attribution 4.0 and the programs under the MIT licence.
+
+\begin{thebibliography}{99}\small
+\bibitem{Barrett2000} J. W. Barrett, Refractive gravitational waves and quantum fluctuations, arXiv:gr-qc/0011051v1 (2000).
+\bibitem{BeltracchiWashburn2026} P. Beltracchi and J. Washburn, Graviton modes on the Kuhn lattice: Euclidean continuation and Lorentzian propagation, Research Square, version 1 (24 November 2026). \url{https://doi.org/10.21203/rs.3.rs-11826151/v1}.
+\bibitem{Brewin2000} L. Brewin, Is the Regge calculus a consistent approximation to general relativity?, General Relativity and Gravitation \textbf{32}, 897--918 (2000). \url{https://doi.org/10.1023/A:1001937108480}. Read as arXiv:gr-qc/9502043v2.
+\bibitem{Brusa2026} S. Brusa, The corner structure of null-cone gravity on a tetrahedral-octahedral Regge lattice: edge modes, dressed area, second-order focusing, and the perturbative graviton, version 1.7, Zenodo (7 December 2026), sections 7.1, 7.3 and 8.3. \url{https://doi.org/10.5281/zenodo.24661372}.
+\bibitem{Dolu2026a} G. Dolu, Lorentzian Regge gravity on a four-null lattice: Einstein limit, nonlinear graviton interactions, Newtonian gravity, and microscopic instability, Four-Null Part 1, Zenodo (9 October 2026). \url{https://doi.org/10.5281/zenodo.23250814}.
+\bibitem{Dolu2026b} G. Dolu, Four null spacetime theory III: propagation and classical gravity: the Huygens law, its causal selection and the finite cell Einstein interaction, Preprints.org (10 November 2026). \url{https://doi.org/10.20944/preprints202611.0965.v1}.
+\bibitem{Fillastre2011} F. Fillastre, From spaces of polygons to spaces of polyhedra following Bavard, Ghys and Thurston, L'Enseignement Math\'ematique \textbf{57}, 23--56 (2011). \url{https://doi.org/10.4171/LEM/57-1-2}.
+\bibitem{GuLuoSunYau2013} X. Gu, F. Luo, J. Sun and S.-T. Yau, Variational principles for Minkowski type problems, discrete optimal transport, and discrete Monge--Amp\`ere equations, Asian Journal of Mathematics \textbf{20}, 383--398 (2016). \url{https://doi.org/10.4310/AJM.2016.v20.n2.a7}. Read, and the definition numbered, as arXiv:1302.5472.
+\bibitem{Heenan2026} C. J. Heenan, Null hinges and the vanishing of leading-order graviton birefringence in Regge calculus, release v0.1 (December 2026). \url{https://github.com/cliffordjheenan/null-hinges}.
+\bibitem{Heenan2026b} C. J. Heenan, Exact gravitational waves in Regge calculus on a lattice with null hyperplanes, version 1, and Exact gravitational waves in Regge calculus from the finite-element Laplace equation, version 2, Zenodo (23 December 2026). \url{https://doi.org/10.5281/zenodo.25554145}.
+\bibitem{Khavari2009} P. Khavari, Regge calculus as a numerical approach to general relativity, thesis, University of Toronto (2009).
+\bibitem{Kuhn1960} H. W. Kuhn, Some combinatorial lemmas in topology, IBM Journal of Research and Development \textbf{4}, 518--524 (1960). \url{https://doi.org/10.1147/rd.45.0518}.
+\bibitem{Li2018} L. Li, Regge finite elements with applications in solid mechanics and relativity, thesis, University of Minnesota (2018). \url{https://hdl.handle.net/11299/199048}.
+\bibitem{Penrose1965} R. Penrose, A remarkable property of plane waves in general relativity, Reviews of Modern Physics \textbf{37}, 215--220 (1965). \url{https://doi.org/10.1103/RevModPhys.37.215}.
+\bibitem{Penrose1972} R. Penrose, The geometry of impulsive gravitational waves, in \textit{General Relativity: Papers in Honour of J. L. Synge}, Clarendon Press, Oxford, 101--115 (1972). Not consulted; cited after \cite{Podolsky2019}.
+\bibitem{PinkallPolthier1993} U. Pinkall and K. Polthier, Computing discrete minimal surfaces and their conjugates, Experimental Mathematics \textbf{2}, 15--36 (1993). \url{https://doi.org/10.1080/10586458.1993.10504266}.
+\bibitem{PodolskyGriffiths1999} J. Podolsk\'y and J. B. Griffiths, Nonexpanding impulsive gravitational waves with an arbitrary cosmological constant, Physics Letters A \textbf{261}, 1--4 (1999). \url{https://doi.org/10.1016/S0375-9601(99)00524-1}. Read as arXiv:gr-qc/9908008v1.
+\bibitem{Podolsky2019} J. Podolsk\'y, C. S\"amann, R. Steinbauer and R. \v{S}varc, Cut-and-paste for impulsive gravitational waves with $\Lambda$: the geometric picture, Physical Review D \textbf{100}, 024040 (2019). \url{https://doi.org/10.1103/PhysRevD.100.024040}. Read as arXiv:1905.00225v2.
+\bibitem{PodolskyVesely1999} J. Podolsk\'y and K. Vesel\'y, Smearing of chaos in sandwich pp-waves, Classical and Quantum Gravity \textbf{16}, 3599--3618 (1999). \url{https://doi.org/10.1088/0264-9381/16/11/310}. Read in part as arXiv:gr-qc/9909012v1.
+\bibitem{Regge1961} T. Regge, General relativity without coordinates, Il Nuovo Cimento \textbf{19}, 558--571 (1961). \url{https://doi.org/10.1007/BF02733251}.
+\bibitem{RocekWilliams1981} M. Ro\v{c}ek and R. M. Williams, Quantum Regge calculus, Physics Letters B \textbf{104}, 31--37 (1981). \url{https://doi.org/10.1016/0370-2693(81)90848-0}.
+\bibitem{Roche2022} C. Roche, A. B. Aazami and C. Cederbaum, Exact parallel waves in general relativity, General Relativity and Gravitation \textbf{55}, 40 (2023). \url{https://doi.org/10.1007/s10714-023-03083-x}. Read, and sections numbered, as arXiv:2207.03591v2.
+\bibitem{Sorkin2019} R. D. Sorkin, Lorentzian angles and trigonometry including lightlike vectors, arXiv:1908.10022 (2019).
+\bibitem{VanDeMeent2011} M. van de Meent, Exact piecewise flat gravitational waves, Classical and Quantum Gravity \textbf{28}, 245006 (2011). \url{https://doi.org/10.1088/0264-9381/28/24/245006}.
+\bibitem{WainwrightWilliams2004} C. Wainwright and R. M. Williams, Area Regge calculus and discontinuous metrics, Classical and Quantum Gravity \textbf{21}, 4865--4880 (2004). \url{https://doi.org/10.1088/0264-9381/21/21/008}. Read as arXiv:gr-qc/0405031v1.
+\bibitem{WashburnAllahyarov2026} J. Washburn and E. Allahyarov, Birefringent gravitons in Lorentzian Regge calculus on the Kuhn lattice, arXiv:2612.04408v1 (2026).
+\bibitem{WashburnAllahyarovZenodo} J. Washburn and E. Allahyarov, Birefringent gravitons in Lorentzian Regge calculus, supplementary information, section S4.1, Zenodo (25 November 2026). \url{https://doi.org/10.5281/zenodo.24543882}.
+\bibitem{Wieland2017} W. Wieland, Discrete gravity as a topological field theory with light-like curvature defects, Journal of High Energy Physics \textbf{05} (2017) 142. \url{https://doi.org/10.1007/JHEP05(2017)142}. Read as arXiv:1611.02784v2.
+\end{thebibliography}
+\end{document}

@@ -1,7 +1,7 @@
 # Claims
 
 Every claim this study makes, with its status, what it rests on, and -- for a proved or computed claim -- the author's
-acceptance of its statement. An entry is never deleted, only refuted or retracted.
+acceptance of its statement; from C19 on, how it was checked and who decided to publish it. An entry is never deleted, only refuted or retracted.
 
 ## C1 -- A triangle's first-order bend divided by its area depends on the flat background only through one factor common to all triangles, when no triangle and no tetrahedron is null
 
@@ -163,4 +163,84 @@ acceptance of its statement. An entry is never deleted, only refuted or retracte
 - Evidence: papers/sheet-waves/version-2/growth/gravity-pair.txt, nudge.txt, nudge-time.txt
 - Statement accepted: 2026-12-23 by the author, from a plain-words list of the six claims, in these words: "What grows. The waves that grow first are vibrations of the grid, not gravitational waves. Gravitational waves begin to grow only at much shorter wavelengths, in seven of the eight directions tried. Shaking the grid over time also causes growth. This one is measured in a few cases, not proved."
 - Notes: floating point; in the eighth direction no growth up to 3; moves up to a tenth of a step, patterns repeating after two steps, at 0.2625, 0.275 and 1/3; moves constant in time added no growth. The runs are measurements: their programs carry no falsifier written beforehand
+- Gate: n/a (a statement about Regge calculus, not about nature)
+
+## C19 -- At one sheet of C14 the signed area of the star of light round a corner is a polynomial of degree 2 in the distance behind the sheet; its linear coefficient is the left side of the corner's equation, so the equation holds if and only if the area does not change at first order
+
+- Status: derived
+- Rests on: C14
+- Evidence: papers/sheet-waves/version-3/paper.tex, Proposition 4 (a); papers/sheet-waves/version-3-programs/lean/Focus.lean, `patch_area` and `equation_iff`; papers/sheet-waves/version-3-programs/focusing/focus.txt, F1
+- In plain words: "Send parallel light through one sheet and follow the light of one star. Its area with sign, a distance u behind the sheet, is the old area, plus u times a first number, plus u squared times a second number. The first number is exactly the left side of Regge's equation at that corner. So the equation holds there exactly when the wave does not change the area at first order."
+- Checked by Claude, partly in Lean. Published by the author's decision.
+- Notes: star: all the triangles that meet at one corner; area with sign: gaps between pieces of light count as plus, overlaps as minus. A ray that meets an edge or a corner is given the gradient of any one triangle there. In Lean: the area formula, not the step from the Regge equations to the corner's equation (C14)
+- Gate: n/a (a statement about Regge calculus, not about nature)
+
+## C20 -- If the equation at a corner holds and the signed area C of the polygon of circumcentres there is positive, the quadratic coefficient of C19 is not positive, and is zero only if the shift is a single affine function on the star; C > 0 at every interior corner of a Delaunay triangulation
+
+- Status: derived
+- Rests on: C19; the signature of the area form (Fillastre, L'Enseignement Math. 57 (2011), Theorem 1.1, after Bavard and Ghys), also shown in the paper by induction
+- Evidence: papers/sheet-waves/version-3/paper.tex, Proposition 4 (b); papers/sheet-waves/version-3-programs/focusing/focus.txt, F2; papers/sheet-waves/version-3-programs/focusing/signature.txt, S1 to S5; papers/sheet-waves/version-3-programs/lean/Focus.lean, `negative_of_orthogonal`
+- In plain words: "If the equation holds at a corner, and the cell made by the centres of the circles round its triangles has positive area, the second number is never positive: at second order the wave can only draw the light of that star together. It is zero only if the shift is one plain slope over the whole star, which is no wave there. Delaunay patterns, the usual well-shaped ones, always have such cells."
+- Checked by Claude, partly in Lean. Published by the author's decision.
+- Notes: in Lean only the last step, with the signature as a hypothesis. If the cell's area is zero, the second number is still not positive, but it is zero also for some shifts that are not affine (signature.txt, S6)
+- Gate: n/a (a statement about Regge calculus, not about nature)
+
+## C21 -- If the signed area C of C20 is negative, the equation at that corner has solutions with a positive quadratic coefficient
+
+- Status: derived
+- Rests on: C20
+- Evidence: papers/sheet-waves/version-3/paper.tex, Proposition 4 (c); papers/sheet-waves/version-3-programs/focusing/focus.txt, F3
+- In plain words: "The condition on the cell is needed. If the cell's area is negative, there are shifts that solve the equation at that corner and spread the light of the star at second order. This is about one corner; whether such a shift continues over a whole sheet is not claimed."
+- Checked by Claude. Published by the author's decision.
+- Notes: none
+- Gate: n/a (a statement about Regge calculus, not about nature)
+
+## C22 -- For any number of sheets of C14, each with grad phi = Q y + a bounded function, Q symmetric, on triangles with bounded sides of which a bounded number meets any unit disc, the Regge equations give tr Q = 0, and parallel light is at M(u) x plus a function bounded in x, where dM/du increases by Q M at each sheet
+
+- Status: derived
+- Rests on: C14
+- Evidence: papers/sheet-waves/version-3/paper.tex, Theorem 5 (a), (b); papers/sheet-waves/version-3-programs/focusing/many.txt, G1, G2; many-first-run.txt
+- In plain words: "Take any number of sheets in a row, all going the same way. Each may be uneven close up, but from far away its slope must look like that of an ordinary plane wave, up to a bounded error. Then Regge's equations force that average wave to be one that empty space allows, and parallel light moves as it would through the average waves, up to a bounded error."
+- Checked by Claude. Published by the author's decision.
+- Notes: the bound is not estimated in general (C26 is one case) and may grow with the number of sheets. A ray that meets an edge or a corner is given the gradient of any one triangle there
+- Gate: n/a (a statement about Regge calculus, not about nature)
+
+## C23 -- In C22 the root of det M is concave up to the first zero of det M; if Q_m is the first Q that is not zero and q^2 = -det Q_m, det M is zero at some u <= m + max(1/q, 1/q^2), and there all the light is within a bounded distance of one line
+
+- Status: derived
+- Rests on: C22
+- Evidence: papers/sheet-waves/version-3/paper.tex, Theorem 5 (c), (d); papers/sheet-waves/version-3-programs/lean/ManySheets.lean, `root_concave` and `focus`; papers/sheet-waves/version-3-programs/focusing/many.txt, G3 to G5
+- In plain words: "If at least one of the average waves is not zero, the light as a whole is brought together: within a distance fixed by the first such wave alone, all of it lies in a strip along a line. The strip's width is finite but not worked out here (C26 does it for one wave on the regular lattice), so this speaks of beams much wider than it. The focusing of the average is the known one of Einstein's theory; new is that the uneven lattice waves keep to it. It says nothing about a wave that is zero outside a bounded part of the sheet."
+- Checked by Claude, partly in Lean. Published by the author's decision.
+- Notes: no single piece of light is squeezed: each is only shifted, and pieces come to overlap. In Lean: the concavity within a slab and the bound, for the matrix M; not that the light follows M (C22). The inequality is Penrose's in the continuum (Rev. Mod. Phys. 37 (1965), equation (3.14))
+- Gate: n/a (a statement about Regge calculus, not about nature)
+
+## C24 -- If phi is equal at the corners to a quadratic function plus a periodic one, on a periodic triangulation, and solves the corner equations, its Q is zero only if phi is affine
+
+- Status: derived
+- Rests on: C22, C23
+- Evidence: papers/sheet-waves/version-3/paper.tex, Theorem 5 (e)
+- In plain words: "If a sheet's pattern repeats, and its shift is a quadratic function plus a repeating one at the corners, then its average wave is zero only if there is no wave at all. So in this class every wave focuses."
+- Checked by Claude. Published by the author's decision.
+- Notes: this class only; not claimed without periodicity
+- Gate: n/a (a statement about Regge calculus, not about nature)
+
+## C25 -- The bound of C23 is reached: at 1/q if q >= 1; for q < 1 at 1/q^2 if the next sheet has -Q_m/(1 - q^2) and no wave follows, and there M = 0
+
+- Status: derived
+- Rests on: C23; for the existence of the waves, C14 and the proof of Corollary 7 of version 3
+- Evidence: papers/sheet-waves/version-3/paper.tex, the text after Theorem 5; papers/sheet-waves/version-3-programs/lean/ManySheets.lean, `sharp_ok` and `sharp_first`; papers/sheet-waves/version-3-programs/focusing/signature.txt, S7
+- In plain words: "The distance in C23 cannot be improved. When it is the larger one (a weak first wave), there is a second wave that puts the focus exactly at that distance, and then the average light meets in a point."
+- Checked by Claude, partly in Lean. Published by the author's decision.
+- Notes: derived for every q; in Lean, and in signature.txt, for q = 3/5
+- Gate: n/a (a statement about Regge calculus, not about nature)
+
+## C26 -- One sheet of C14 on the lattice of equilateral triangles of side a, phi a quadratic function at the corners with matrix Q, tr Q = 0, det Q = -q^2 not 0: at u' = 1/q every beam of parallel light that holds a whole triangle of each orientation has, across the eigenvector of Q for +q, the width W = (2a/sqrt 3)(cos(60 - chi) + (1/2) cos 3 chi), chi <= 30 degrees the angle between that eigenvector and the nearest edge direction; no beam is wider there; a <= W <= (5 sqrt 5/9) a
+
+- Status: derived
+- Rests on: C14 (the light through a triangle is shifted by the slope there)
+- Evidence: papers/sheet-waves/version-3/paper.tex, the end of section 3.6; papers/sheet-waves/version-3-programs/focusing/strip.txt, T1 to T4 and the controls; papers/sheet-waves/version-3-programs/lean/Strip.lean, `strip`, `width_eq`, `range`
+- In plain words: "Take the evenest pattern, equal triangles all alike, and one plane wave on it. At the focus all the light lies in a strip that is about as wide as one triangle: between 1 and 1.243 times its side, depending only on how the wave is turned against the pattern. A stronger wave or a wider beam does not change the width."
+- Checked by Claude, partly in Lean. Published by the author's decision.
+- Notes: one sheet and this lattice only; not claimed for several sheets. A ray that meets an edge or a corner is given the gradient of any one triangle there. In Lean, for side 1 and chi from 0 to 30 degrees: the slope, the strip for the corners of every triangle, and the two ends of the range; not that every direction can be turned into that range by the symmetry of the lattice, nor the sentence on discs in the paper
 - Gate: n/a (a statement about Regge calculus, not about nature)

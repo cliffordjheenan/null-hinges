@@ -1,0 +1,65 @@
+FocusControl2.lean:97:65: error: linarith failed to find a contradiction
+case h1
+E : Type u_1
+inst✝¹ : AddCommGroup E
+inst✝ : Module ℝ E
+n : ℕ
+B : E →ₗ[ℝ] E →ₗ[ℝ] ℝ
+e : E ≃ₗ[ℝ] ℝ × (Fin n → ℝ)
+sig : ∀ (x y : E), (B x) y = (e x).1 * (e y).1 + ∑ i, (e x).2 i * (e y).2 i
+φ ψ : E
+h : (e φ).1 * (e ψ).1 + ∑ i, (e φ).2 i * (e ψ).2 i = 0
+hφ : φ ≠ 0
+cs : (∑ i, (e φ).2 i * (e ψ).2 i) ^ 2 ≤ (∑ i, (e φ).2 i ^ 2) * ∑ i, (e ψ).2 i ^ 2
+n0 : 0 ≤ ∑ i, (e φ).2 i ^ 2
+hψ : 0 < (e ψ).1 ^ 2 + ∑ x, (e ψ).2 x ^ 2
+hcon : 0 ≤ (e φ).1 ^ 2 + ∑ x, (e φ).2 x ^ 2
+a✝ : ∑ i, (e φ).2 i * (e ψ).2 i < (e φ).1 * (e ψ).1
+⊢ False
+failed
+FocusControl2.lean:100:40: error: linarith failed to find a contradiction
+case h2
+E : Type u_1
+inst✝¹ : AddCommGroup E
+inst✝ : Module ℝ E
+n : ℕ
+B : E →ₗ[ℝ] E →ₗ[ℝ] ℝ
+e : E ≃ₗ[ℝ] ℝ × (Fin n → ℝ)
+sig : ∀ (x y : E), (B x) y = (e x).1 * (e y).1 + ∑ i, (e x).2 i * (e y).2 i
+φ ψ : E
+h : (e φ).1 * (e ψ).1 + ∑ i, (e φ).2 i * (e ψ).2 i = 0
+hφ : φ ≠ 0
+cs : (e φ).1 ^ 2 * (e ψ).1 ^ 2 ≤ (∑ i, (e φ).2 i ^ 2) * ∑ i, (e ψ).2 i ^ 2
+n0 : 0 ≤ ∑ i, (e φ).2 i ^ 2
+hψ : 0 < (e ψ).1 ^ 2 + ∑ x, (e ψ).2 x ^ 2
+hcon : 0 ≤ (e φ).1 ^ 2 + ∑ x, (e φ).2 x ^ 2
+hs : ∑ i, (e φ).2 i * (e ψ).2 i = (e φ).1 * (e ψ).1
+n1 : 0 ≤ ∑ i, (e ψ).2 i ^ 2
+a✝ : 0 < ∑ i, (e φ).2 i ^ 2
+⊢ False
+failed
+FocusControl2.lean:103:33: error: linarith failed to find a contradiction
+E : Type u_1
+inst✝¹ : AddCommGroup E
+inst✝ : Module ℝ E
+n : ℕ
+B : E →ₗ[ℝ] E →ₗ[ℝ] ℝ
+e : E ≃ₗ[ℝ] ℝ × (Fin n → ℝ)
+sig : ∀ (x y : E), (B x) y = (e x).1 * (e y).1 + ∑ i, (e x).2 i * (e y).2 i
+φ ψ : E
+h : (e φ).1 * (e ψ).1 + ∑ i, (e φ).2 i * (e ψ).2 i = 0
+hφ : φ ≠ 0
+cs : (e φ).1 ^ 2 * (e ψ).1 ^ 2 ≤ 0
+n0 : 0 ≤ ∑ i, (e φ).2 i ^ 2
+hψ : 0 < (e ψ).1 ^ 2 + ∑ x, (e ψ).2 x ^ 2
+hcon : 0 ≤ (e φ).1 ^ 2 + ∑ x, (e φ).2 x ^ 2
+hs : ∑ i, (e φ).2 i * (e ψ).2 i = (e φ).1 * (e ψ).1
+n1 : 0 ≤ ∑ i, (e ψ).2 i ^ 2
+z : ∑ i, (e φ).2 i ^ 2 = 0
+a✝ : (e ψ).1 ^ 2 ≤ 0
+⊢ False
+failed
+'Focus.triangle_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Focus.patch_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Focus.equation_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Focus.negative_of_orthogonal' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

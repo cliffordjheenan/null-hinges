@@ -1,0 +1,8 @@
+1500 corners, 3 to 9 neighbours, 1080 with a pair of opposite edges
+S1 signature wrong at 0
+S2 wrong at 0
+S3 identity wrong in 0 of 6879
+S4 wrong at 0 of 200
+S5 control, an angle above pi: signature differs at 300 of 300
+S6 corner [('1', '1'), ('-3', '0'), ('-3', '-4'), ('-1', '-2'), ('0', '-1')] equation: 0 F: 0 affine: False
+S7 second sheet ['-15/16', '15/16'] trace 0 zero of M at ['25/9', '25/9'] bound 25/9

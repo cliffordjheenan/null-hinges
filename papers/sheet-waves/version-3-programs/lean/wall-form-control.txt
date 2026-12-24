@@ -1,0 +1,55 @@
+WallFormControl.lean:48:4: error: `simp` made no progress
+
+Note: The target expression is not type-correct under the `implicit` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances true` to investigate the source of the issue.
+Full error:
+  function expected
+    k a
+WallFormControl.lean:52:64: error: unsolved goals
+m : Type u_1
+inst✝¹ : Fintype m
+inst✝ : DecidableEq m
+n : m → ℝ
+hn : n ≠ 0
+g h : Matrix m m ℝ
+hg : gᵀ = g
+hh : hᵀ = h
+H : ∀ (x : m → ℝ), n ⬝ᵥ x = 0 → x ⬝ᵥ g *ᵥ x = x ⬝ᵥ h *ᵥ x
+i : m
+hi : n i ≠ 0
+k : Matrix m m ℝ := g - h
+hk : k = g - h
+ks : ∀ (a b : m), k a b = k b a
+K0 : ∀ (x : m → ℝ), n ⬝ᵥ x = 0 → x ⬝ᵥ k *ᵥ x = 0
+kd : ∀ (x y : m → ℝ), x ⬝ᵥ k *ᵥ y = y ⬝ᵥ k *ᵥ x
+P : ∀ (x y : m → ℝ), n ⬝ᵥ x = 0 → n ⬝ᵥ y = 0 → x ⬝ᵥ k *ᵥ y = 0
+E : ∀ (a b : m), n i ^ 2 * k a b = n i * n b * k a i + n i * n a * k i b - n a * n b * k i i
+q : m → ℝ
+hq : k = vecMulVec n q - vecMulVec q n
+a b : m
+⊢ n a * q b - q a * n b = n a * q b + q a * n b
+WallFormControl.lean:53:21: warning: This simp argument is unused:
+  Matrix.add_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [vecMulVec_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+WallFormControl.lean:64:2: error: Tactic `apply` failed: could not unify the conclusion of `@metrics_differ`
+  ∃! q, ?g - ?h = vecMulVec ?n q - vecMulVec q ?n
+with the goal
+  ∃! q,
+    !![1, 1, 0; 1, 0, -1; 0, -1, 0] - !![1, 0, 0; 0, 0, -1; 0, -1, 0] = vecMulVec ![0, 1, 0] q + vecMulVec q ![0, 1, 0]
+
+Note: The full type of `@metrics_differ` is
+  ∀ {m : Type ?u.116} [inst : Fintype m] [DecidableEq m] {n : m → ℝ},
+    n ≠ 0 →
+      ∀ {g h : Matrix m m ℝ},
+        gᵀ = g →
+          hᵀ = h → (∀ (x : m → ℝ), n ⬝ᵥ x = 0 → x ⬝ᵥ g *ᵥ x = x ⬝ᵥ h *ᵥ x) → ∃! q, g - h = vecMulVec n q - vecMulVec q n
+
+m : Type u_1
+inst✝¹ : Fintype m
+inst✝ : DecidableEq m
+⊢ ∃! q,
+    !![1, 1, 0; 1, 0, -1; 0, -1, 0] - !![1, 0, 0; 0, 0, -1; 0, -1, 0] = vecMulVec ![0, 1, 0] q + vecMulVec q ![0, 1, 0]
+'WallForm.metrics_differ' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

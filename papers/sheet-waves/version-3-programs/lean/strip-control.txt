@@ -1,0 +1,59 @@
+StripControl.lean:39:4: error: ring failed, ring expressions not equal
+s : ℝ
+hs : s ^ 2 = 3
+q a b x y : ℝ
+g : ℝ × ℝ
+s0 : s ≠ 0
+hg :
+  ∀ (j k : Fin 3),
+    g.1 * (1 * (w s j).1 - 1 * (w s k).1) + g.2 * (1 * (w s j).2 - 1 * (w s k).2) =
+      phi q a b (x + 1 * (w s j).1, y + 1 * (w s j).2) - phi q a b (x + 1 * (w s k).1, y + 1 * (w s k).2)
+h1 :
+  g.1 * (1 * 2⁻¹ - 1 * (-1 / 2)) =
+    q / 2 *
+        ((a ^ 2 - b ^ 2) * (x + 1 * 2⁻¹) ^ 2 + 4 * a * b * (x + 1 * 2⁻¹) * (y + 1 * (-s / 6)) +
+          (a ^ 2 - b ^ 2) * (y + 1 * (-s / 6)) ^ 2) -
+      q / 2 *
+        ((a ^ 2 - b ^ 2) * (x + 1 * (-1 / 2)) ^ 2 + 4 * a * b * (x + 1 * (-1 / 2)) * (y + 1 * (-s / 6)) +
+          (a ^ 2 - b ^ 2) * (y + 1 * (-s / 6)) ^ 2)
+h2 :
+  -(q * ((a ^ 2 - b ^ 2) * x + 2 * a * b * y - 1 * (s / 6) * (2 * a * b)) * (1 * (-1 / 2))) +
+      g.2 * (1 * (s / 3) - 1 * (-s / 6)) =
+    q / 2 * ((a ^ 2 - b ^ 2) * x ^ 2 + 4 * a * b * x * (y + 1 * (s / 3)) + (a ^ 2 - b ^ 2) * (y + 1 * (s / 3)) ^ 2) -
+      q / 2 *
+        ((a ^ 2 - b ^ 2) * (x + 1 * (-1 / 2)) ^ 2 + 4 * a * b * (x + 1 * (-1 / 2)) * (y + 1 * (-s / 6)) +
+          (a ^ 2 - b ^ 2) * (y + 1 * (-s / 6)) ^ 2)
+g1 : g.1 = q * ((a ^ 2 - b ^ 2) * x + 2 * a * b * y - 1 * (s / 6) * (2 * a * b))
+⊢ s * q * a ^ 2 * y * 2 - s * q * b ^ 2 * y * 2 + s ^ 2 * q * a ^ 2 * (1 / 6) + s ^ 2 * q * b ^ 2 * (-1 / 6) = 0
+StripControl.lean:40:4: error: ring failed, ring expressions not equal
+s : ℝ
+hs : s ^ 2 = 3
+q a b x y : ℝ
+g : ℝ × ℝ
+s0 : s ≠ 0
+hg :
+  ∀ (j k : Fin 3),
+    g.1 * (-1 * (w s j).1 - -1 * (w s k).1) + g.2 * (-1 * (w s j).2 - -1 * (w s k).2) =
+      phi q a b (x + -1 * (w s j).1, y + -1 * (w s j).2) - phi q a b (x + -1 * (w s k).1, y + -1 * (w s k).2)
+h1 :
+  g.1 * (-1 * 2⁻¹ - -1 * (-1 / 2)) =
+    q / 2 *
+        ((a ^ 2 - b ^ 2) * (x + -1 * 2⁻¹) ^ 2 + 4 * a * b * (x + -1 * 2⁻¹) * (y + -1 * (-s / 6)) +
+          (a ^ 2 - b ^ 2) * (y + -1 * (-s / 6)) ^ 2) -
+      q / 2 *
+        ((a ^ 2 - b ^ 2) * (x + -1 * (-1 / 2)) ^ 2 + 4 * a * b * (x + -1 * (-1 / 2)) * (y + -1 * (-s / 6)) +
+          (a ^ 2 - b ^ 2) * (y + -1 * (-s / 6)) ^ 2)
+h2 :
+  -(q * ((a ^ 2 - b ^ 2) * x + 2 * a * b * y - -1 * (s / 6) * (2 * a * b)) * (-1 * (-1 / 2))) +
+      g.2 * (-1 * (s / 3) - -1 * (-s / 6)) =
+    q / 2 * ((a ^ 2 - b ^ 2) * x ^ 2 + 4 * a * b * x * (y + -1 * (s / 3)) + (a ^ 2 - b ^ 2) * (y + -1 * (s / 3)) ^ 2) -
+      q / 2 *
+        ((a ^ 2 - b ^ 2) * (x + -1 * (-1 / 2)) ^ 2 + 4 * a * b * (x + -1 * (-1 / 2)) * (y + -1 * (-s / 6)) +
+          (a ^ 2 - b ^ 2) * (y + -1 * (-s / 6)) ^ 2)
+g1 : g.1 = q * ((a ^ 2 - b ^ 2) * x + 2 * a * b * y - -1 * (s / 6) * (2 * a * b))
+⊢ s * q * a ^ 2 * y * 2 - s * q * b ^ 2 * y * 2 + s ^ 2 * q * a ^ 2 * (-1 / 6) + s ^ 2 * q * b ^ 2 * (1 / 6) = 0
+'Strip.slope' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Strip.across' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Strip.strip' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Strip.width_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strip.range' depends on axioms: [propext, Classical.choice, Quot.sound]

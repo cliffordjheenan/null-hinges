@@ -2,7 +2,7 @@
 
 Clifford James Heenan. DOI [10.5281/zenodo.25554145](https://doi.org/10.5281/zenodo.25554145), always the newest version; version 1 is [10.5281/zenodo.25554146](https://doi.org/10.5281/zenodo.25554146). Not peer reviewed, and not yet read by a person who works in the field.
 
-**This is version 1, kept as it was. Version 2, `version-2/paper.pdf`, replaces it.** Version 1 is wrong on one point: M. van de Meent's wave front of 2011 does solve the Regge equations at finite spacing (version 2, section 4.3).
+**This is version 1, kept as it was. Version 3, `version-3/paper.pdf`, is the newest.** Version 1 is wrong on one point: M. van de Meent's wave front of 2011 does solve the Regge equations at finite spacing (version 2, section 4.3).
 
 `paper.pdf` is the paper; `paper-macmillan.pdf` is the same text set as a book of the 1870s. The text's source is `paper-macmillan.tex`, from which `plain.py` makes `paper.tex`. `paper.json` holds the title, author and abstract; `references-checked.md` says how much of each reference was read.
 

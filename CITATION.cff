@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 title: "Null hinges and exact waves in Regge calculus: two papers with their scripts"
 type: software
-version: "0.3.1"
-date-released: "2026-12-23"
+version: "0.4"
+date-released: "2026-12-24"
 repository-code: "https://github.com/cliffordjheenan/null-hinges"
 authors:
   - family-names: Heenan
@@ -21,10 +21,10 @@ keywords:
 references:
   - type: article
     title: "Exact gravitational waves in Regge calculus from the finite-element Laplace equation"
-    version: "2"
+    version: "3"
     authors:
       - family-names: Heenan
         given-names: Clifford James
         orcid: "https://orcid.org/0009-0002-6449-3302"
-    date-released: "2026-12-23"
+    date-released: "2026-12-24"
     doi: "10.5281/zenodo.25554145"

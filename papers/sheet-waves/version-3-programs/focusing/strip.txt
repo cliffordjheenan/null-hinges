@@ -1,0 +1,10 @@
+T1 width not W in 0 of 400 beams
+T2 triangles beyond the strip 0 ; without a corner on its edge 0
+T3 least 1.0 greatest 1.242259987 5 sqrt5/9 = 1.242259987 at 10.203 degrees
+   earlier values off the formula: 0 of 10
+T4 discs of radius 1.1547 without a whole triangle of each orientation: 0 of 400
+T4 discs of radius 1.0000 without a whole triangle of each orientation: 147 of 400
+C1 trace not zero: formula fails in 60 of 60
+C2 other lattices, trace zero: formula fails in 60 of 60 ; width the same for four q and beams in 60 of 60
+C3 smooth slope: width 0.0
+C4 at 0.9/q, blocks of 5, 10, 20: [1.472, 1.905, 2.771]
